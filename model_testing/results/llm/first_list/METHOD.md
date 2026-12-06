@@ -43,4 +43,4 @@ analysis so the method can't drift to fit the results.
 - SHA-256 of `breaks.csv` at that point:
   `9222e958b43d5cf70be1b298db4717ace9ef26a3170ee847e4642fb75789b583`
   (LF line endings, as stored in git; check with
-  `git show HEAD:model_testing/results/llm_analysis/breaks.csv | sha256sum`).
+  `git show HEAD:model_testing/results/llm/first_list/breaks.csv | sha256sum`).

@@ -1,6 +1,6 @@
 # Breaks: bid to cover, Intermediate bucket, penalty 2
 
-Breaks are scored against [events_v2.csv](../../../events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 9 breaks in 6 countries; 305 country-event pairs checked (8 more out of reach of any break, listed under Data analysed).
+Breaks are scored against [events_v2.csv](../../../events/events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 9 breaks in 6 countries; 305 country-event pairs checked (8 more out of reach of any break, listed under Data analysed).
 
 | | Model | Random baseline |
 |---|:-:|:-:|

@@ -650,16 +650,19 @@ dates**: months where a country's auction yields (or bid-to-cover) shifted to
 a new level. Each break is matched against a list of known events, each
 tagged with the countries it should affect. There are two lists:
 
-- [`events_v2.csv`](model_testing/events_v2.csv) (main): **133 events**,
+Both are in [`model_testing/events/`](model_testing/events/):
+
+- [`events_v2.csv`](model_testing/events/events_v2.csv) (main): **133 events**,
   2007-2026, including each country's own central bank turning points
   (first hike or cut of a cycle, QE, negative rates, currency floors),
   bailouts and budget crises, political shocks, wars and financial shocks.
   Every row has a source. It was built by two separate agents, one
   researching and one reviewing, neither of which saw any results, under
   rules fixed beforehand
-  ([`event_rules.md`](model_testing/event_rules.md); how the two were
-  merged: [`events_v2_decisions.md`](model_testing/events_v2_decisions.md)).
-- [`events.csv`](model_testing/events.csv): the first list, 14 global and
+  ([`rules.md`](model_testing/events/building_v2/rules.md); how the two were
+  merged: [`decisions.md`](model_testing/events/building_v2/decisions.md); the
+  agents' drafts and notes are in the same folder).
+- [`events.csv`](model_testing/events/events.csv): the first list, 14 global and
   regional events (2008 crisis, euro crisis, COVID, Ukraine, 2022 hikes,
   Brexit and others), kept for comparison.
 
@@ -673,8 +676,9 @@ python model_testing/compare_llm.py                    # LLM breaks vs ruptures 
 ```
 
 `--penalty` sets the sensitivity: higher means fewer, bigger breaks. Each
-setting gets its own folder in [`model_testing/results/`](model_testing/results/)
-(events.csv) or [`model_testing/results/events_v2/`](model_testing/results/events_v2/)
+setting gets its own folder in
+[`model_testing/results/events_v2/`](model_testing/results/events_v2/) or
+[`model_testing/results/events_v1/`](model_testing/results/events_v1/) (events.csv)
 with a summary page, every break and every event check with its outcome,
 recall by event, scores by country and a chart per country; each folder's
 `README.md` compares all settings tested.
@@ -770,14 +774,14 @@ conversation history) read the same monthly yields and marked its own break
 dates and causes from the numbers and its own knowledge only: no internet,
 no ruptures results, no events lists. Its activity log was checked
 afterwards. Details:
-[`model_testing/results/llm_blind/`](model_testing/results/llm_blind/);
+[`model_testing/results/llm/blind/`](model_testing/results/llm/blind/);
 every break it marked, with the events around it:
-[review.md](model_testing/results/llm_blind/review.md).
+[review.md](model_testing/results/llm/blind/review.md).
 An earlier LLM list, made in the session that built the analysis, is kept
 for comparison in
-[`model_testing/results/llm_analysis/`](model_testing/results/llm_analysis/).
+[`model_testing/results/llm/first_list/`](model_testing/results/llm/first_list/).
 
-![Ruptures and the blind LLM scored against events and against each other](model_testing/results/llm_blind/llm_vs_ruptures.png)
+![Ruptures and the blind LLM scored against events and against each other](model_testing/results/llm/blind/llm_vs_ruptures.png)
 
 | Against events_v2.csv (±3 months) | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -1013,9 +1017,14 @@ cache/               downloaded auction pages and lookups for the EU, South Kore
 results/             copy of the latest run (auctions/ and market_yields/)
 docs/images/         example charts shown in this README
 model_testing/       analysis of results/: break detection (breaks.py), the
-                     LLM comparison (compare_llm.py), scoring (scoring.py) and known
-                     events (events_v2.csv, events.csv, with how they were made);
-                     its own results/ and requirements.txt
+                     LLM comparison (compare_llm.py), scoring (scoring.py)
+  events/            events_v2.csv (main), events.csv (first list);
+    building_v2/     rules, drafts, review and decisions behind events_v2.csv
+  results/
+    events_v2/       ruptures scored against events_v2.csv, one folder per setting
+    events_v1/       the same against events.csv
+    llm/blind/       the blind LLM's breaks, scores and review page (main)
+    llm/first_list/  the first LLM list, kept for comparison
 ```
 
 ### Adding a country

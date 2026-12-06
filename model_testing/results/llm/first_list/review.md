@@ -1,6 +1,6 @@
 # Review: every first LLM list break and the events around it
 
-One row per break the first LLM list marked ([breaks.csv](breaks.csv)), with every event in [events_v2.csv](../../events_v2.csv) for that country within ±3 months of it. Scored one break per event, as in [README.md](README.md).
+One row per break the first LLM list marked ([breaks.csv](breaks.csv)), with every event in [events_v2.csv](../../../events/events_v2.csv) for that country within ±3 months of it. Scored one break per event, as in [README.md](README.md).
 
 - **✅ match**: the break was matched to the **bold** event (a true positive).
 - **❌ no event**: no event within the window (a false positive).

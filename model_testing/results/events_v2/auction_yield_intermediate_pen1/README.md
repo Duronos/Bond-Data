@@ -1,6 +1,6 @@
 # Breaks: auction yield, Intermediate bucket, penalty 1
 
-Breaks are scored against [events_v2.csv](../../../events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 92 breaks in 23 countries; 347 country-event pairs checked (9 more out of reach of any break, listed under Data analysed).
+Breaks are scored against [events_v2.csv](../../../events/events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 92 breaks in 23 countries; 347 country-event pairs checked (9 more out of reach of any break, listed under Data analysed).
 
 | | Model | Random baseline |
 |---|:-:|:-:|

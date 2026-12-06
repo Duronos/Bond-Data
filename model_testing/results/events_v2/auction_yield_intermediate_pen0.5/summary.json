@@ -5,7 +5,7 @@
   "penalty": 0.5,
   "min_months": 6,
   "events_file": "events_v2.csv",
-  "events_link": "../../../events_v2.csv",
+  "events_link": "../../../events/events_v2.csv",
   "tolerance": 3,
   "simulations": 1000,
   "countries": 23,

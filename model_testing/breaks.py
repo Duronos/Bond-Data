@@ -1,10 +1,11 @@
 """
 Find break dates (regime changes) in the auction data with
-ruptures, then score them against known historical events (events.csv):
+ruptures, then score them against known historical events (events/):
 precision, recall and F1 against a random baseline (see scoring.py).
 
 Standalone: it only reads the monthly CSVs in results/auctions/ (a copy of
-the latest run) and writes to model_testing/results/. Nothing in the main
+the latest run) and writes to model_testing/results/events_v1/ (events.csv)
+or results/events_v2/ (events_v2.csv). Nothing in the main
 project imports or depends on this folder.
 
 How it works: ruptures splits each country's monthly series into segments
@@ -17,15 +18,16 @@ Run from the project root:
     python model_testing/breaks.py --bucket Long --penalty 1
     python model_testing/breaks.py --events events_v2.csv           # the 133-event list, ±3 months
 
-Outputs (results/<measure>_<bucket>_pen<penalty>/, or results/events_v2/... for events_v2.csv):
+Outputs (results/<events list>/<measure>_<bucket>_pen<penalty>/):
     README.md           the results, readable on GitHub
     breaks.csv          every break: true positive (matched to an event) or false positive
     event_outcomes.csv  every country-event pair checked: true positive or false negative
     event_recall.csv    recall for each event across countries
     country_scores.csv  TP/FP/FN, precision, recall and F1 per country
-    summary.json        headline numbers (used for results/README.md)
+    summary.json        headline numbers (used for the list's README.md)
     charts/<country>.png
-results/README.md and settings_comparison.png compare every setting run so far.
+results/<events list>/README.md and settings_comparison.png compare every
+setting run so far against that list.
 """
 
 import argparse
@@ -46,6 +48,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scoring  # noqa: E402  (matching, precision/recall, random baseline)
 
 HERE = Path(__file__).resolve().parent
+EVENTS = HERE / "events"
+# Results folder for each events list (any other list: its file name).
+OUT_FOLDERS = {"events.csv": "events_v1", "events_v2.csv": "events_v2"}
 RESULTS = HERE.parent / "results" / "auctions"
 
 # Folder code -> display name, as in the main project's results/ folders.
@@ -141,18 +146,17 @@ def main():
     parser.add_argument("--penalty", type=float, default=2.0, help="higher = fewer breaks")
     parser.add_argument("--min-months", type=int, default=6, help="shortest segment allowed")
     parser.add_argument("--events", default="events.csv",
-                        help="events file in model_testing/; any other than events.csv "
-                             "writes to results/<its name>/")
+                        help="events file in model_testing/events/; results go to "
+                             "results/events_v1/ (events.csv), results/events_v2/ "
+                             "(events_v2.csv) or results/<its name>/")
     parser.add_argument("--tolerance", type=int, default=None,
                         help="months a break may be from its event (default: %s)" % WINDOWS)
     args = parser.parse_args()
     if args.tolerance is None:
         args.tolerance = WINDOWS.get(args.events, scoring.TOLERANCE_MONTHS)
 
-    events = pd.read_csv(HERE / args.events, parse_dates=["date"])
-    base = HERE / "results"
-    if args.events != "events.csv":
-        base = base / Path(args.events).stem
+    events = pd.read_csv(EVENTS / args.events, parse_dates=["date"])
+    base = HERE / "results" / OUT_FOLDERS.get(args.events, Path(args.events).stem)
     out = base / f"{args.measure}_{args.bucket.lower()}_pen{args.penalty:g}"
     (out / "charts").mkdir(parents=True, exist_ok=True)
 
@@ -195,7 +199,7 @@ def main():
     stats = {
         "folder": out.name, "measure": args.measure, "bucket": args.bucket,
         "penalty": args.penalty, "min_months": args.min_months,
-        "events_file": args.events, "events_link": Path(os.path.relpath(HERE / args.events, out)).as_posix(),
+        "events_file": args.events, "events_link": Path(os.path.relpath(EVENTS / args.events, out)).as_posix(),
         "tolerance": args.tolerance, "simulations": scoring.SIMULATIONS,
         "countries": int(breaks_df["country"].nunique()) if len(breaks_df) else 0,
         "months_analysed": sum(len(s) for parts in stretches.values() for s in parts),
@@ -326,7 +330,7 @@ def run_report(stats, per_event, per_country, breaks_df, events_df, analysed) ->
 
 
 def write_index(results: Path):
-    """results/README.md and settings_comparison.png: every setting run so far."""
+    """results/<events list>/README.md and settings_comparison.png: every setting run so far."""
     runs = [json.loads(p.read_text(encoding="utf-8"))
             for p in sorted(results.glob("*/summary.json"))]
     runs = [r for r in runs if "precision" in r]  # skip any folder from an older version

@@ -1,13 +1,13 @@
 # How events_v2.csv was made
 
-1. Rules fixed first: [event_rules.md](event_rules.md).
+1. Rules fixed first: [rules.md](rules.md).
 2. Research agent (blind to all results): 180 events found, merged under
-   the 3-month rule into 128 rows: [events_v2_draft.csv](events_v2_draft.csv),
-   notes in [events_v2_research_notes.md](events_v2_research_notes.md).
+   the 3-month rule into 128 rows: [draft.csv](draft.csv),
+   notes in [research_notes.md](research_notes.md).
 3. Review agent (also blind): 120 keep, 5 fix, 3 drop, 8 additions:
-   [events_v2_review.csv](events_v2_review.csv),
-   [events_v2_review_notes.md](events_v2_review_notes.md).
-4. Merged into [events_v2.csv](events_v2.csv) (133 rows). The open
+   [review.csv](review.csv),
+   [review_notes.md](review_notes.md).
+4. Merged into [events_v2.csv](../events_v2.csv) (133 rows). The open
    questions the reviewer raised were settled by the rules as written, not
    by looking at the scores:
 

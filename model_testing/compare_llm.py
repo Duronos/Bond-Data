@@ -1,15 +1,15 @@
 """
-Compare an LLM's own break list (results/<folder>/breaks.csv, made by
+Compare an LLM's own break list (results/llm/<folder>/breaks.csv, made by
 reading the data without ruptures) with the breaks ruptures found. Two lists:
 
-    llm_blind      a fresh agent with only the yield data and its own
+    blind          a fresh agent with only the yield data and its own
                    knowledge: no internet, no results, no events lists (main)
-    llm_analysis   the first list, made in the session that built the
+    first_list     the first list, made in the session that built the
                    analysis (it had seen earlier ruptures results)
 
 Run from the project root, after breaks.py:
     python model_testing/compare_llm.py                  # both lists
-    python model_testing/compare_llm.py llm_blind        # one list
+    python model_testing/compare_llm.py blind            # one list
 
 Two comparisons, both with the one-to-one matching of scoring.py:
 
@@ -31,6 +31,7 @@ events_v2.csv events within ±3 months of it, and the events it missed).
 """
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -45,7 +46,9 @@ import breaks  # noqa: E402  (load_stretches, COUNTRIES, in_scope)
 import scoring  # noqa: E402
 
 RESULTS = HERE / "results"
-LISTS = {"llm_blind": "blind LLM", "llm_analysis": "first LLM list"}  # folder: name on charts
+EVENTS = HERE / "events"
+RUPTURES = RESULTS / "events_v2"  # ruptures' breaks (the same for every events list)
+LISTS = {"blind": "blind LLM", "first_list": "first LLM list"}  # folder in results/llm/: name on charts
 MAIN = "auction_yield_intermediate_pen2"
 SETTINGS = ["auction_yield_intermediate_pen0.5", "auction_yield_intermediate_pen1", MAIN]
 CAUSE_MONTHS = 3  # LLM cause within this many months of the matched event = same cause
@@ -98,8 +101,8 @@ def agreement(llm: pd.DataFrame, rup: pd.DataFrame) -> dict:
 
 def main():
     for folder in sys.argv[1:] or LISTS:
-        if (RESULTS / folder / "breaks.csv").exists():
-            compare(RESULTS / folder, LISTS.get(folder, folder))
+        if (RESULTS / "llm" / folder / "breaks.csv").exists():
+            compare(RESULTS / "llm" / folder, LISTS.get(folder, folder))
 
 
 def compare(LLM: Path, name: str):
@@ -114,11 +117,11 @@ def compare(LLM: Path, name: str):
 
     # 1. Each method against each events list (the last one, events_v2, is
     # used for the side-by-side table).
-    rup = load_breaks(RESULTS / MAIN / "breaks.csv")
+    rup = load_breaks(RUPTURES / MAIN / "breaks.csv")
     rup = rup[rup["country"].isin(stretches)]
     scores = {}
     for events_file, months in EVENT_LISTS:
-        events = pd.read_csv(HERE / events_file, parse_dates=["date"])
+        events = pd.read_csv(EVENTS / events_file, parse_dates=["date"])
         relevant = {c: breaks.relevant_events(events, c) for c in stretches}
         scores[events_file], outcomes, event_outcomes = {}, {}, {}
         for key, found in [("ruptures", rup), ("llm", llm), ("llm_high_confidence", llm[llm["confidence"] == "high"]),
@@ -133,7 +136,7 @@ def compare(LLM: Path, name: str):
     # 2. Agreement at each penalty, the LLM's list as reference.
     overlap = []
     for setting in SETTINGS:
-        r = load_breaks(RESULTS / setting / "breaks.csv")
+        r = load_breaks(RUPTURES / setting / "breaks.csv")
         overlap.append({"setting": setting, **agreement(llm, r[r["country"].isin(stretches)])})
 
     # Side by side, main setting.
@@ -205,7 +208,8 @@ def review(folder: Path, name: str, all_llm: pd.DataFrame, seen: pd.Series, outc
     """
     events_file, months = EVENT_LISTS[-1]
     window = pd.Timedelta(days=31 * months)
-    events = pd.read_csv(HERE / events_file, parse_dates=["date"])
+    events = pd.read_csv(EVENTS / events_file, parse_dates=["date"])
+    events_link = Path(os.path.relpath(EVENTS / events_file, folder)).as_posix()
     # Which LLM break each event went to (one-to-one), to show "taken by" on the others.
     taken = {(r["country"], pd.Timestamp(r["event_date"]), r["event"]): pd.Timestamp(r["break_month"])
              for r in outcomes.values() if r["outcome"] == "TP"}
@@ -255,7 +259,7 @@ def review(folder: Path, name: str, all_llm: pd.DataFrame, seen: pd.Series, outc
     countries = sorted({r["country"] for r in rows} | set(missed["country"] if len(missed) else []))
     out = [f"# Review: every {name} break and the events around it", "",
            f"One row per break the {name} marked ([breaks.csv](breaks.csv)), with every event in "
-           f"[{events_file}](../../{events_file}) for that country within ±{months} months of it. "
+           f"[{events_file}]({events_link}) for that country within ±{months} months of it. "
            "Scored one break per event, as in [README.md](README.md).", "",
            "- **✅ match**: the break was matched to the **bold** event (a true positive).",
            "- **❌ no event**: no event within the window (a false positive).",

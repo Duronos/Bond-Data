@@ -1,6 +1,6 @@
 # LLM analysis vs ruptures (first list)
 
-> **Superseded as the main LLM check by the [blind LLM list](../llm_blind/)**,
+> **Superseded as the main LLM check by the [blind LLM list](../blind/)**,
 > made by a fresh agent with only the yield data and its own knowledge (no
 > internet, no results, no events lists). This first list is kept for
 > comparison: its high-confidence breaks score about the same (96% vs 94%
@@ -25,13 +25,13 @@ has no Slovak breaks before 2017.
 - [comparison.csv](comparison.csv): LLM and ruptures breaks side by side (main setting)
 - [comparison.json](comparison.json): the numbers below
 - [llm_vs_ruptures.png](llm_vs_ruptures.png): the chart below
-- Rebuild the numbers: `python model_testing/compare_llm.py llm_analysis`
+- Rebuild the numbers: `python model_testing/compare_llm.py first_list`
 
 ## How it's scored
 
-Same rules as `breaks.py` ([scoring.py](../../scoring.py)): one-to-one
-matching within ±3 months of an event in [events_v2.csv](../../events_v2.csv)
-(133 events, the main list) or ±6 months in [events.csv](../../events.csv)
+Same rules as `breaks.py` ([scoring.py](../../../scoring.py)): one-to-one
+matching within ±3 months of an event in [events_v2.csv](../../../events/events_v2.csv)
+(133 events, the main list) or ±6 months in [events.csv](../../../events/events.csv)
 (the first 14 events), and ±6 months between the two break lists;
 TP = break matched, FP = break left unmatched,
 FN = item in the reference left unmatched; precision = TP / (TP + FP),
@@ -167,7 +167,7 @@ Still true:
 ## Suggested next steps
 
 - Done: country-specific events and merged clusters (events_v2.csv, see
-  [events_v2_decisions.md](../../events_v2_decisions.md)).
+  [decisions.md](../../../events/building_v2/decisions.md)).
 - Report results at penalty 0.5 or 1 alongside penalty 2: they have a
   higher F1, against events and against the LLM's list.
 - The merge rule dates a cluster at its first event, so a break near a

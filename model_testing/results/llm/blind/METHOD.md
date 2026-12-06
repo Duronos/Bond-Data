@@ -1,7 +1,7 @@
 # Blind LLM break list: method
 
 A second LLM break list, made to fix the main weakness of the first one
-([../llm_analysis/](../llm_analysis/)): that list was made in the same
+([../first_list/](../first_list/)): that list was made in the same
 conversation that built the analysis, after earlier ruptures results had
 been seen, and by the model that wrote `events.csv`.
 
@@ -37,5 +37,5 @@ month the cause started, and a confidence (high / medium / low).
   64 low confidence. Its notes on spikes, gaps and doubts: [notes.md](notes.md).
 - SHA-256 of `breaks.csv` as delivered (LF line endings):
   `4fd95d888a49bba21d71ecf7856c925a51b46f0e5403c67e3916f8ab766ed38c`
-  (check with `git show HEAD:model_testing/results/llm_blind/breaks.csv | sha256sum`).
+  (check with `git show HEAD:model_testing/results/llm/blind/breaks.csv | sha256sum`).
 - Scored afterwards by `compare_llm.py`, the same way as the first list.

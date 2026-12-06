@@ -6,7 +6,7 @@ causes **from the numbers and its own knowledge only**: no internet, no
 ruptures results, no events lists, no earlier LLM list. How it was set up
 and checked: [METHOD.md](METHOD.md). Its instructions: [TASK.md](TASK.md).
 
-This replaces the [first LLM list](../llm_analysis/) as the main LLM check:
+This replaces the [first LLM list](../first_list/) as the main LLM check:
 that one was made in the session that built the analysis, after earlier
 ruptures results had been seen.
 
@@ -18,12 +18,12 @@ ruptures results had been seen.
 - [notes.md](notes.md): the agent's notes on spikes, gaps and doubts
 - [comparison.csv](comparison.csv): its breaks and ruptures' side by side (penalty 2)
 - [comparison.json](comparison.json): the numbers below
-- Rebuild: `python model_testing/compare_llm.py llm_blind`
+- Rebuild: `python model_testing/compare_llm.py blind`
 
-Scoring is the same as everywhere else ([scoring.py](../../scoring.py)):
+Scoring is the same as everywhere else ([scoring.py](../../../scoring.py)):
 one break per event, within ±3 months of an event in
-[events_v2.csv](../../events_v2.csv) or ±6 months in
-[events.csv](../../events.csv), each against random breaks (same number per
+[events_v2.csv](../../../events/events_v2.csv) or ±6 months in
+[events.csv](../../../events/events.csv), each against random breaks (same number per
 stretch, 1,000 draws). Events no break could reach (too close to the start
 or end of the data) are left out, and so is one break (Czech Republic,
 May 2007) that is too close to the start of the data to score. The list
