@@ -1,14 +1,14 @@
 # Breaks: auction yield, Long bucket, penalty 2
 
-Breaks are scored against [events.csv](../../events.csv), one break per event, within ±6 months; shortest segment 6 months. 68 breaks in 22 countries; 118 country-event pairs checked.
+Breaks are scored against [events.csv](../../events.csv), one break per event, within ±6 months; shortest segment 6 months. 69 breaks in 22 countries; 118 country-event pairs checked.
 
 | | Model | Random baseline |
 |---|:-:|:-:|
-| Precision | **50%** (34 of 68 breaks) | 28% |
+| Precision | **49%** (34 of 69 breaks) | 27% |
 | Recall | **29%** (34 of 118 events) | 16% |
-| F1 | **0.37** | 0.20 |
+| F1 | **0.36** | 0.20 |
 
-Confusion counts: **34 TP**, **34 FP**, **84 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
+Confusion counts: **34 TP**, **35 FP**, **84 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
 
 | Term | Meaning here |
 |---|---|
@@ -21,7 +21,7 @@ Confusion counts: **34 TP**, **34 FP**, **84 FN** (no true negatives: see below)
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 3,977 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 4,000 months.
 
 ## Recall by event
 
@@ -63,7 +63,7 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | Lithuania | 1 | 1 | 0 | 50% | 100% | 0.67 |
 | Netherlands | 3 | 1 | 6 | 75% | 33% | 0.46 |
 | Norway | 0 | 1 | 0 | 0% | 0% | 0.00 |
-| Poland | 0 | 4 | 3 | 0% | 0% | 0.00 |
+| Poland | 0 | 5 | 3 | 0% | 0% | 0.00 |
 | Slovakia | 3 | 0 | 5 | 100% | 38% | 0.55 |
 | South Korea | 1 | 1 | 2 | 50% | 33% | 0.40 |
 | Spain | 0 | 0 | 0 | 0% | 0% | 0.00 |
@@ -82,7 +82,7 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 - United Kingdom: 2011-10-01
 - Japan: 2025-05-01
 - Belgium: 2026-03-01
-- Czech Republic: 2007-05-01
+- Czech Republic: 2007-06-01
 - Czech Republic: 2010-04-01
 - Czech Republic: 2014-05-01
 - Denmark: 2011-08-01
@@ -101,7 +101,8 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 - Poland: 2012-09-01
 - Poland: 2016-11-01
 - Poland: 2019-05-01
-- Poland: 2023-07-01
+- Poland: 2025-04-01
+- Poland: 2026-04-01
 - South Korea: 2026-05-01
 - Switzerland: 2011-08-01
 - Switzerland: 2014-11-01
@@ -203,28 +204,28 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 | Country | Months analysed |
 |---|---|
 | United States | 2007-02 to 2026-09 |
-| Canada | 2007-01 to 2026-10 |
-| United Kingdom | 2006-12 to 2026-07 |
-| Germany | 2007-01 to 2026-10 |
-| Japan | 2006-12 to 2026-09 |
+| Canada | 2007-01 to 2026-11 |
+| United Kingdom | 2007-01 to 2026-11 |
+| Germany | 2007-01 to 2026-11 |
+| Japan | 2006-12 to 2026-10 |
 | Austria | 2008-04 to 2026-10 |
 | Belgium | 2009-01 to 2019-11, 2023-03 to 2026-10 |
-| Czech Republic | 2006-11 to 2008-06, 2009-03 to 2012-03, 2013-02 to 2026-09 |
+| Czech Republic | 2006-12 to 2008-06, 2009-03 to 2012-03, 2013-02 to 2026-11 |
 | Denmark | 2010-06 to 2015-01, 2015-10 to 2018-05, 2019-01 to 2026-10 |
 | Finland | 2012-10 to 2014-10, 2018-06 to 2019-11, 2020-09 to 2026-10 |
-| France | 2007-01 to 2026-10 |
-| Hungary | 2006-11 to 2026-10 |
+| France | 2007-01 to 2026-11 |
+| Hungary | 2006-12 to 2026-11 |
 | Ireland | 2015-02 to 2019-07, 2020-05 to 2024-05 |
-| Italy | 2006-12 to 2026-10 |
+| Italy | 2006-12 to 2026-11 |
 | Lithuania | 2019-08 to 2022-01 |
-| Netherlands | 2007-01 to 2008-06, 2009-02 to 2017-07, 2018-03 to 2020-06, 2021-02 to 2026-09 |
-| Norway | 2023-01 to 2026-10 |
-| Poland | 2007-01 to 2013-10, 2014-06 to 2020-07, 2023-01 to 2026-07 |
-| Slovakia | 2011-02 to 2026-10 |
-| South Korea | 2018-01 to 2026-10 |
-| Spain | 2025-01 to 2026-09 |
-| Switzerland | 2010-11 to 2026-09 |
-| European Union | 2022-04 to 2026-10 |
+| Netherlands | 2007-01 to 2008-06, 2009-02 to 2017-07, 2018-03 to 2020-06, 2021-02 to 2026-11 |
+| Norway | 2023-01 to 2026-11 |
+| Poland | 2007-01 to 2013-10, 2014-06 to 2020-07, 2023-01 to 2026-11 |
+| Slovakia | 2011-02 to 2026-11 |
+| South Korea | 2018-01 to 2026-11 |
+| Spain | 2025-01 to 2026-11 |
+| Switzerland | 2010-11 to 2026-11 |
+| European Union | 2022-04 to 2026-11 |
 
 ## Files
 

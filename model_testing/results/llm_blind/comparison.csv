@@ -12,7 +12,7 @@ Austria,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price ECB cut
 Belgium,LLM only (FN),,,,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,medium,,True
 Belgium,LLM only (FN),,,,2009-11-01,FP,,Low ECB rates and abundant liquidity after the crisis,2009-06,low,,True
 Belgium,LLM only (FN),,,,2011-07-01,TP,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),Euro crisis contagion and Belgian political/Dexia stress,2011-07,low,,True
-Belgium,both,2012-04-01,FP,,2012-07-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),Draghi 'whatever it takes' and OMT,2012-07,high,,True
+Belgium,both,2012-05-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),2012-07-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),Draghi 'whatever it takes' and OMT,2012-07,high,True,True
 Belgium,LLM only (FN),,,,2013-06-01,TP,ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013),Fed taper tantrum,2013-05,low,,True
 Belgium,both,2014-11-01,TP,ECB announces QE (public sector purchases),2014-11-01,TP,ECB announces QE (public sector purchases),ECB negative rates and QE (announced Jan 2015),2014-09,medium,False,True
 Belgium,LLM only (FN),,,,2019-03-01,FP,,ECB dovish turn (TLTRO-III) and global easing,2019-03,medium,,True
@@ -30,7 +30,7 @@ Canada,both,2022-04-01,TP,Russia invades Ukraine + BoC starts raising rates (2 M
 Canada,LLM only (FN),,,,2024-06-01,TP,BoC starts cutting rates,BoC first rate cut,2024-06,high,,True
 Canada,LLM only (FN),,,,2025-02-01,TP,US 'Liberation Day' tariffs; global market turmoil,Continued BoC cuts and US tariff threats,2025-01,medium,,True
 Canada,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
-Czech Republic,LLM only (FN),,,,2007-05-01,FP,,CNB rate hikes and global rise in yields,2007-05,medium,,True
+Czech Republic,not comparable,,,,2007-05-01,,,CNB rate hikes and global rise in yields,2007-05,medium,,False
 Czech Republic,LLM only (FN),,,,2009-04-01,FP,,CEE risk aversion in early 2009,2009-02,low,,True
 Czech Republic,both,2010-04-01,FP,,2009-11-01,FP,,Easing of CEE crisis stress and CNB cuts,2009-12,medium,,True
 Czech Republic,both,2012-11-01,FP,,2012-07-01,TP,CNB resumes cutting rates (first cut since May 2010),Euro-area relief (Draghi) and CNB cuts towards zero,2012-07,medium,,True
@@ -130,13 +130,13 @@ Italy,both,2022-05-01,TP,ECB announces end of QE and first hike + Draghi governm
 Italy,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price ECB cuts,2023-11,medium,,True
 Italy,LLM only (FN),,,,2024-08-01,TP,ECB starts cutting rates,ECB rate cuts and global rally,2024-06,medium,,True
 Italy,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
-Japan,ruptures only (FP),2009-09-01,FP,,,,,,,,,True
+Japan,ruptures only (FP),2009-06-01,FP,,,,,,,,,True
 Japan,LLM only (FN),,,,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + BoJ cuts rates (31 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,high,,True
-Japan,both,2014-12-01,FP,,2014-12-01,FP,,BoJ expands QQE,2014-10,low,,True
+Japan,both,2014-06-01,FP,,2014-12-01,FP,,BoJ expands QQE,2014-10,low,,True
 Japan,LLM only (FN),,,,2016-02-01,TP,BoJ introduces negative interest rates,BoJ negative interest rate,2016-01,high,,True
 Japan,LLM only (FN),,,,2016-08-01,TP,BoJ introduces yield-curve control + Trump elected US president; global bond sell-off (8 Nov 2016),JGB sell-off before BoJ yield curve control,2016-07,low,,True
 Japan,LLM only (FN),,,,2023-01-01,TP,BoJ widens YCC band (surprise) + Silicon Valley Bank fails; banking stress (10 Mar 2023),BoJ widens YCC band,2022-12,medium,,True
-Japan,both,2024-04-01,TP,BoJ ends negative rates and yield-curve control,2024-05-01,TP,BoJ ends negative rates and yield-curve control,BoJ ends negative rates and YCC,2024-03,medium,True,True
+Japan,both,2024-05-01,TP,BoJ ends negative rates and yield-curve control,2024-05-01,TP,BoJ ends negative rates and yield-curve control,BoJ ends negative rates and YCC,2024-03,medium,True,True
 Japan,LLM only (FN),,,,2025-01-01,TP,US 'Liberation Day' tariffs; global market turmoil,BoJ hikes to 0.5%,2025-01,medium,,True
 Japan,LLM only (FN),,,,2025-10-01,TP,Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025),Takaichi becomes LDP leader; fiscal expansion fears,2025-10,medium,,True
 Japan,both,2025-12-01,TP,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",2026-01-01,TP,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",BoJ hike (Dec 2025) and fiscal worries,2025-12,low,True,True
@@ -197,7 +197,7 @@ South Korea,both,2022-03-01,TP,Russia invades Ukraine,2022-01-01,TP,Russia invad
 South Korea,LLM only (FN),,,,2022-09-01,FP,,BoK 50bp hike and credit-market stress,2022-10,low,,True
 South Korea,LLM only (FN),,,,2024-07-01,FP,,Markets price BoK cuts (first cut Oct 2024),2024-10,medium,,True
 South Korea,LLM only (FN),,,,2025-11-01,FP,,BoK signals end of easing; global rise in yields,2025-11,low,,True
-Spain,both,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Spain,both,2026-06-01,TP,ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
 Switzerland,ruptures only (FP),2013-03-01,TP,US taper tantrum (Fed signals slower bond buying),,,,,,,,True
 Switzerland,both,2016-10-01,TP,Trump elected US president; global bond sell-off,2017-03-01,FP,,Global reflation after US election,2016-11,low,True,True
 Switzerland,both,2022-04-01,TP,Russia invades Ukraine,2022-02-01,TP,Russia invades Ukraine,Global inflation; SNB tightening (first hike Jun 2022),2022-01,high,True,True

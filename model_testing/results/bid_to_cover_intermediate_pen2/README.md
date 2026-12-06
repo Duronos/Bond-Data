@@ -1,14 +1,14 @@
 # Breaks: bid to cover, Intermediate bucket, penalty 2
 
-Breaks are scored against [events.csv](../../events.csv), one break per event, within ±6 months; shortest segment 6 months. 11 breaks in 7 countries; 116 country-event pairs checked.
+Breaks are scored against [events.csv](../../events.csv), one break per event, within ±6 months; shortest segment 6 months. 9 breaks in 6 countries; 116 country-event pairs checked.
 
 | | Model | Random baseline |
 |---|:-:|:-:|
-| Precision | **27%** (3 of 11 breaks) | 28% |
-| Recall | **3%** (3 of 116 events) | 3% |
-| F1 | **0.05** | 0.05 |
+| Precision | **22%** (2 of 9 breaks) | 26% |
+| Recall | **2%** (2 of 116 events) | 2% |
+| F1 | **0.03** | 0.04 |
 
-Confusion counts: **3 TP**, **8 FP**, **113 FN** (no true negatives: see below). p-value vs random: 0.672.
+Confusion counts: **2 TP**, **7 FP**, **114 FN** (no true negatives: see below). p-value vs random: 0.758.
 
 | Term | Meaning here |
 |---|---|
@@ -21,7 +21,7 @@ Confusion counts: **3 TP**, **8 FP**, **113 FN** (no true negatives: see below).
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 3,973 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 3,977 months.
 
 ## Recall by event
 
@@ -30,7 +30,7 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2008-09-15 | Global financial crisis (Lehman Brothers collapses) | 12 | 0 | 12 | 0% |
 | 2010-05-02 | Euro debt crisis begins (first Greek bailout) | 7 | 0 | 7 | 0% |
 | 2011-11-09 | Euro crisis peak (Italian 10-year above 7%) | 6 | 0 | 6 | 0% |
-| 2012-07-26 | ECB "whatever it takes" (Draghi) | 6 | 1 | 5 | 17% |
+| 2012-07-26 | ECB "whatever it takes" (Draghi) | 6 | 0 | 6 | 0% |
 | 2013-05-22 | US taper tantrum (Fed signals slower bond buying) | 16 | 0 | 16 | 0% |
 | 2014-06-05 | ECB introduces negative interest rates | 5 | 0 | 5 | 0% |
 | 2015-03-09 | ECB starts quantitative easing | 6 | 0 | 6 | 0% |
@@ -48,10 +48,10 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | United States | 0 | 2 | 5 | 0% | 0% | 0.00 |
 | Canada | 0 | 0 | 5 | 0% | 0% | 0.00 |
-| United Kingdom | 1 | 2 | 6 | 33% | 14% | 0.20 |
+| United Kingdom | 1 | 1 | 6 | 50% | 14% | 0.22 |
 | Germany | 0 | 0 | 10 | 0% | 0% | 0.00 |
 | Japan | 1 | 1 | 6 | 50% | 14% | 0.22 |
-| Belgium | 1 | 0 | 6 | 100% | 14% | 0.25 |
+| Belgium | 0 | 0 | 7 | 0% | 0% | 0.00 |
 | Czech Republic | 0 | 0 | 5 | 0% | 0% | 0.00 |
 | Denmark | 0 | 0 | 4 | 0% | 0% | 0.00 |
 | Finland | 0 | 1 | 6 | 0% | 0% | 0.00 |
@@ -74,11 +74,10 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 
 - United States: 2009-06-01
 - United States: 2015-09-01
-- United Kingdom: 2011-03-01
 - United Kingdom: 2024-01-01
 - Japan: 2012-01-01
 - Finland: 2018-11-01
-- Italy: 2024-10-01
+- Italy: 2024-07-01
 - Poland: 2021-07-01
 
 ## False negatives (events with no break)
@@ -118,6 +117,7 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 - Belgium: Global financial crisis (Lehman Brothers collapses) (2008-09-15)
 - Belgium: Euro debt crisis begins (first Greek bailout) (2010-05-02)
 - Belgium: Euro crisis peak (Italian 10-year above 7%) (2011-11-09)
+- Belgium: ECB "whatever it takes" (Draghi) (2012-07-26)
 - Belgium: US taper tantrum (Fed signals slower bond buying) (2013-05-22)
 - Belgium: ECB introduces negative interest rates (2014-06-05)
 - Belgium: ECB starts quantitative easing (2015-03-09)
@@ -203,27 +203,27 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 
 | Country | Months analysed |
 |---|---|
-| United States | 2006-11 to 2026-09 |
-| Canada | 2007-05 to 2026-10 |
-| United Kingdom | 2006-11 to 2026-10 |
-| Germany | 2006-11 to 2026-10 |
-| Japan | 2006-11 to 2026-09 |
-| Belgium | 2006-11 to 2019-11, 2024-06 to 2026-10 |
-| Czech Republic | 2006-11 to 2026-10 |
-| Denmark | 2009-04 to 2014-09, 2015-10 to 2026-10 |
-| Finland | 2010-04 to 2012-10, 2015-11 to 2019-04, 2020-03 to 2026-10 |
-| France | 2007-01 to 2026-10 |
-| Hungary | 2006-11 to 2026-10 |
+| United States | 2006-12 to 2026-09 |
+| Canada | 2007-05 to 2026-11 |
+| United Kingdom | 2007-02 to 2026-11 |
+| Germany | 2007-02 to 2026-11 |
+| Japan | 2006-12 to 2026-10 |
+| Belgium | 2007-03 to 2019-11, 2024-06 to 2026-11 |
+| Czech Republic | 2006-12 to 2026-11 |
+| Denmark | 2009-04 to 2014-09, 2015-10 to 2026-11 |
+| Finland | 2010-04 to 2012-10, 2015-11 to 2019-04, 2020-03 to 2026-11 |
+| France | 2007-01 to 2026-11 |
+| Hungary | 2006-12 to 2026-11 |
 | Ireland | 2009-03 to 2010-09, 2016-05 to 2018-11, 2019-07 to 2021-11 |
-| Italy | 2006-12 to 2026-10 |
-| Lithuania | 2009-10 to 2026-10 |
-| Norway | 2006-11 to 2026-10 |
-| Poland | 2006-12 to 2026-10 |
-| Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-10 |
-| South Korea | 2018-01 to 2026-10 |
-| Spain | 2025-01 to 2026-09 |
-| Switzerland | 2012-03 to 2014-10, 2016-04 to 2018-01, 2019-09 to 2026-10 |
-| European Union | 2021-09 to 2026-10 |
+| Italy | 2006-12 to 2026-11 |
+| Lithuania | 2009-10 to 2026-11 |
+| Norway | 2007-01 to 2026-11 |
+| Poland | 2006-12 to 2026-11 |
+| Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-11 |
+| South Korea | 2018-01 to 2026-11 |
+| Spain | 2025-01 to 2026-11 |
+| Switzerland | 2012-03 to 2014-10, 2016-04 to 2018-01, 2019-09 to 2026-11 |
+| European Union | 2021-09 to 2026-11 |
 
 ## Files
 

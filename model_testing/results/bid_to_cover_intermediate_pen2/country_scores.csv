@@ -1,10 +1,10 @@
 country,tp,fp,fn,precision,recall,f1
 United States,0,2,5,0.0,0.0,0.0
 Canada,0,0,5,0.0,0.0,0.0
-United Kingdom,1,2,6,0.333,0.143,0.2
+United Kingdom,1,1,6,0.5,0.143,0.222
 Germany,0,0,10,0.0,0.0,0.0
 Japan,1,1,6,0.5,0.143,0.222
-Belgium,1,0,6,1.0,0.143,0.25
+Belgium,0,0,7,0.0,0.0,0.0
 Czech Republic,0,0,5,0.0,0.0,0.0
 Denmark,0,0,4,0.0,0.0,0.0
 Finland,0,1,6,0.0,0.0,0.0

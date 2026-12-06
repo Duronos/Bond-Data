@@ -20,7 +20,7 @@ United States,2025-04-02,US 'Liberation Day' tariffs; global market turmoil,FN
 United States,2025-09-17,Fed resumes cutting after 9-month pause + Fed announces end of QT (1 Dec) (29 Oct 2025),FN
 United States,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",FN
 Canada,2007-08-09,BNP Paribas freezes funds; global credit crunch begins,FN
-Canada,2007-12-04,BoC starts cutting rates,TP
+Canada,2007-12-04,BoC starts cutting rates,FN
 Canada,2008-09-15,Lehman Brothers collapses (global financial crisis),TP
 Canada,2010-06-01,BoC starts raising rates,FN
 Canada,2013-05-22,US taper tantrum (Fed signals slower bond buying),FN
@@ -57,8 +57,8 @@ Germany,2007-08-09,BNP Paribas freezes funds; global credit crunch begins,FN
 Germany,2008-09-15,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),TP
 Germany,2010-04-23,Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010),FN
 Germany,2011-04-07,ECB starts raising rates,FN
-Germany,2011-07-08,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),TP
-Germany,2011-10-31,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),FN
+Germany,2011-07-08,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),FN
+Germany,2011-10-31,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),TP
 Germany,2012-07-26,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),FN
 Germany,2013-05-02,ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013),FN
 Germany,2014-06-05,ECB introduces negative interest rates,FN
@@ -87,6 +87,7 @@ Japan,2024-03-19,BoJ ends negative rates and yield-curve control,FN
 Japan,2025-04-02,US 'Liberation Day' tariffs; global market turmoil,FN
 Japan,2025-09-07,Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025),FN
 Japan,2026-01-13,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",TP
+Japan,2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,FN
 Austria,2007-08-09,BNP Paribas freezes funds; global credit crunch begins,FN
 Austria,2008-09-15,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),FN
 Austria,2010-04-23,Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010),FN
@@ -178,8 +179,8 @@ France,2017-04-23,French election first round (Macron v Le Pen); OAT spread narr
 France,2018-06-14,ECB announces end of net asset purchases,FN
 France,2019-09-12,ECB cuts deposit rate to -0.5% and restarts QE,FN
 France,2020-02-24,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide + ECB launches PEPP (18 Mar 2020) + Franco-German proposal for joint EU recovery fund (NGEU) (18 May 2020),FN
-France,2022-02-24,Russia invades Ukraine,FN
-France,2022-06-09,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),TP
+France,2022-02-24,Russia invades Ukraine,TP
+France,2022-06-09,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),FN
 France,2023-03-10,Silicon Valley Bank fails; banking stress,FN
 France,2024-06-06,ECB starts cutting rates + Macron calls snap election (9 Jun 2024),FN
 France,2024-12-02,Barnier forces budget; government toppled (4 Dec),FN
@@ -326,8 +327,8 @@ South Korea,2024-10-11,BoK starts cutting rates + Martial law declared in South 
 South Korea,2025-04-02,US 'Liberation Day' tariffs; global market turmoil,FN
 South Korea,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",TP
 South Korea,2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz + BoK starts raising rates (16 Jul 2026),FN
-Spain,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",TP
-Spain,2026-06-11,ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),FN
+Spain,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",FN
+Spain,2026-06-11,ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),TP
 Switzerland,2013-05-22,US taper tantrum (Fed signals slower bond buying),TP
 Switzerland,2016-11-08,Trump elected US president; global bond sell-off,TP
 Switzerland,2020-02-24,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,FN

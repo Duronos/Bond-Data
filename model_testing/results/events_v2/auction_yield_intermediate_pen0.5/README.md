@@ -1,14 +1,14 @@
 # Breaks: auction yield, Intermediate bucket, penalty 0.5
 
-Breaks are scored against [events_v2.csv](../../../events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 122 breaks in 23 countries; 346 country-event pairs checked (9 more out of reach of any break, listed under Data analysed).
+Breaks are scored against [events_v2.csv](../../../events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 123 breaks in 23 countries; 347 country-event pairs checked (9 more out of reach of any break, listed under Data analysed).
 
 | | Model | Random baseline |
 |---|:-:|:-:|
-| Precision | **69%** (84 of 122 breaks) | 45% |
-| Recall | **24%** (84 of 346 events) | 16% |
-| F1 | **0.36** | 0.24 |
+| Precision | **67%** (83 of 123 breaks) | 45% |
+| Recall | **24%** (83 of 347 events) | 16% |
+| F1 | **0.35** | 0.24 |
 
-Confusion counts: **84 TP**, **38 FP**, **262 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
+Confusion counts: **83 TP**, **40 FP**, **264 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
 
 | Term | Meaning here |
 |---|---|
@@ -21,7 +21,7 @@ Confusion counts: **84 TP**, **38 FP**, **262 FN** (no true negatives: see below
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 92% accuracy on these 4,439 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 92% accuracy on these 4,445 months.
 
 ## Recall by event
 
@@ -32,7 +32,7 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins | 11 | 0 | 11 | 0% |
 | 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins + Fed starts cutting rates (18 Sep 2007) | 1 | 1 | 0 | 100% |
 | 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins + Northern Rock bank run; BoE emergency support (14 Sep 2007) | 1 | 0 | 1 | 0% |
-| 2007-12-04 | BoC starts cutting rates | 1 | 1 | 0 | 100% |
+| 2007-12-04 | BoC starts cutting rates | 1 | 0 | 1 | 0% |
 | 2007-12-06 | BoE starts cutting rates | 1 | 0 | 1 | 0% |
 | 2008-02-25 | Hungary abolishes forint band (free float) + MNB starts raising rates (31 Mar 2008) | 1 | 1 | 0 | 100% |
 | 2008-03-16 | Bear Stearns rescue; Fed lends to dealers | 1 | 0 | 1 | 0% |
@@ -54,10 +54,10 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2010-11-29 | MNB starts raising rates | 1 | 0 | 1 | 0% |
 | 2011-01-19 | NBP starts raising rates | 1 | 0 | 1 | 0% |
 | 2011-04-07 | ECB starts raising rates | 8 | 0 | 8 | 0% |
-| 2011-07-08 | Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) | 8 | 3 | 5 | 38% |
+| 2011-07-08 | Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) | 8 | 2 | 6 | 25% |
 | 2011-08-05 | S&P downgrades US after debt-ceiling crisis + Fed Operation Twist (21 Sep 2011) | 1 | 1 | 0 | 100% |
 | 2011-10-06 | BoE restarts QE | 1 | 0 | 1 | 0% |
-| 2011-10-31 | Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011) | 7 | 3 | 4 | 43% |
+| 2011-10-31 | Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011) | 7 | 4 | 3 | 57% |
 | 2011-10-31 | Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + Italian 10-year yield above 7%; Berlusconi resigns (12 Nov) (9 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011) | 1 | 0 | 1 | 0% |
 | 2011-11-17 | Hungary seeks IMF/EU aid; Moody's cuts to junk (24 Nov); MNB hikes (29 Nov) | 1 | 0 | 1 | 0% |
 | 2011-12-14 | Norges Bank starts cutting rates | 1 | 1 | 0 | 100% |
@@ -116,11 +116,11 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2021-10-27 | BoC ends QE | 1 | 1 | 0 | 100% |
 | 2021-11-03 | Fed starts tapering QE | 1 | 0 | 1 | 0% |
 | 2021-12-16 | BoE starts raising rates + Russia invades Ukraine (24 Feb 2022) | 1 | 0 | 1 | 0% |
-| 2022-02-24 | Russia invades Ukraine | 17 | 13 | 4 | 76% |
+| 2022-02-24 | Russia invades Ukraine | 17 | 14 | 3 | 82% |
 | 2022-02-24 | Russia invades Ukraine + BoC starts raising rates (2 Mar 2022) | 1 | 1 | 0 | 100% |
 | 2022-02-24 | Russia invades Ukraine + Fed starts raising rates (16 Mar 2022) + Fed announces QT from June (4 May 2022) | 1 | 1 | 0 | 100% |
 | 2022-06-09 | ECB announces end of QE and first hike + Draghi government collapses (resigns 21 Jul) (14 Jul 2022) + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) | 1 | 0 | 1 | 0% |
-| 2022-06-09 | ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) | 8 | 6 | 2 | 75% |
+| 2022-06-09 | ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) | 8 | 5 | 3 | 62% |
 | 2022-06-16 | SNB first hike since 2007 (exits negative rates Sep) | 1 | 1 | 0 | 100% |
 | 2022-07-21 | Nationalbank starts raising rates (exits negative rates 8 Sep) | 1 | 1 | 0 | 100% |
 | 2022-09-23 | UK mini-budget gilt crisis (BoE gilt buying 28 Sep) | 1 | 1 | 0 | 100% |
@@ -150,13 +150,13 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2025-09-17 | Fed resumes cutting after 9-month pause + Fed announces end of QT (1 Dec) (29 Oct 2025) | 1 | 0 | 1 | 0% |
 | 2026-01-13 | Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) | 1 | 1 | 0 | 100% |
 | 2026-02-24 | MNB starts cutting rates + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) + Orban loses election; forint and bonds rally (12 Apr 2026) | 1 | 0 | 1 | 0% |
-| 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges | 18 | 3 | 15 | 17% |
+| 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges | 18 | 2 | 16 | 11% |
 | 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges + Norges Bank starts raising rates (7 May 2026) | 1 | 0 | 1 | 0% |
 | 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026) | 1 | 0 | 1 | 0% |
-| 2026-06-11 | ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 11 | 0 | 11 | 0% |
+| 2026-06-11 | ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 11 | 1 | 10 | 9% |
 | 2026-06-11 | Nationalbank starts raising rates + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 1 | 0 | 1 | 0% |
 | 2026-06-18 | CNB starts raising rates + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 1 | 0 | 1 | 0% |
-| 2026-07-08 | US-Iran ceasefire collapses; new attacks in Strait of Hormuz | 6 | 0 | 6 | 0% |
+| 2026-07-08 | US-Iran ceasefire collapses; new attacks in Strait of Hormuz | 7 | 0 | 7 | 0% |
 | 2026-07-08 | US-Iran ceasefire collapses; new attacks in Strait of Hormuz + BoK starts raising rates (16 Jul 2026) | 1 | 0 | 1 | 0% |
 
 ## Scores by country
@@ -164,16 +164,16 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | Country | TP | FP | FN | Precision | Recall | F1 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | United States | 7 | 1 | 13 | 88% | 35% | 0.50 |
-| Canada | 8 | 1 | 8 | 89% | 50% | 0.64 |
+| Canada | 7 | 1 | 9 | 88% | 44% | 0.58 |
 | United Kingdom | 2 | 2 | 16 | 50% | 11% | 0.18 |
-| Germany | 4 | 1 | 17 | 80% | 19% | 0.31 |
-| Japan | 4 | 2 | 9 | 67% | 31% | 0.42 |
+| Germany | 4 | 2 | 17 | 67% | 19% | 0.30 |
+| Japan | 4 | 2 | 10 | 67% | 29% | 0.40 |
 | Austria | 3 | 3 | 18 | 50% | 14% | 0.22 |
 | Belgium | 3 | 1 | 12 | 75% | 20% | 0.32 |
 | Czech Republic | 3 | 2 | 13 | 60% | 19% | 0.29 |
 | Denmark | 3 | 2 | 8 | 60% | 27% | 0.37 |
 | Finland | 3 | 3 | 10 | 50% | 23% | 0.32 |
-| France | 3 | 1 | 21 | 75% | 12% | 0.21 |
+| France | 3 | 2 | 21 | 60% | 12% | 0.21 |
 | Hungary | 2 | 5 | 16 | 29% | 11% | 0.16 |
 | Ireland | 3 | 4 | 1 | 43% | 75% | 0.55 |
 | Italy | 6 | 1 | 17 | 86% | 26% | 0.40 |
@@ -195,6 +195,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Canada: 2011-08-01
 - United Kingdom: 2011-05-01
 - United Kingdom: 2016-02-01
+- Germany: 2009-11-01
 - Germany: 2022-10-01
 - Japan: 2011-06-01
 - Japan: 2024-11-01
@@ -210,6 +211,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Finland: 2017-11-01
 - Finland: 2018-11-01
 - France: 2012-03-01
+- France: 2022-10-01
 - Hungary: 2009-08-01
 - Hungary: 2012-12-01
 - Hungary: 2014-10-01
@@ -246,6 +248,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - United States: Fed resumes cutting after 9-month pause + Fed announces end of QT (1 Dec) (29 Oct 2025) (2025-09-17)
 - United States: US and Israel attack Iran; Strait of Hormuz closed, oil surges (2026-02-28)
 - Canada: BNP Paribas freezes funds; global credit crunch begins (2007-08-09)
+- Canada: BoC starts cutting rates (2007-12-04)
 - Canada: BoC starts raising rates (2010-06-01)
 - Canada: US taper tantrum (Fed signals slower bond buying) (2013-05-22)
 - Canada: Trump elected US president; global bond sell-off (2016-11-08)
@@ -272,7 +275,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Germany: BNP Paribas freezes funds; global credit crunch begins (2007-08-09)
 - Germany: Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010) (2010-04-23)
 - Germany: ECB starts raising rates (2011-04-07)
-- Germany: Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011) (2011-10-31)
+- Germany: Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) (2011-07-08)
 - Germany: ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012) (2012-07-26)
 - Germany: ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013) (2013-05-02)
 - Germany: ECB introduces negative interest rates (2014-06-05)
@@ -295,6 +298,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Japan: BoJ ends negative rates and yield-curve control (2024-03-19)
 - Japan: US 'Liberation Day' tariffs; global market turmoil (2025-04-02)
 - Japan: Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025) (2025-09-07)
+- Japan: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
 - Austria: BNP Paribas freezes funds; global credit crunch begins (2007-08-09)
 - Austria: Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008) (2008-09-15)
 - Austria: Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010) (2010-04-23)
@@ -369,7 +373,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - France: ECB announces end of net asset purchases (2018-06-14)
 - France: ECB cuts deposit rate to -0.5% and restarts QE (2019-09-12)
 - France: COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide + ECB launches PEPP (18 Mar 2020) + Franco-German proposal for joint EU recovery fund (NGEU) (18 May 2020) (2020-02-24)
-- France: Russia invades Ukraine (2022-02-24)
+- France: ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) (2022-06-09)
 - France: Silicon Valley Bank fails; banking stress (2023-03-10)
 - France: ECB starts cutting rates + Macron calls snap election (9 Jun 2024) (2024-06-06)
 - France: Barnier forces budget; government toppled (4 Dec) (2024-12-02)
@@ -482,7 +486,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - South Korea: BoK starts cutting rates + Martial law declared in South Korea (3 Dec 2024) (2024-10-11)
 - South Korea: US 'Liberation Day' tariffs; global market turmoil (2025-04-02)
 - South Korea: US-Iran ceasefire collapses; new attacks in Strait of Hormuz + BoK starts raising rates (16 Jul 2026) (2026-07-08)
-- Spain: ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) (2026-06-11)
+- Spain: US and Israel attack Iran; Strait of Hormuz closed, oil surges (2026-02-28)
 - Switzerland: COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide (2020-02-24)
 - Switzerland: Silicon Valley Bank fails; banking stress + Credit Suisse rescued by UBS takeover (19 Mar 2023) (2023-03-10)
 - Switzerland: SNB starts cutting rates (2024-03-21)
@@ -500,7 +504,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 Gaps of up to 6 months without an auction are filled with a straight line; a longer gap splits the series, and each stretch of at least 18 months is analysed on its own. A break can't be placed within 6 months of a stretch's start or end. Events are checked when they fall inside a stretch and a break could be placed within ±3 months of them; the others can't be detected by any model, so they are left out instead of counted as misses:
 
 - United States: US-Iran ceasefire collapses; new attacks in Strait of Hormuz + Fed starts raising rates (16 Sep 2026) (2026-07-08)
-- Japan: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
+- Canada: BoC starts raising rates (2026-10-28)
 - Belgium: ECB cuts deposit rate to -0.5% and restarts QE (2019-09-12)
 - Belgium: ECB starts cutting rates (2024-06-06)
 - Finland: Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010) (2010-04-23)
@@ -511,29 +515,29 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 
 | Country | Months analysed |
 |---|---|
-| United States | 2006-11 to 2026-09 |
-| Canada | 2007-05 to 2026-10 |
-| United Kingdom | 2006-11 to 2026-10 |
-| Germany | 2006-11 to 2026-10 |
-| Japan | 2006-11 to 2026-09 |
-| Austria | 2007-02 to 2026-10 |
-| Belgium | 2006-11 to 2019-11, 2024-06 to 2026-10 |
-| Czech Republic | 2006-11 to 2026-10 |
-| Denmark | 2009-04 to 2014-09, 2015-10 to 2026-10 |
-| Finland | 2010-04 to 2012-10, 2015-11 to 2019-04, 2020-03 to 2026-10 |
-| France | 2007-01 to 2026-10 |
-| Hungary | 2006-11 to 2026-10 |
+| United States | 2006-12 to 2026-09 |
+| Canada | 2007-05 to 2026-11 |
+| United Kingdom | 2007-02 to 2026-11 |
+| Germany | 2007-02 to 2026-11 |
+| Japan | 2006-12 to 2026-10 |
+| Austria | 2007-02 to 2026-11 |
+| Belgium | 2007-03 to 2019-11, 2024-06 to 2026-11 |
+| Czech Republic | 2006-12 to 2026-11 |
+| Denmark | 2009-04 to 2014-09, 2015-10 to 2026-11 |
+| Finland | 2010-04 to 2012-10, 2015-11 to 2019-04, 2020-03 to 2026-11 |
+| France | 2007-01 to 2026-11 |
+| Hungary | 2006-12 to 2026-11 |
 | Ireland | 2009-03 to 2010-09, 2016-05 to 2018-11, 2019-07 to 2021-11 |
-| Italy | 2006-12 to 2026-10 |
-| Lithuania | 2009-10 to 2026-10 |
-| Netherlands | 2007-03 to 2019-01, 2019-09 to 2026-10 |
-| Norway | 2006-11 to 2026-10 |
-| Poland | 2006-12 to 2026-10 |
-| Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-10 |
-| South Korea | 2018-01 to 2026-10 |
-| Spain | 2025-01 to 2026-09 |
-| Switzerland | 2012-03 to 2014-10, 2016-04 to 2018-01, 2019-09 to 2026-10 |
-| European Union | 2021-09 to 2026-10 |
+| Italy | 2006-12 to 2026-11 |
+| Lithuania | 2009-10 to 2026-11 |
+| Netherlands | 2007-03 to 2019-01, 2019-09 to 2026-11 |
+| Norway | 2007-01 to 2026-11 |
+| Poland | 2006-12 to 2026-11 |
+| Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-11 |
+| South Korea | 2018-01 to 2026-11 |
+| Spain | 2025-01 to 2026-11 |
+| Switzerland | 2012-03 to 2014-10, 2016-04 to 2018-01, 2019-09 to 2026-11 |
+| European Union | 2021-09 to 2026-11 |
 
 ## Files
 

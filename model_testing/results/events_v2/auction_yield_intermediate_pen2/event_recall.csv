@@ -36,7 +36,7 @@ date,event,countries_checked,tp,fn,recall
 2012-04-23,Dutch government collapses over budget cuts,1,0,1,0.0
 2012-06-27,CNB resumes cutting rates (first cut since May 2010),1,0,1,0.0
 2012-07-05,Danmarks Nationalbank introduces negative rates,1,0,1,0.0
-2012-07-26,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),8,1,7,0.12
+2012-07-26,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),8,2,6,0.25
 2012-08-28,MNB starts cutting rates,1,1,0,1.0
 2012-09-13,Fed announces QE3,1,0,1,0.0
 2012-11-07,NBP starts cutting rates,1,1,0,1.0
@@ -122,11 +122,11 @@ date,event,countries_checked,tp,fn,recall
 2025-09-17,Fed resumes cutting after 9-month pause + Fed announces end of QT (1 Dec) (29 Oct 2025),1,0,1,0.0
 2026-01-13,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",1,1,0,1.0
 2026-02-24,"MNB starts cutting rates + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) + Orban loses election; forint and bonds rally (12 Apr 2026)",1,0,1,0.0
-2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",18,2,16,0.11
+2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",18,1,17,0.06
 2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges + Norges Bank starts raising rates (7 May 2026)",1,0,1,0.0
 2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026)",1,0,1,0.0
-2026-06-11,ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),11,0,11,0.0
+2026-06-11,ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),11,1,10,0.09
 2026-06-11,Nationalbank starts raising rates + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),1,0,1,0.0
 2026-06-18,CNB starts raising rates + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),1,0,1,0.0
-2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,6,0,6,0.0
+2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,7,0,7,0.0
 2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz + BoK starts raising rates (16 Jul 2026),1,0,1,0.0

@@ -21,7 +21,7 @@ Confusion counts: **50 TP**, **42 FP**, **86 FN** (no true negatives: see below)
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 4,439 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 4,445 months.
 
 ## Recall by event
 
@@ -111,8 +111,8 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 - Poland: 2019-02-01
 - South Korea: 2019-04-01
 - South Korea: 2024-08-01
-- South Korea: 2026-01-01
-- Spain: 2026-03-01
+- South Korea: 2025-12-01
+- Spain: 2026-06-01
 - Switzerland: 2012-09-01
 - Switzerland: 2016-10-01
 - Switzerland: 2024-08-01
@@ -212,29 +212,29 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 
 | Country | Months analysed |
 |---|---|
-| United States | 2006-11 to 2026-09 |
-| Canada | 2007-05 to 2026-10 |
-| United Kingdom | 2006-11 to 2026-10 |
-| Germany | 2006-11 to 2026-10 |
-| Japan | 2006-11 to 2026-09 |
-| Austria | 2007-02 to 2026-10 |
-| Belgium | 2006-11 to 2019-11, 2024-06 to 2026-10 |
-| Czech Republic | 2006-11 to 2026-10 |
-| Denmark | 2009-04 to 2014-09, 2015-10 to 2026-10 |
-| Finland | 2010-04 to 2012-10, 2015-11 to 2019-04, 2020-03 to 2026-10 |
-| France | 2007-01 to 2026-10 |
-| Hungary | 2006-11 to 2026-10 |
+| United States | 2006-12 to 2026-09 |
+| Canada | 2007-05 to 2026-11 |
+| United Kingdom | 2007-02 to 2026-11 |
+| Germany | 2007-02 to 2026-11 |
+| Japan | 2006-12 to 2026-10 |
+| Austria | 2007-02 to 2026-11 |
+| Belgium | 2007-03 to 2019-11, 2024-06 to 2026-11 |
+| Czech Republic | 2006-12 to 2026-11 |
+| Denmark | 2009-04 to 2014-09, 2015-10 to 2026-11 |
+| Finland | 2010-04 to 2012-10, 2015-11 to 2019-04, 2020-03 to 2026-11 |
+| France | 2007-01 to 2026-11 |
+| Hungary | 2006-12 to 2026-11 |
 | Ireland | 2009-03 to 2010-09, 2016-05 to 2018-11, 2019-07 to 2021-11 |
-| Italy | 2006-12 to 2026-10 |
-| Lithuania | 2009-10 to 2026-10 |
-| Netherlands | 2007-03 to 2019-01, 2019-09 to 2026-10 |
-| Norway | 2006-11 to 2026-10 |
-| Poland | 2006-12 to 2026-10 |
-| Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-10 |
-| South Korea | 2018-01 to 2026-10 |
-| Spain | 2025-01 to 2026-09 |
-| Switzerland | 2012-03 to 2014-10, 2016-04 to 2018-01, 2019-09 to 2026-10 |
-| European Union | 2021-09 to 2026-10 |
+| Italy | 2006-12 to 2026-11 |
+| Lithuania | 2009-10 to 2026-11 |
+| Netherlands | 2007-03 to 2019-01, 2019-09 to 2026-11 |
+| Norway | 2007-01 to 2026-11 |
+| Poland | 2006-12 to 2026-11 |
+| Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-11 |
+| South Korea | 2018-01 to 2026-11 |
+| Spain | 2025-01 to 2026-11 |
+| Switzerland | 2012-03 to 2014-10, 2016-04 to 2018-01, 2019-09 to 2026-11 |
+| European Union | 2021-09 to 2026-11 |
 
 ## Files
 

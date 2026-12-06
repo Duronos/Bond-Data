@@ -25,8 +25,9 @@ analysed, and not within 6 months of the stretch's start or end. The others
 are listed with ruptures_could_see = False.
 
 Writes into each list's folder: comparison.json (the numbers),
-comparison.csv (every break side by side, main setting) and
-llm_vs_ruptures.png.
+comparison.csv (every break side by side, main setting),
+llm_vs_ruptures.png, and review.md / review.csv (every LLM break with the
+events_v2.csv events within ±3 months of it, and the events it missed).
 """
 
 import json
@@ -119,14 +120,15 @@ def compare(LLM: Path, name: str):
     for events_file, months in EVENT_LISTS:
         events = pd.read_csv(HERE / events_file, parse_dates=["date"])
         relevant = {c: breaks.relevant_events(events, c) for c in stretches}
-        scores[events_file], outcomes = {}, {}
+        scores[events_file], outcomes, event_outcomes = {}, {}, {}
         for key, found in [("ruptures", rup), ("llm", llm), ("llm_high_confidence", llm[llm["confidence"] == "high"]),
                            ("llm_medium_confidence", llm[llm["confidence"] == "medium"]),
                            ("llm_low_confidence", llm[llm["confidence"] == "low"])]:
-            stats, rows, _ = scoring.evaluate(by_country(found), stretches, relevant,
-                                              tolerance=pd.Timedelta(days=31 * months))
+            stats, rows, event_rows = scoring.evaluate(by_country(found), stretches, relevant,
+                                                       tolerance=pd.Timedelta(days=31 * months))
             scores[events_file][key] = stats
             outcomes[key] = {(r["country"], pd.Timestamp(r["break_month"])): r for r in rows}
+            event_outcomes[key] = event_rows
 
     # 2. Agreement at each penalty, the LLM's list as reference.
     overlap = []
@@ -185,7 +187,125 @@ def compare(LLM: Path, name: str):
     }
     (LLM / "comparison.json").write_text(json.dumps(summary, indent=2, default=str), encoding="utf-8")
     chart(scores, overlap, LLM / "llm_vs_ruptures.png", name)
+    review(LLM, name, all_llm, seen, outcomes["llm"], event_outcomes["llm"], dict(pairs), rup)
     print(name, json.dumps(summary, indent=2, default=str))
+
+
+def cell(text) -> str:
+    """Text safe inside a markdown table cell."""
+    return str(text).replace("|", "/").replace("\n", " ")
+
+
+def review(folder: Path, name: str, all_llm: pd.DataFrame, seen: pd.Series, outcomes: dict,
+           event_rows: list, paired: dict, rup: pd.DataFrame):
+    """
+    review.md / review.csv: every LLM break next to every events_v2.csv event
+    within the window (the one it was matched to marked), the ruptures break
+    it pairs with, and per country the events no LLM break matched.
+    """
+    events_file, months = EVENT_LISTS[-1]
+    window = pd.Timedelta(days=31 * months)
+    events = pd.read_csv(HERE / events_file, parse_dates=["date"])
+    # Which LLM break each event went to (one-to-one), to show "taken by" on the others.
+    taken = {(r["country"], pd.Timestamp(r["event_date"]), r["event"]): pd.Timestamp(r["break_month"])
+             for r in outcomes.values() if r["outcome"] == "TP"}
+
+    rows = []
+    for i, b in all_llm.sort_values(["country", "break_month"]).iterrows():
+        country, month = b["country"], b["break_month"]
+        o = outcomes.get((country, month)) if seen[i] else None
+        if o is None:
+            result = "not scored (edge of data)"
+        elif o["outcome"] == "TP":
+            result = "match"
+        else:
+            result = "no event left" if o["note"] else "no event"
+        near = breaks.relevant_events(events, country)
+        near = near[(near["date"] - month).abs() <= window].sort_values("date")
+        listed = []
+        for ev in near.itertuples():
+            off = (ev.date - month).days / 30.4
+            tag = ""
+            if o is not None and o["outcome"] == "TP" and o["event"] == ev.event \
+                    and pd.Timestamp(o["event_date"]) == ev.date:
+                tag = "matched"
+            elif (owner := taken.get((country, ev.date, ev.event))) is not None:
+                tag = f"matched to the {owner:%Y-%m} break"
+            listed.append({"date": ev.date, "event": ev.event, "months_off": off, "tag": tag})
+        r = rup.loc[paired[i], "break_month"] if i in paired else None
+        rows.append({"country": country, "break_month": month, "direction": b["direction"],
+                     "cause": b["cause"], "cause_month": b["cause_month"], "confidence": b["confidence"],
+                     "result": result, "events": listed, "ruptures_break": r})
+
+    # review.csv: flat, events joined.
+    flat = pd.DataFrame([{
+        **{k: v for k, v in r.items() if k != "events"},
+        "break_month": f"{r['break_month']:%Y-%m}",
+        "ruptures_break": f"{r['ruptures_break']:%Y-%m}" if r["ruptures_break"] is not None else "",
+        "events_within_window": " | ".join(f"{e['date']:%Y-%m-%d} {e['event']}"
+                                           + (f" [{e['tag']}]" if e["tag"] else "") for e in r["events"]),
+    } for r in rows])
+    flat.to_csv(folder / "review.csv", index=False)
+
+    # review.md
+    missed = pd.DataFrame(event_rows)
+    missed = missed[missed["outcome"] == "FN"] if len(missed) else missed
+    icon = {"match": "✅ match", "no event": "❌ no event", "no event left": "❌ no event left",
+            "not scored (edge of data)": "– not scored"}
+    countries = sorted({r["country"] for r in rows} | set(missed["country"] if len(missed) else []))
+    out = [f"# Review: every {name} break and the events around it", "",
+           f"One row per break the {name} marked ([breaks.csv](breaks.csv)), with every event in "
+           f"[{events_file}](../../{events_file}) for that country within ±{months} months of it. "
+           "Scored one break per event, as in [README.md](README.md).", "",
+           "- **✅ match**: the break was matched to the **bold** event (a true positive).",
+           "- **❌ no event**: no event within the window (a false positive).",
+           "- **❌ no event left**: events are near, but each was matched to another break "
+           "(one break per event).",
+           "- **– not scored**: within 6 months of the start or end of the data, where ruptures "
+           "can't place a break, so it isn't counted.",
+           "- **Events**: date, name and how far from the break (+2.0 mo = two months after it). "
+           "Merged events (less than 3 months apart) are dated at the first; the later ones are "
+           "in brackets with their own dates.",
+           "- **Ruptures**: the ruptures break (penalty 2) paired with it, within ±6 months.",
+           f"- **Missed events** under each country: events no {name} break was matched to "
+           "(false negatives).", "",
+           "| Country | Breaks | ✅ | ❌ | Not scored | Missed events |", "|---|:-:|:-:|:-:|:-:|:-:|"]
+    for c in countries:
+        mine = [r for r in rows if r["country"] == c]
+        n_miss = int((missed["country"] == c).sum()) if len(missed) else 0
+        anchor = c.lower().replace(" ", "-")
+        out.append(f"| [{c}](#{anchor}) | {len(mine)} | {sum(r['result'] == 'match' for r in mine)} | "
+                   f"{sum(r['result'].startswith('no event') for r in mine)} | "
+                   f"{sum(r['result'].startswith('not scored') for r in mine)} | {n_miss} |")
+    for c in countries:
+        mine = [r for r in rows if r["country"] == c]
+        out += ["", f"## {c}", ""]
+        if mine:
+            out += ["| Break | LLM's cause (its date, confidence) | Result | Events within "
+                    f"±{months} months | Ruptures |", "|---|---|---|---|---|"]
+            for r in mine:
+                arrow = "↑" if r["direction"] == "up" else "↓"
+                cause = cell(r["cause"]) + (f" ({r['cause_month']}, {r['confidence']})" if r["cause_month"]
+                                            else f" ({r['confidence']})")
+                evs = []
+                for e in r["events"]:
+                    text = f"{e['date']:%Y-%m-%d} {cell(e['event'])} ({e['months_off']:+.1f} mo)"
+                    if e["tag"] == "matched":
+                        text = f"**{text}**"
+                    elif e["tag"]:
+                        text += f" *{e['tag']}*"
+                    evs.append(text)
+                rb = f"{r['ruptures_break']:%Y-%m}" if r["ruptures_break"] is not None else ""
+                out.append(f"| {r['break_month']:%Y-%m} {arrow} | {cause} | {icon[r['result']]} | "
+                           f"{'<br>'.join(evs) or '–'} | {rb} |")
+        else:
+            out.append(f"No {name} breaks.")
+        if len(missed):
+            m = missed[missed["country"] == c].sort_values("date")
+            if len(m):
+                out += ["", f"Missed events ({len(m)}):", ""]
+                out += [f"- {pd.Timestamp(d):%Y-%m-%d} {cell(e)}" for d, e in zip(m["date"], m["event"])]
+    (folder / "review.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
 def chart(scores: dict, overlap: list, path: Path, name: str):

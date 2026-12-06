@@ -52,6 +52,7 @@ United Kingdom,2023-03-10,Silicon Valley Bank fails; banking stress,FN
 United Kingdom,2024-08-01,BoE starts cutting rates,FN
 United Kingdom,2025-04-02,US 'Liberation Day' tariffs; global market turmoil,FN
 United Kingdom,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026)",FN
+United Kingdom,2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,FN
 Germany,2007-08-09,BNP Paribas freezes funds; global credit crunch begins,FN
 Germany,2008-09-15,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),FN
 Germany,2010-04-23,Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010),TP
@@ -86,6 +87,7 @@ Japan,2024-03-19,BoJ ends negative rates and yield-curve control,FN
 Japan,2025-04-02,US 'Liberation Day' tariffs; global market turmoil,TP
 Japan,2025-09-07,Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025),FN
 Japan,2026-01-13,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",FN
+Japan,2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,FN
 Austria,2008-09-15,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),FN
 Austria,2010-04-23,Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010),FN
 Austria,2011-04-07,ECB starts raising rates,FN
@@ -120,7 +122,7 @@ Belgium,2024-06-06,ECB starts cutting rates,FN
 Belgium,2025-03-04,Germany agrees debt-brake reform and EUR 500bn fund; worst Bund sell-off since 1990 + US 'Liberation Day' tariffs; global market turmoil (2 Apr 2025),FN
 Belgium,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",TP
 Belgium,2026-06-11,ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026),FN
-Czech Republic,2007-08-09,BNP Paribas freezes funds; global credit crunch begins,FN
+Czech Republic,2007-08-09,BNP Paribas freezes funds; global credit crunch begins,TP
 Czech Republic,2013-05-22,US taper tantrum (Fed signals slower bond buying),FN
 Czech Republic,2013-11-07,CNB sets koruna floor (27 per euro),FN
 Czech Republic,2016-11-08,Trump elected US president; global bond sell-off,FN
@@ -258,9 +260,10 @@ Poland,2013-05-22,US taper tantrum (Fed signals slower bond buying),FN
 Poland,2014-10-08,NBP resumes cutting rates,FN
 Poland,2016-11-08,Trump elected US president; global bond sell-off,TP
 Poland,2020-02-24,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,FN
-Poland,2023-09-06,NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023),TP
-Poland,2025-04-02,US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025),FN
-Poland,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",FN
+Poland,2023-09-06,NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023),FN
+Poland,2025-04-02,US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025),TP
+Poland,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",TP
+Poland,2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,FN
 Slovakia,2011-07-08,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),FN
 Slovakia,2011-10-31,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),FN
 Slovakia,2012-07-26,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),TP
@@ -301,6 +304,7 @@ Switzerland,2023-03-10,Silicon Valley Bank fails; banking stress + Credit Suisse
 Switzerland,2024-03-21,SNB starts cutting rates,FN
 Switzerland,2025-04-02,US 'Liberation Day' tariffs; global market turmoil,FN
 Switzerland,2026-02-28,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",FN
+Switzerland,2026-07-08,US-Iran ceasefire collapses; new attacks in Strait of Hormuz,FN
 European Union,2023-03-10,Silicon Valley Bank fails; banking stress,FN
 European Union,2024-06-06,ECB starts cutting rates,FN
 European Union,2025-03-04,Germany agrees debt-brake reform and EUR 500bn fund; worst Bund sell-off since 1990 + US 'Liberation Day' tariffs; global market turmoil (2 Apr 2025),TP

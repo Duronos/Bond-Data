@@ -13,13 +13,15 @@ monthly 2-10 year auction yields and marked break dates and their causes
 for the rules and the file hash that shows the list wasn't edited afterwards.
 
 The LLM's list was made on the run of 19 November 2026. The comparison below
-uses the run of 22 November 2026, after a code review fixed several data
+uses the run of 6 December 2026, after a code review fixed several data
 problems (Italian dates, Slovak yields for 2009-2016 that were missing
 before, a Finnish typo and others; see the main README) and made ruptures
 consider every month as a break date. The LLM's list wasn't redone, so it
 has no Slovak breaks before 2017.
 
 - [breaks.csv](breaks.csv): the LLM's 148 breaks, each with a cause and a confidence
+- [review.md](review.md): every LLM break with the events within ±3 months
+  of it, and the events it missed ([review.csv](review.csv))
 - [comparison.csv](comparison.csv): LLM and ruptures breaks side by side (main setting)
 - [comparison.json](comparison.json): the numbers below
 - [llm_vs_ruptures.png](llm_vs_ruptures.png): the chart below
@@ -40,35 +42,35 @@ Accuracy isn't used: almost every month is a true negative, so it would be
 
 Only the LLM's breaks that ruptures could have found count: inside a
 stretch of data ruptures analyses, and not within 6 months of the
-stretch's start or end (ruptures can't put a break there). That leaves 133
-of the 148; of the other 15, 7 are in the last few months of data and the
+stretch's start or end (ruptures can't put a break there). That leaves 135
+of the 148; of the other 13, 5 are in the last few months of data and the
 rest near the edges of a stretch (Ireland, which auctions rarely, has 3).
 
 ![Ruptures and the LLM scored against events and against each other](llm_vs_ruptures.png)
 
 ## Headline
 
-**Against known events, events_v2.csv** (±3 months, 346 country-event
+**Against known events, events_v2.csv** (±3 months, 347 country-event
 pairs; 9 more are too close to the start or end of the data for any break
 to reach and are left out):
 
 | | TP | FP | FN | Precision | Recall | F1 | Random precision | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Ruptures, penalty 2 (59 breaks) | 39 | 20 | 307 | 66% | 11% | 0.19 | 45% | 0.13 | ≤ 0.001 |
-| LLM, all (133) | 93 | 40 | 253 | 70% | 27% | 0.39 | 45% | 0.25 | ≤ 0.001 |
-| LLM, high confidence (56) | 54 | 2 | 292 | 96% | 16% | 0.27 | 46% | 0.13 | ≤ 0.001 |
-| LLM, medium confidence (58) | 29 | 29 | 317 | 50% | 8% | 0.14 | 44% | 0.13 | 0.20 |
-| LLM, low confidence (19) | 10 | 9 | 336 | 53% | 3% | 0.05 | 44% | 0.05 | 0.30 |
+| Ruptures, penalty 2 (59 breaks) | 40 | 19 | 307 | 68% | 12% | 0.20 | 46% | 0.13 | ≤ 0.001 |
+| LLM, all (135) | 95 | 40 | 252 | 70% | 27% | 0.39 | 46% | 0.25 | ≤ 0.001 |
+| LLM, high confidence (56) | 54 | 2 | 293 | 96% | 16% | 0.27 | 46% | 0.13 | ≤ 0.001 |
+| LLM, medium confidence (58) | 29 | 29 | 318 | 50% | 8% | 0.14 | 44% | 0.13 | 0.24 |
+| LLM, low confidence (21) | 12 | 9 | 335 | 57% | 3% | 0.07 | 45% | 0.05 | 0.18 |
 
 **Against the first list, events.csv** (±6 months, 136 country-event pairs):
 
 | | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Ruptures, penalty 2 (59 breaks) | 37 | 22 | 99 | 63% | 27% | 0.38 | 0.19 | ≤ 0.001 |
-| LLM, all (133) | 60 | 73 | 76 | 45% | 44% | 0.45 | 0.29 | ≤ 0.001 |
+| LLM, all (135) | 60 | 75 | 76 | 44% | 44% | 0.44 | 0.29 | ≤ 0.001 |
 | LLM, high confidence (56) | 40 | 16 | 96 | 71% | 29% | 0.42 | 0.16 | ≤ 0.001 |
-| LLM, medium confidence (58) | 19 | 39 | 117 | 33% | 14% | 0.20 | 0.18 | 0.41 |
-| LLM, low confidence (19) | 1 | 18 | 135 | 5% | 1% | 0.01 | 0.08 | 1.00 |
+| LLM, medium confidence (58) | 19 | 39 | 117 | 33% | 14% | 0.20 | 0.19 | 0.42 |
+| LLM, low confidence (21) | 1 | 20 | 135 | 5% | 1% | 0.01 | 0.09 | 1.00 |
 
 (The events.csv numbers are a little lower than in the first version of
 this page: euro-area events now apply to a country only from the day it
@@ -79,24 +81,24 @@ only, FN = LLM only):
 
 | Ruptures setting | TP | FP | FN | Precision | Recall | F1 | Recall of LLM high / medium / low |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Penalty 0.5 | 90 | 32 | 43 | 74% | 68% | 0.71 | 89% / 57% / 37% |
-| Penalty 1 | 73 | 19 | 60 | 79% | 55% | 0.65 | 68% / 48% / 37% |
-| Penalty 2 | 49 | 10 | 84 | 83% | 37% | 0.51 | 48% / 31% / 21% |
+| Penalty 0.5 | 90 | 33 | 45 | 73% | 67% | 0.70 | 89% / 57% / 33% |
+| Penalty 1 | 73 | 19 | 62 | 79% | 54% | 0.64 | 68% / 48% / 33% |
+| Penalty 2 | 50 | 9 | 85 | 85% | 37% | 0.52 | 48% / 33% / 19% |
 
-- **They agree on the big breaks.** At penalty 2, 83% of ruptures' breaks
+- **They agree on the big breaks.** At penalty 2, 85% of ruptures' breaks
   are in the LLM's list (precision); ruptures finds 37% of the LLM's
   breaks (recall), and 48% of its high-confidence ones. At penalty 0.5 F1
-  rises to 0.71.
+  rises to 0.70.
 - **The LLM's high-confidence breaks are almost all real events.** Against
   events_v2.csv, 54 of 56 are within 3 months of one (96%, random 46%),
   against 71% on the first list: most of their causes are a country's own
   central bank or politics, which the first list didn't have. Ruptures'
-  precision stays about the same (66%). The medium and low-confidence
+  precision stays about the same (68%). The medium and low-confidence
   breaks are no better than random on either list. Caveat: the LLM chose
   its breaks knowing the same history the events come from.
-- **On causes they agree a little over half the time.** Of the 35 pairs
+- **On causes they agree a little over half the time.** Of the 36 pairs
   where ruptures' break matches an event in events_v2.csv, the LLM's cause
-  is dated within 3 months of that event in 20.
+  is dated within 3 months of that event in 21.
 
 ## Where they differ, and what it shows
 
@@ -118,9 +120,9 @@ events and a ±3 month window, so these are no longer credited to a global
 event (the Czech break is now an FP, just over 4 months after the CNB's
 first hike).
 
-**Ruptures only (the 10 FPs against the LLM's list):** Germany 2009-10, Japan 2009-09, Norway
+**Ruptures only (the 9 FPs against the LLM's list):** Germany 2009-10, Norway
 2010-03, Finland 2017-11 and 2018-11, Switzerland 2016-10, Belgium 2026-03,
-plus three the LLM couldn't or didn't judge: Spain 2026-03 (the series only
+plus three the LLM couldn't or didn't judge: Spain 2026-06 (the series only
 starts in 2025, so the LLM skipped it) and Slovakia 2012-02 and 2014-03 (no
 Slovak yields before 2017 when the LLM made its list).
 

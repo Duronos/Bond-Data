@@ -12,11 +12,9 @@ For the **last 12 months** nothing is averaged: every single auction is shown
 as a dot, next to the **daily market yield** for the same maturity wherever the
 country publishes one, so moves between auctions show up too.
 
-**Data as of 22 November 2026.** The refresh of 23 November was skipped:
-France's source, Agence France Trésor, returned errors (HTTP 503) all
-morning, and a run without France would also drop it from the global
-charts. The analysis was rerun on the 22 November data; the next refresh
-will bring every country up to date.
+**Data as of 6 December 2026.** US auction results stop at 15 October
+2026: the Treasury's Fiscal Data API has published no results for later
+auctions yet (checked 6 December).
 
 ![10-year government bond yields: daily market vs every auction, last 12 months](results/auctions/global/global_10year_recent_yield_12m.png)
 
@@ -714,40 +712,40 @@ break would score 92% accuracy here (97% on the old list).
 
 #### Results
 
-Data of 22 November 2026; auction yields, 2–10 year bucket, penalty 2;
-59 breaks in 22 countries, scored against events_v2.csv (346 country-event
+Data of 6 December 2026; auction yields, 2–10 year bucket, penalty 2;
+59 breaks in 22 countries, scored against events_v2.csv (347 country-event
 pairs checked; 9 more are too close to the start or end of the data for any
 break to reach, and are left out):
 
 | | Ruptures | Random baseline |
 |---|:-:|:-:|
-| Precision | **66%** (39 TP of 59 breaks) | 45% |
-| Recall | **11%** (39 TP of 346 events) | 8% |
-| F1 | **0.19** | 0.13 |
+| Precision | **68%** (40 TP of 59 breaks) | 46% |
+| Recall | **12%** (40 TP of 347 events) | 8% |
+| F1 | **0.20** | 0.13 |
 
-39 TP, 20 FP, 307 FN; p-value ≤ 0.001 (no random draw did as well).
+40 TP, 19 FP, 307 FN; p-value ≤ 0.001 (no random draw did as well).
 
 ![Precision vs recall for each setting, events_v2.csv](model_testing/results/events_v2/settings_comparison.png)
 
 | Setting | events_v2.csv (±3 months): TP / FP / FN | Precision | Recall | F1 | Random F1 | events.csv (±6): TP / FP / FN | F1 | Random F1 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Yields 2–10Y, penalty 0.5 | 84 / 38 / 262 | 69% | 24% | 0.36 | 0.24 | 65 / 57 / 71 | 0.50 | 0.27 |
-| Yields 2–10Y, penalty 1 | 63 / 29 / 283 | 68% | 18% | 0.29 | 0.19 | 50 / 42 / 86 | 0.44 | 0.24 |
-| Yields 2–10Y, penalty 2 | 39 / 20 / 307 | 66% | 11% | 0.19 | 0.13 | 37 / 22 / 99 | 0.38 | 0.19 |
-| Yields 10Y+, penalty 2 | 47 / 21 / 260 | 69% | 15% | 0.25 | 0.15 | 34 / 34 / 84 | 0.37 | 0.20 |
-| Bid-to-cover 2–10Y, penalty 2 | 3 / 8 / 301 | 27% | 1% | 0.02 | 0.03 | 3 / 8 / 113 | 0.05 | 0.05 |
+| Yields 2–10Y, penalty 0.5 | 83 / 40 / 264 | 67% | 24% | 0.35 | 0.24 | 66 / 57 / 70 | 0.51 | 0.28 |
+| Yields 2–10Y, penalty 1 | 63 / 29 / 284 | 68% | 18% | 0.29 | 0.19 | 50 / 42 / 86 | 0.44 | 0.24 |
+| Yields 2–10Y, penalty 2 | 40 / 19 / 307 | 68% | 12% | 0.20 | 0.13 | 37 / 22 / 99 | 0.38 | 0.19 |
+| Yields 10Y+, penalty 2 | 49 / 20 / 262 | 71% | 16% | 0.26 | 0.16 | 34 / 35 / 84 | 0.36 | 0.20 |
+| Bid-to-cover 2–10Y, penalty 2 | 3 / 6 / 302 | 33% | 1% | 0.02 | 0.03 | 2 / 7 / 114 | 0.03 | 0.04 |
 
 - **Ruptures finds real turning points, but only the big ones.** About two
-  thirds of its breaks are within 3 months of an event (random: 45%), and
+  thirds of its breaks are within 3 months of an event (random: 46%), and
   every yield setting beats random (p ≤ 0.001). But recall is low: most
   events in the longer list (a country's first 25bp cut, a rating change)
   don't move 2–10 year yields enough, next to each country's 20-year
   range, to show up as a break.
 - **Penalty 0.5 has the best F1** on both lists; penalty 2 finds fewer
   breaks at about the same precision.
-- **Recall by type of event** (penalty 2): geopolitical 17%, political
-  13%, monetary 12%, financial 8%, fiscal 6%. At penalty 0.5 geopolitical
-  rises to 39%.
+- **Recall by type of event** (penalty 2): geopolitical 15%, political
+  13%, monetary 13%, financial 8%, fiscal 6%. At penalty 0.5 geopolitical
+  rises to 38%.
 - **Big misses:** COVID (0 of 19 countries), SVB and Credit Suisse 2023
   (0 of 19), the 2007 credit crunch (0 of 13), the 2010 Greek bailout
   (0 of 8) and Trump's 2016 election (1 of 19). Best: Lehman (5 of 13) and
@@ -756,9 +754,9 @@ break to reach, and are left out):
   are one event, dated at the first. The Fed's first hike (Mar 2022) is
   merged into the Ukraine invasion (Feb 2022), so the US break of June
   2022 is more than 3 months from it and counts as an FP.
-- **Bid-to-cover is no better than random** on either list (p = 0.94 and
-  0.67), so demand breaks have other causes.
-- **False positives** are the leads: Norway March 2010, Japan December
+- **Bid-to-cover is no better than random** on either list (p = 0.85 and
+  0.76), so demand breaks have other causes.
+- **False positives** are the leads: Norway March 2010, Japan June
   2014, Hungary June 2014, Finland 2017 and 2018, Switzerland August 2024
   and others in `breaks.csv`.
 - **On the old 14-event list** the same breaks score F1 0.38 (random
@@ -772,7 +770,9 @@ conversation history) read the same monthly yields and marked its own break
 dates and causes from the numbers and its own knowledge only: no internet,
 no ruptures results, no events lists. Its activity log was checked
 afterwards. Details:
-[`model_testing/results/llm_blind/`](model_testing/results/llm_blind/).
+[`model_testing/results/llm_blind/`](model_testing/results/llm_blind/);
+every break it marked, with the events around it:
+[review.md](model_testing/results/llm_blind/review.md).
 An earlier LLM list, made in the session that built the analysis, is kept
 for comparison in
 [`model_testing/results/llm_analysis/`](model_testing/results/llm_analysis/).
@@ -781,12 +781,12 @@ for comparison in
 
 | Against events_v2.csv (±3 months) | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Ruptures (penalty 2) | 39 | 20 | 307 | 66% | 11% | 0.19 | 0.13 | ≤ 0.001 |
-| Blind LLM, all (234) | 143 | 91 | 203 | 61% | 41% | 0.49 | 0.37 | ≤ 0.001 |
-| Blind LLM, high confidence (50) | 47 | 3 | 299 | 94% | 14% | 0.24 | 0.11 | ≤ 0.001 |
-| Blind LLM, medium confidence (120) | 66 | 54 | 280 | 55% | 19% | 0.28 | 0.24 | 0.029 |
-| Blind LLM, low confidence (64) | 32 | 32 | 314 | 50% | 9% | 0.16 | 0.15 | 0.33 |
-| First LLM list, high confidence (56) | 54 | 2 | 292 | 96% | 16% | 0.27 | 0.13 | ≤ 0.001 |
+| Ruptures (penalty 2) | 40 | 19 | 307 | 68% | 12% | 0.20 | 0.13 | ≤ 0.001 |
+| Blind LLM, all scored (233) | 143 | 90 | 204 | 61% | 41% | 0.49 | 0.38 | ≤ 0.001 |
+| Blind LLM, high confidence (50) | 47 | 3 | 300 | 94% | 14% | 0.24 | 0.11 | ≤ 0.001 |
+| Blind LLM, medium confidence (119) | 66 | 53 | 281 | 55% | 19% | 0.28 | 0.24 | 0.026 |
+| Blind LLM, low confidence (64) | 32 | 32 | 315 | 50% | 9% | 0.16 | 0.15 | 0.39 |
+| First LLM list, high confidence (56) | 54 | 2 | 293 | 96% | 16% | 0.27 | 0.13 | ≤ 0.001 |
 
 - **The blind LLM's high-confidence breaks are almost all real events:**
   47 of 50 are within 3 months of one (random: 45%). Medium ones are a
@@ -794,12 +794,12 @@ for comparison in
   seeing earlier results, scored about the same (96%), so that didn't help
   it much. Caveat: the events list was made by agents of the same model,
   so both draw on the same memory of history.
-- **It finds far more than ruptures:** recall 41% against 11%, at a little
-  lower precision, so F1 0.49 against 0.19.
+- **It finds far more than ruptures:** recall 41% against 12%, at a little
+  lower precision, so F1 0.49 against 0.20.
 - **Agreement, the blind list as reference** (±6 months): ruptures at
-  penalty 2 has 54 TP, 5 FP and 180 FN: 92% of its breaks are in the
-  blind list, and it finds 23% of the blind breaks (F1 0.37; 0.59 at
-  penalty 0.5). For 31 of the 38 pairs where ruptures' break matches an
+  penalty 2 has 54 TP, 5 FP and 179 FN: 92% of its breaks are in the
+  blind list, and it finds 23% of the blind breaks (F1 0.37; 0.60 at
+  penalty 0.5). For 32 of the 39 pairs where ruptures' break matches an
   event, the blind LLM's cause is dated within 3 months of that event.
 - **Fewer mislabelled events:** with country events in the list, the
   Czech break in November 2021 is no longer credited to the Ukraine
@@ -819,7 +819,7 @@ Each run creates a dated folder, with auction results and market yields kept
 apart (they come from different sources):
 
 ```
-runs/2026-11-22_083520_20y/
+runs/2026-12-06_041851_20y/
   auctions/
     auction_totals.csv          auctions per country and maturity bucket
     us/  canada/  france/ ...   one folder per country: charts + CSVs
@@ -872,7 +872,7 @@ The `_grid` versions give each country its own small panel instead.
 
 ## Example charts
 
-These come from the run of 22 November 2026. Each run writes its own copies to
+These come from the run of 6 December 2026. Each run writes its own copies to
 `runs/`; the images here are just a snapshot for this page.
 
 **Demand at auction, all countries.** Bid-to-cover by maturity, one line per

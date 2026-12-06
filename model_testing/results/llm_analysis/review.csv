@@ -1,0 +1,149 @@
+country,break_month,direction,cause,cause_month,confidence,result,ruptures_break,events_within_window
+Austria,2009-07,down,Global financial crisis; ECB cuts to 1%,2009-05,medium,no event,2009-10,
+Austria,2011-07,down,Euro-crisis flight to safety in core countries,2011-07,medium,match,,2011-04-07 ECB starts raising rates | 2011-07-08 Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) [matched]
+Austria,2014-05,down,ECB negative rates (Jun 2014) and QE (2015),2014-06,medium,match,2014-05,2014-06-05 ECB introduces negative interest rates [matched]
+Austria,2019-04,down,ECB turns dovish again; new easing package (Sep 2019),2019-03,medium,no event,,
+Austria,2022-04,up,Inflation surge; ECB hiking cycle,2022-02,high,match,2022-08,2022-02-24 Russia invades Ukraine [matched] | 2022-06-09 ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022)
+Belgium,2009-02,down,Global financial crisis; ECB cuts,2008-10,medium,no event,,
+Belgium,2012-07,down,ECB 'whatever it takes' (Jul 2012) eases euro-crisis spreads,2012-07,medium,match,2012-05,2012-07-26 ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012) [matched]
+Belgium,2015-04,down,ECB starts QE (Mar 2015),2015-03,high,match,2014-11,2015-01-22 ECB announces QE (public sector purchases) [matched]
+Belgium,2026-09,up,No clear cause known (after the LLM's knowledge cutoff),,low,not scored (edge of data),,2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026)
+Canada,2008-11,down,Global financial crisis; Bank of Canada cuts,2008-09,high,match,2008-11,2008-09-15 Lehman Brothers collapses (global financial crisis) [matched]
+Canada,2011-08,down,"Global flight to safety (US downgrade, euro crisis)",2011-08,medium,no event,2011-08,
+Canada,2015-01,down,Oil-price collapse; surprise Bank of Canada cut (Jan 2015),2015-01,high,match,,2014-11-27 OPEC declines to cut output; oil price collapse + BoC surprise rate cut (21 Jan 2015) [matched]
+Canada,2017-07,up,Bank of Canada's first hike in seven years (Jul 2017),2017-07,high,match,,2017-07-12 BoC starts raising rates [matched]
+Canada,2018-01,up,Further Bank of Canada hikes (Jan 2018),2018-01,medium,no event,,
+Canada,2020-03,down,COVID-19; Bank of Canada cuts to 0.25% and starts QE,2020-03,high,match,,2020-02-24 COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide + BoC starts QE (27 Mar 2020) [matched]
+Canada,2022-04,up,Bank of Canada hiking cycle (from Mar 2022),2022-03,high,match,2022-04,2022-02-24 Russia invades Ukraine + BoC starts raising rates (2 Mar 2022) [matched]
+Canada,2024-06,down,Bank of Canada starts cutting (Jun 2024),2024-06,high,match,,2024-06-05 BoC starts cutting rates [matched]
+Canada,2026-06,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges | 2026-07-08 US-Iran ceasefire collapses; new attacks in Strait of Hormuz [matched]"
+Czech Republic,2010-04,down,Calm returns after the 2009 central European crisis; CNB cuts (May 2010),2010-05,low,no event,2010-04,
+Czech Republic,2012-11,down,CNB cuts to 0.05% (Nov 2012),2012-11,medium,no event,2012-11,
+Czech Republic,2014-03,down,CNB currency floor (Nov 2013); ECB easing,2013-11,low,no event,,
+Czech Republic,2017-09,up,CNB ends the koruna floor (Apr 2017) and hikes (Aug 2017),2017-08,high,match,,2017-08-03 CNB starts raising rates [matched]
+Czech Republic,2021-10,up,"CNB's aggressive hiking cycle (from Jun 2021, +125bp in Nov)",2021-06,high,no event,2021-11,
+Czech Republic,2022-03,up,Inflation surge after Russia invades Ukraine; CNB hikes to 7% (Jun 2022),2022-02,high,match,,2022-02-24 Russia invades Ukraine [matched]
+Czech Republic,2024-01,down,CNB starts cutting (Dec 2023),2023-12,medium,match,,2023-12-21 CNB starts cutting rates [matched]
+Denmark,2011-08,down,Euro-crisis flight to safety,2011-08,medium,no event,2011-08,
+Denmark,2012-07,down,Danmarks Nationalbank negative deposit rate (Jul 2012),2012-07,high,match,,2012-07-05 Danmarks Nationalbank introduces negative rates [matched]
+Denmark,2014-09,down,"ECB negative rates; DN cuts, then defends the krone peg (Jan-Feb 2015)",2014-09,medium,not scored (edge of data),,
+Denmark,2019-02,down,ECB turns dovish again; global easing,2019-03,medium,no event,,
+Denmark,2022-04,up,Inflation surge; ECB and DN hiking cycle,2022-02,high,match,2022-09,2022-02-24 Russia invades Ukraine [matched]
+Denmark,2024-08,down,ECB and DN start cutting (Jun 2024),2024-06,medium,match,,2024-06-06 Nationalbank starts cutting rates [matched]
+Denmark,2025-11,up,No clear cause known (after the LLM's knowledge cutoff),,low,no event,,
+European Union,2022-03,up,Inflation surge; ECB hiking cycle,2022-02,high,match,2022-09,2022-02-24 Russia invades Ukraine [matched]
+European Union,2024-01,down,Markets price ECB cuts (first cut Jun 2024),2023-12,medium,no event,,
+European Union,2026-09,up,No clear cause known (after the LLM's knowledge cutoff),,low,not scored (edge of data),,2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026)
+Finland,2012-05,down,Euro-crisis flight to safety in core AAA countries,2012-05,low,match,2011-11,2012-07-26 ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012) [matched]
+Finland,2015-02,down,ECB QE (Mar 2015),2015-01,low,not scored (edge of data),,2015-01-22 ECB announces QE (public sector purchases)
+Finland,2022-03,up,Inflation surge; ECB hiking cycle,2022-02,medium,match,2022-05,2022-02-24 Russia invades Ukraine [matched]
+France,2008-11,down,Global financial crisis; ECB cuts,2008-10,high,match,2008-12,2008-09-15 Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008) [matched]
+France,2012-07,down,ECB 'whatever it takes' (Jul 2012),2012-07,medium,match,2012-07,2012-07-26 ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012) [matched]
+France,2014-05,down,ECB negative rates (Jun 2014),2014-06,medium,match,,2014-06-05 ECB introduces negative interest rates [matched]
+France,2016-02,down,ECB deepens negative rates (Mar 2016),2016-03,low,no event,,
+France,2019-03,down,ECB turns dovish again; global easing,2019-03,medium,no event,,
+France,2022-02,up,Inflation surge; ECB signals and starts hiking,2022-02,high,match,2022-06,2022-02-24 Russia invades Ukraine [matched]
+France,2026-04,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges [matched] | 2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026)"
+Germany,2008-11,down,Global financial crisis; ECB cuts,2008-10,high,match,,2008-09-15 Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008) [matched]
+Germany,2011-08,down,Euro-crisis peak: flight to Bunds as a safe haven,2011-08,medium,match,,2011-07-08 Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) [matched] | 2011-10-31 Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011)
+Germany,2014-08,down,ECB negative rates (Jun 2014) and expectations of QE,2014-06,medium,match,2014-11,2014-06-05 ECB introduces negative interest rates [matched]
+Germany,2016-02,down,ECB deepens negative rates and expands QE (Mar 2016),2016-03,medium,no event,,
+Germany,2019-05,down,ECB turns dovish again; new easing package (Sep 2019),2019-06,medium,no event,,
+Germany,2022-04,up,Inflation surge after Russia invades Ukraine; ECB signals hikes,2022-02,high,match,,2022-02-24 Russia invades Ukraine [matched] | 2022-06-09 ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) [matched to the 2022-09 break]
+Germany,2022-09,up,ECB 75bp hike (Sep 2022),2022-09,medium,match,2022-09,2022-06-09 ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) [matched]
+Germany,2026-04,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges [matched] | 2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026)"
+Hungary,2008-03,up,"Global risk-off hits Hungary; forint crisis, then IMF bailout (Oct 2008)",2008-03,medium,match,,2008-02-25 Hungary abolishes forint band (free float) + MNB starts raising rates (31 Mar 2008) [matched]
+Hungary,2009-07,down,Stabilisation under the IMF programme; MNB cuts,2009-07,medium,no event,,
+Hungary,2011-11,up,Hungary downgraded to junk; MNB hikes; IMF talks,2011-11,high,match,,2011-11-17 Hungary seeks IMF/EU aid; Moody's cuts to junk (24 Nov); MNB hikes (29 Nov) [matched]
+Hungary,2012-08,down,MNB easing cycle (from Aug 2012),2012-08,high,match,2012-10,2012-08-28 MNB starts cutting rates [matched]
+Hungary,2014-05,down,MNB cuts to record lows; self-financing programme,2014-05,medium,no event,2014-06,
+Hungary,2018-07,up,"Emerging-market sell-off (Turkey, Aug 2018)",2018-07,medium,no event,,
+Hungary,2019-06,down,Global easing; MNB stays loose,2019-06,medium,no event,,
+Hungary,2021-09,up,MNB hiking cycle (from Jun 2021),2021-06,high,match,,2021-06-22 MNB starts raising rates [matched]
+Hungary,2022-03,up,"Russia invades Ukraine; MNB hikes to 13%, then an 18% emergency rate (Oct 2022)",2022-02,high,match,2022-01,2022-02-24 Russia invades Ukraine [matched]
+Hungary,2023-12,down,MNB cuts as inflation falls (from May 2023),2023-05,medium,no event,,
+Hungary,2026-05,down,Possibly the April 2026 parliamentary election; not confident,2026-04,low,match,,"2026-02-24 MNB starts cutting rates + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) + Orban loses election; forint and bonds rally (12 Apr 2026) [matched] | 2026-07-08 US-Iran ceasefire collapses; new attacks in Strait of Hormuz"
+Ireland,2010-06,up,"Irish banking crisis, then the EU-IMF bailout (Nov 2010)",2010-05,high,not scored (edge of data),,2010-04-23 Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010)
+Ireland,2015-05,down,ECB QE (Mar 2015) after Ireland returns to markets,2015-03,low,not scored (edge of data),,
+Ireland,2022-09,up,Inflation surge; ECB hiking cycle,2022-07,medium,not scored (edge of data),,2022-06-09 ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022)
+Italy,2009-06,down,Global financial crisis; ECB cuts to 1%,2009-05,medium,no event,,
+Italy,2011-07,up,Euro crisis spreads to Italy,2011-07,high,match,,2011-04-07 ECB starts raising rates | 2011-07-08 Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) [matched]
+Italy,2012-09,down,ECB 'whatever it takes' (Jul 2012) and OMT (Sep 2012),2012-07,high,match,,2012-07-26 ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012) [matched]
+Italy,2014-04,down,ECB negative rates (Jun 2014) and QE (2015),2014-06,medium,match,2013-11,2014-06-05 ECB introduces negative interest rates [matched]
+Italy,2018-05,up,Populist coalition and budget clash with the EU,2018-05,high,match,,2018-05-27 Italian government crisis (Savona veto); worst bond day since 1992 + ECB announces end of net asset purchases (14 Jun 2018) [matched]
+Italy,2019-07,down,Government change (Aug-Sep 2019); ECB easing,2019-08,high,match,,2019-08-08 Salvini pulls support for Italian government + ECB cuts deposit rate to -0.5% and restarts QE (12 Sep 2019) [matched]
+Italy,2020-09,down,ECB pandemic purchases (PEPP) and the EU recovery fund (Jul 2020),2020-07,medium,no event,,
+Italy,2022-02,up,Inflation surge; ECB hiking cycle,2022-02,high,match,2022-05,2022-02-24 Russia invades Ukraine [matched]
+Italy,2024-08,down,ECB starts cutting (Jun 2024),2024-06,medium,match,,2024-06-06 ECB starts cutting rates [matched]
+Italy,2026-03,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges [matched]"
+Japan,2009-01,down,Global financial crisis; Bank of Japan cuts to 0.1%,2008-12,medium,no event,2009-06,
+Japan,2010-06,down,Bank of Japan comprehensive easing (Oct 2010); strong yen,2010-10,low,no event,,
+Japan,2014-12,down,Bank of Japan expands QQE (Oct 2014),2014-10,medium,no event,2014-06,
+Japan,2016-02,down,Bank of Japan negative interest rates (Jan 2016),2016-01,high,match,,2016-01-29 BoJ introduces negative interest rates [matched]
+Japan,2023-01,up,Bank of Japan widens the yield-curve-control band (Dec 2022),2022-12,medium,match,,2022-12-20 BoJ widens YCC band (surprise) + Silicon Valley Bank fails; banking stress (10 Mar 2023) [matched]
+Japan,2024-05,up,Bank of Japan ends negative rates and yield-curve control (Mar 2024),2024-03,medium,match,2024-05,2024-03-19 BoJ ends negative rates and yield-curve control [matched]
+Japan,2025-01,up,Bank of Japan hikes to 0.5% (Jan 2025),2025-01,medium,match,,2025-04-02 US 'Liberation Day' tariffs; global market turmoil [matched]
+Japan,2026-01,up,Fiscal worries under the new Takaichi government; further BoJ hikes,2025-10,low,match,2025-12,"2026-01-13 Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) [matched]"
+Lithuania,2010-03,down,Recovery after the 2009 Baltic crisis,2009-12,medium,not scored (edge of data),,
+Lithuania,2011-06,up,Euro-crisis stress,2011-07,low,no event,,
+Lithuania,2012-09,down,ECB 'whatever it takes' (Jul 2012) and OMT,2012-07,medium,no event,2012-09,
+Lithuania,2014-09,down,ECB negative rates; Lithuania joins the euro (Jan 2015),2014-07,medium,match,2014-09,2014-06-04 EU backs Lithuania joining the euro in 2015 (Council decision 23 Jul) [matched]
+Lithuania,2019-07,down,ECB turns dovish again; new easing package (Sep 2019),2019-06,medium,match,,2019-09-12 ECB cuts deposit rate to -0.5% and restarts QE [matched]
+Lithuania,2022-02,up,Inflation surge; ECB hiking cycle,2022-02,high,match,2022-06,2022-02-24 Russia invades Ukraine [matched]
+Lithuania,2024-01,down,Markets price ECB cuts (first cut Jun 2024),2023-12,medium,no event,,
+Lithuania,2026-07,up,No clear cause known (after the LLM's knowledge cutoff),,low,not scored (edge of data),,2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026)
+Netherlands,2008-11,down,Global financial crisis; ECB cuts,2008-10,high,match,2008-11,2008-09-15 Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008) [matched]
+Netherlands,2012-01,down,Euro-crisis flight to safety; ECB long-term loans (Dec 2011),2011-12,medium,match,2011-12,2011-10-31 Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011) [matched]
+Netherlands,2015-01,down,ECB QE (Jan-Mar 2015),2015-01,high,match,,2015-01-22 ECB announces QE (public sector purchases) [matched]
+Netherlands,2019-01,down,ECB turns dovish again,2019-03,low,not scored (edge of data),,
+Netherlands,2022-03,up,Inflation surge; ECB hiking cycle,2022-02,high,match,2022-07,2022-02-24 Russia invades Ukraine [matched]
+Netherlands,2026-06,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges | 2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) [matched]"
+Norway,2008-11,down,Global financial crisis; Norges Bank cuts,2008-10,medium,match,,2008-09-15 Lehman Brothers collapses (global financial crisis) + Norges Bank starts cutting rates (15 Oct 2008) [matched]
+Norway,2012-01,down,Euro-crisis flight to safety; Norges Bank cut (Mar 2012),2011-12,medium,match,,2011-12-14 Norges Bank starts cutting rates [matched]
+Norway,2013-06,up,Taper tantrum,2013-05,medium,match,,2013-05-22 US taper tantrum (Fed signals slower bond buying) [matched]
+Norway,2014-11,down,Oil-price collapse; Norges Bank cut (Dec 2014),2014-10,high,match,2014-11,2014-11-27 OPEC declines to cut output; oil price collapse + Norges Bank resumes cutting rates (11 Dec 2014) [matched]
+Norway,2020-03,down,COVID-19; Norges Bank cuts to zero,2020-03,high,match,,2020-02-24 COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide [matched]
+Norway,2021-03,up,Recovery; Norges Bank signals hikes (first hike Sep 2021),2021-03,medium,no event,,
+Norway,2022-05,up,Norges Bank hiking cycle; inflation,2022-03,high,match,2022-05,2022-02-24 Russia invades Ukraine [matched]
+Norway,2026-04,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges + Norges Bank starts raising rates (7 May 2026) [matched]"
+Poland,2007-06,up,NBP hiking cycle (2007),2007-04,medium,match,,2007-04-25 NBP starts raising rates [matched] | 2007-08-09 BNP Paribas freezes funds; global credit crunch begins
+Poland,2013-01,down,NBP cuts (from Nov 2012),2012-11,high,match,2012-12,2012-11-07 NBP starts cutting rates [matched]
+Poland,2014-10,down,NBP cut (Oct 2014); ECB QE,2014-10,high,match,,2014-10-08 NBP resumes cutting rates [matched]
+Poland,2016-11,up,Global reflation after the US election; Polish rating downgrade earlier in 2016,2016-11,medium,match,,2016-11-08 Trump elected US president; global bond sell-off [matched]
+Poland,2020-03,down,COVID-19; NBP cuts to 0.1% and starts QE,2020-03,high,match,,2020-02-24 COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide [matched]
+Poland,2022-01,up,NBP hiking cycle (from Oct 2021); then the Ukraine war,2021-10,high,match,2022-02,2021-10-06 NBP starts raising rates | 2022-02-24 Russia invades Ukraine [matched]
+Poland,2023-07,down,NBP surprise 75bp cut (Sep 2023),2023-09,medium,match,,2023-09-06 NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023) [matched]
+Poland,2026-03,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges [matched]"
+Slovakia,2019-06,down,ECB turns dovish again; new easing package (Sep 2019),2019-06,medium,no event,,
+Slovakia,2022-04,up,Inflation surge; ECB hiking cycle,2022-02,high,match,2022-06,2022-02-24 Russia invades Ukraine [matched] | 2022-06-09 ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022)
+Slovakia,2024-09,down,ECB cuts,2024-06,low,match,,2024-06-06 ECB starts cutting rates [matched]
+Slovakia,2026-09,up,No clear cause known (after the LLM's knowledge cutoff),,low,not scored (edge of data),,2026-06-11 ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026)
+South Korea,2019-07,down,Bank of Korea cut (Jul 2019); trade war,2019-07,high,match,,2019-07-18 BoK starts cutting rates [matched]
+South Korea,2020-03,down,COVID-19; Bank of Korea cuts to 0.5%,2020-03,high,match,,2020-02-24 COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide [matched]
+South Korea,2021-07,up,Bank of Korea's first hike (Aug 2021),2021-08,high,match,,2021-08-26 BoK starts raising rates [matched]
+South Korea,2022-03,up,Bank of Korea hiking cycle; global inflation,2022-01,high,match,2022-03,2022-02-24 Russia invades Ukraine [matched]
+South Korea,2024-07,down,Markets price Bank of Korea cuts (first cut Oct 2024),2024-07,medium,no event,,
+South Korea,2025-11,up,No clear cause known (after the LLM's knowledge cutoff),,low,no event,,
+Switzerland,2012-09,down,Safe-haven inflows; SNB franc ceiling (Sep 2011),2011-09,low,no event,2013-03,
+Switzerland,2016-04,down,SNB negative rates and end of the franc ceiling (Jan 2015),2015-01,medium,not scored (edge of data),,
+Switzerland,2022-02,up,Global inflation; SNB hikes (Jun 2022),2022-06,high,match,2022-04,2022-02-24 Russia invades Ukraine [matched]
+Switzerland,2024-02,down,SNB starts cutting (Mar 2024),2024-03,high,match,2024-08,2024-03-21 SNB starts cutting rates [matched]
+United Kingdom,2008-11,down,Global financial crisis; Bank of England cuts to 0.5% and starts QE (Mar 2009),2008-10,high,match,2008-11,2008-09-15 Lehman Brothers collapses (global financial crisis) [matched]
+United Kingdom,2011-05,down,Euro crisis spreads; gilts bought as a safe haven,2011-07,low,no event,,
+United Kingdom,2013-07,up,Taper tantrum; Bank of England forward guidance,2013-05,medium,match,,2013-05-22 US taper tantrum (Fed signals slower bond buying) [matched]
+United Kingdom,2016-03,down,"Global fall in yields in early 2016, then the Brexit vote (Jun 2016) and BoE cut + QE (Aug 2016)",2016-06,medium,no event,2015-12,
+United Kingdom,2019-06,down,Global easing; Brexit uncertainty,2019-06,medium,no event,,
+United Kingdom,2020-04,down,COVID-19; Bank of England cuts to 0.1% and expands QE,2020-03,high,match,,2020-02-24 COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide [matched]
+United Kingdom,2022-04,up,Bank of England hiking cycle (from Dec 2021) as inflation surges,2021-12,high,no event,,
+United Kingdom,2022-09,up,Mini-budget gilt crisis (Sep 2022),2022-09,high,match,2022-09,2022-09-23 UK mini-budget gilt crisis (BoE gilt buying 28 Sep) [matched]
+United Kingdom,2026-05,up,No clear cause known (after the LLM's knowledge cutoff),,low,match,,"2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026) [matched] | 2026-07-08 US-Iran ceasefire collapses; new attacks in Strait of Hormuz"
+United States,2007-08,down,Subprime crisis begins (BNP Paribas freezes funds); Fed starts cutting in Sep 2007,2007-08,high,match,,2007-08-09 BNP Paribas freezes funds; global credit crunch begins + Fed starts cutting rates (18 Sep 2007) [matched]
+United States,2008-11,down,Lehman collapse (Sep 2008); Fed cuts to near zero (Dec 2008),2008-09,high,match,2008-11,2008-09-15 Lehman Brothers collapses (global financial crisis) + Fed announces QE1 (agency debt and MBS) (25 Nov 2008) [matched]
+United States,2011-08,down,S&P downgrades the US; Fed pledges near-zero rates to mid-2013; euro-crisis flight to safety,2011-08,high,match,,2011-08-05 S&P downgrades US after debt-ceiling crisis + Fed Operation Twist (21 Sep 2011) [matched]
+United States,2013-06,up,Taper tantrum (Bernanke signals slower bond buying),2013-05,high,match,,2013-05-22 US taper tantrum (Fed signals slower bond buying) [matched]
+United States,2016-12,up,Trump election (reflation trade); Fed hike in Dec 2016,2016-11,medium,match,,2016-11-08 Trump elected US president; global bond sell-off [matched]
+United States,2018-01,up,Fed hiking speeds up; tax cuts widen the deficit,2018-01,medium,no event,,
+United States,2019-06,down,Fed pivots to cuts (first cut Jul 2019); US-China trade war,2019-06,medium,match,,2019-07-31 Fed starts cutting rates; ends QT [matched]
+United States,2020-03,down,COVID-19; Fed cuts to zero and restarts QE,2020-03,high,match,,2020-02-24 COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide [matched]
+United States,2022-03,up,Fed starts hiking (Mar 2022) as inflation surges,2022-03,high,match,2022-06,2022-02-24 Russia invades Ukraine + Fed starts raising rates (16 Mar 2022) + Fed announces QT from June (4 May 2022) [matched]
+United States,2026-09,up,No clear cause known (after the LLM's knowledge cutoff); yields rose in many countries at once,,low,not scored (edge of data),,2026-07-08 US-Iran ceasefire collapses; new attacks in Strait of Hormuz + Fed starts raising rates (16 Sep 2026)

@@ -1,14 +1,14 @@
 # Breaks: auction yield, Long bucket, penalty 2
 
-Breaks are scored against [events_v2.csv](../../../events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 68 breaks in 22 countries; 307 country-event pairs checked (14 more out of reach of any break, listed under Data analysed).
+Breaks are scored against [events_v2.csv](../../../events_v2.csv), one break per event, within ±3 months; shortest segment 6 months. 69 breaks in 22 countries; 311 country-event pairs checked (13 more out of reach of any break, listed under Data analysed).
 
 | | Model | Random baseline |
 |---|:-:|:-:|
-| Precision | **69%** (47 of 68 breaks) | 43% |
-| Recall | **15%** (47 of 307 events) | 9% |
-| F1 | **0.25** | 0.15 |
+| Precision | **71%** (49 of 69 breaks) | 44% |
+| Recall | **16%** (49 of 311 events) | 10% |
+| F1 | **0.26** | 0.16 |
 
-Confusion counts: **47 TP**, **21 FP**, **260 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
+Confusion counts: **49 TP**, **20 FP**, **262 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
 
 | Term | Meaning here |
 |---|---|
@@ -21,7 +21,7 @@ Confusion counts: **47 TP**, **21 FP**, **260 FN** (no true negatives: see below
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 92% accuracy on these 3,977 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 92% accuracy on these 4,000 months.
 
 ## Recall by event
 
@@ -29,7 +29,7 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 |---|---|:-:|:-:|:-:|:-:|
 | 2007-04-25 | NBP starts raising rates | 1 | 0 | 1 | 0% |
 | 2007-06-25 | MNB starts cutting rates + BNP Paribas freezes funds; global credit crunch begins (9 Aug 2007) | 1 | 0 | 1 | 0% |
-| 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins | 8 | 0 | 8 | 0% |
+| 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins | 8 | 1 | 7 | 12% |
 | 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins + Fed starts cutting rates (18 Sep 2007) | 1 | 0 | 1 | 0% |
 | 2007-08-09 | BNP Paribas freezes funds; global credit crunch begins + Northern Rock bank run; BoE emergency support (14 Sep 2007) | 1 | 0 | 1 | 0% |
 | 2007-12-04 | BoC starts cutting rates | 1 | 0 | 1 | 0% |
@@ -121,7 +121,7 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2023-03-10 | Silicon Valley Bank fails; banking stress | 15 | 0 | 15 | 0% |
 | 2023-03-10 | Silicon Valley Bank fails; banking stress + Credit Suisse rescued by UBS takeover (19 Mar 2023) | 1 | 0 | 1 | 0% |
 | 2023-03-10 | Silicon Valley Bank fails; banking stress + MNB starts easing (cuts top of rate corridor) (25 Apr 2023) | 1 | 0 | 1 | 0% |
-| 2023-09-06 | NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023) | 1 | 1 | 0 | 100% |
+| 2023-09-06 | NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023) | 1 | 0 | 1 | 0% |
 | 2023-12-21 | CNB starts cutting rates | 1 | 0 | 1 | 0% |
 | 2024-03-19 | BoJ ends negative rates and yield-curve control | 1 | 0 | 1 | 0% |
 | 2024-03-21 | SNB starts cutting rates | 1 | 0 | 1 | 0% |
@@ -135,20 +135,20 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | 2024-12-02 | Barnier forces budget; government toppled (4 Dec) | 1 | 0 | 1 | 0% |
 | 2025-03-04 | Germany agrees debt-brake reform and EUR 500bn fund; worst Bund sell-off since 1990 + US 'Liberation Day' tariffs; global market turmoil (2 Apr 2025) | 9 | 1 | 8 | 11% |
 | 2025-04-02 | US 'Liberation Day' tariffs; global market turmoil | 9 | 1 | 8 | 11% |
-| 2025-04-02 | US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025) | 1 | 0 | 1 | 0% |
+| 2025-04-02 | US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025) | 1 | 1 | 0 | 100% |
 | 2025-04-02 | US 'Liberation Day' tariffs; global market turmoil + Norges Bank starts cutting rates (19 Jun 2025) | 1 | 1 | 0 | 100% |
 | 2025-08-25 | Bayrou calls confidence vote; government falls (8 Sep); Lecornu resigns (6 Oct) | 1 | 0 | 1 | 0% |
 | 2025-09-07 | Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025) | 1 | 0 | 1 | 0% |
 | 2025-09-17 | Fed resumes cutting after 9-month pause + Fed announces end of QT (1 Dec) (29 Oct 2025) | 1 | 0 | 1 | 0% |
 | 2026-01-13 | Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) | 1 | 0 | 1 | 0% |
 | 2026-02-24 | MNB starts cutting rates + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) + Orban loses election; forint and bonds rally (12 Apr 2026) | 1 | 0 | 1 | 0% |
-| 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges | 17 | 2 | 15 | 12% |
+| 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges | 17 | 3 | 14 | 18% |
 | 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges + Norges Bank starts raising rates (7 May 2026) | 1 | 0 | 1 | 0% |
 | 2026-02-28 | US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026) | 1 | 0 | 1 | 0% |
 | 2026-06-11 | ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 10 | 0 | 10 | 0% |
 | 2026-06-11 | Nationalbank starts raising rates + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 1 | 0 | 1 | 0% |
 | 2026-06-18 | CNB starts raising rates + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) | 1 | 0 | 1 | 0% |
-| 2026-07-08 | US-Iran ceasefire collapses; new attacks in Strait of Hormuz | 3 | 0 | 3 | 0% |
+| 2026-07-08 | US-Iran ceasefire collapses; new attacks in Strait of Hormuz | 7 | 0 | 7 | 0% |
 | 2026-07-08 | US-Iran ceasefire collapses; new attacks in Strait of Hormuz + BoK starts raising rates (16 Jul 2026) | 1 | 0 | 1 | 0% |
 
 ## Scores by country
@@ -157,12 +157,12 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | United States | 3 | 1 | 17 | 75% | 15% | 0.25 |
 | Canada | 2 | 1 | 14 | 67% | 12% | 0.21 |
-| United Kingdom | 2 | 1 | 15 | 67% | 12% | 0.20 |
+| United Kingdom | 2 | 1 | 16 | 67% | 11% | 0.19 |
 | Germany | 3 | 0 | 18 | 100% | 14% | 0.25 |
-| Japan | 2 | 1 | 11 | 67% | 15% | 0.25 |
+| Japan | 2 | 1 | 12 | 67% | 14% | 0.24 |
 | Austria | 3 | 0 | 17 | 100% | 15% | 0.26 |
 | Belgium | 3 | 0 | 11 | 100% | 21% | 0.35 |
-| Czech Republic | 1 | 3 | 13 | 25% | 7% | 0.11 |
+| Czech Republic | 2 | 2 | 12 | 50% | 14% | 0.22 |
 | Denmark | 1 | 4 | 10 | 20% | 9% | 0.13 |
 | Finland | 2 | 1 | 7 | 67% | 22% | 0.33 |
 | France | 3 | 0 | 21 | 100% | 12% | 0.22 |
@@ -172,11 +172,11 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | Lithuania | 0 | 2 | 1 | 0% | 0% | 0.00 |
 | Netherlands | 3 | 1 | 18 | 75% | 14% | 0.24 |
 | Norway | 1 | 0 | 2 | 100% | 33% | 0.50 |
-| Poland | 3 | 1 | 9 | 75% | 25% | 0.38 |
+| Poland | 4 | 1 | 9 | 80% | 31% | 0.44 |
 | Slovakia | 3 | 0 | 14 | 100% | 18% | 0.30 |
 | South Korea | 2 | 0 | 8 | 100% | 20% | 0.33 |
 | Spain | 0 | 0 | 2 | 0% | 0% | 0.00 |
-| Switzerland | 3 | 1 | 8 | 75% | 27% | 0.40 |
+| Switzerland | 3 | 1 | 9 | 75% | 25% | 0.38 |
 | European Union | 1 | 1 | 4 | 50% | 20% | 0.29 |
 
 ## False positives (breaks with no event left to match)
@@ -187,7 +187,6 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Canada: 2011-07-01
 - United Kingdom: 2016-02-01
 - Japan: 2022-09-01
-- Czech Republic: 2007-05-01
 - Czech Republic: 2010-04-01
 - Czech Republic: 2014-05-01
 - Denmark: 2011-08-01
@@ -253,6 +252,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - United Kingdom: BoE starts cutting rates (2024-08-01)
 - United Kingdom: US 'Liberation Day' tariffs; global market turmoil (2025-04-02)
 - United Kingdom: US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026) (2026-02-28)
+- United Kingdom: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
 - Germany: BNP Paribas freezes funds; global credit crunch begins (2007-08-09)
 - Germany: Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008) (2008-09-15)
 - Germany: ECB starts raising rates (2011-04-07)
@@ -282,6 +282,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Japan: BoJ ends negative rates and yield-curve control (2024-03-19)
 - Japan: Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025) (2025-09-07)
 - Japan: Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) (2026-01-13)
+- Japan: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
 - Austria: Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008) (2008-09-15)
 - Austria: Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010) (2010-04-23)
 - Austria: ECB starts raising rates (2011-04-07)
@@ -310,7 +311,6 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Belgium: ECB starts cutting rates (2024-06-06)
 - Belgium: Germany agrees debt-brake reform and EUR 500bn fund; worst Bund sell-off since 1990 + US 'Liberation Day' tariffs; global market turmoil (2 Apr 2025) (2025-03-04)
 - Belgium: ECB starts raising rates (energy-driven inflation) + US-Iran ceasefire collapses; new attacks in Strait of Hormuz (8 Jul 2026) (2026-06-11)
-- Czech Republic: BNP Paribas freezes funds; global credit crunch begins (2007-08-09)
 - Czech Republic: US taper tantrum (Fed signals slower bond buying) (2013-05-22)
 - Czech Republic: CNB sets koruna floor (27 per euro) (2013-11-07)
 - Czech Republic: Trump elected US president; global bond sell-off (2016-11-08)
@@ -429,8 +429,8 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Poland: US taper tantrum (Fed signals slower bond buying) (2013-05-22)
 - Poland: NBP resumes cutting rates (2014-10-08)
 - Poland: COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide (2020-02-24)
-- Poland: US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025) (2025-04-02)
-- Poland: US and Israel attack Iran; Strait of Hormuz closed, oil surges (2026-02-28)
+- Poland: NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023) (2023-09-06)
+- Poland: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
 - Slovakia: Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011) (2011-07-08)
 - Slovakia: Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011) (2011-10-31)
 - Slovakia: ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013) (2013-05-02)
@@ -463,6 +463,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 - Switzerland: SNB starts cutting rates (2024-03-21)
 - Switzerland: US 'Liberation Day' tariffs; global market turmoil (2025-04-02)
 - Switzerland: US and Israel attack Iran; Strait of Hormuz closed, oil surges (2026-02-28)
+- Switzerland: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
 - European Union: Silicon Valley Bank fails; banking stress (2023-03-10)
 - European Union: ECB starts cutting rates (2024-06-06)
 - European Union: US and Israel attack Iran; Strait of Hormuz closed, oil surges (2026-02-28)
@@ -473,7 +474,7 @@ Leads worth looking into: something changed, but it isn't in events_v2.csv (or i
 Gaps of up to 6 months without an auction are filled with a straight line; a longer gap splits the series, and each stretch of at least 18 months is analysed on its own. A break can't be placed within 6 months of a stretch's start or end. Events are checked when they fall inside a stretch and a break could be placed within ±3 months of them; the others can't be detected by any model, so they are left out instead of counted as misses:
 
 - United States: US-Iran ceasefire collapses; new attacks in Strait of Hormuz + Fed starts raising rates (16 Sep 2026) (2026-07-08)
-- Japan: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
+- Canada: BoC starts raising rates (2026-10-28)
 - Belgium: ECB cuts deposit rate to -0.5% and restarts QE (2019-09-12)
 - Belgium: Silicon Valley Bank fails; banking stress (2023-03-10)
 - Finland: ECB announces end of net asset purchases (2018-06-14)
@@ -484,34 +485,33 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 - Poland: Silicon Valley Bank fails; banking stress (2023-03-10)
 - Slovakia: ECB starts raising rates (2011-04-07)
 - Spain: Germany agrees debt-brake reform and EUR 500bn fund; worst Bund sell-off since 1990 + US 'Liberation Day' tariffs; global market turmoil (2 Apr 2025) (2025-03-04)
-- Switzerland: US-Iran ceasefire collapses; new attacks in Strait of Hormuz (2026-07-08)
 - European Union: ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022) (2022-06-09)
 
 | Country | Months analysed |
 |---|---|
 | United States | 2007-02 to 2026-09 |
-| Canada | 2007-01 to 2026-10 |
-| United Kingdom | 2006-12 to 2026-07 |
-| Germany | 2007-01 to 2026-10 |
-| Japan | 2006-12 to 2026-09 |
+| Canada | 2007-01 to 2026-11 |
+| United Kingdom | 2007-01 to 2026-11 |
+| Germany | 2007-01 to 2026-11 |
+| Japan | 2006-12 to 2026-10 |
 | Austria | 2008-04 to 2026-10 |
 | Belgium | 2009-01 to 2019-11, 2023-03 to 2026-10 |
-| Czech Republic | 2006-11 to 2008-06, 2009-03 to 2012-03, 2013-02 to 2026-09 |
+| Czech Republic | 2006-12 to 2008-06, 2009-03 to 2012-03, 2013-02 to 2026-11 |
 | Denmark | 2010-06 to 2015-01, 2015-10 to 2018-05, 2019-01 to 2026-10 |
 | Finland | 2012-10 to 2014-10, 2018-06 to 2019-11, 2020-09 to 2026-10 |
-| France | 2007-01 to 2026-10 |
-| Hungary | 2006-11 to 2026-10 |
+| France | 2007-01 to 2026-11 |
+| Hungary | 2006-12 to 2026-11 |
 | Ireland | 2015-02 to 2019-07, 2020-05 to 2024-05 |
-| Italy | 2006-12 to 2026-10 |
+| Italy | 2006-12 to 2026-11 |
 | Lithuania | 2019-08 to 2022-01 |
-| Netherlands | 2007-01 to 2008-06, 2009-02 to 2017-07, 2018-03 to 2020-06, 2021-02 to 2026-09 |
-| Norway | 2023-01 to 2026-10 |
-| Poland | 2007-01 to 2013-10, 2014-06 to 2020-07, 2023-01 to 2026-07 |
-| Slovakia | 2011-02 to 2026-10 |
-| South Korea | 2018-01 to 2026-10 |
-| Spain | 2025-01 to 2026-09 |
-| Switzerland | 2010-11 to 2026-09 |
-| European Union | 2022-04 to 2026-10 |
+| Netherlands | 2007-01 to 2008-06, 2009-02 to 2017-07, 2018-03 to 2020-06, 2021-02 to 2026-11 |
+| Norway | 2023-01 to 2026-11 |
+| Poland | 2007-01 to 2013-10, 2014-06 to 2020-07, 2023-01 to 2026-11 |
+| Slovakia | 2011-02 to 2026-11 |
+| South Korea | 2018-01 to 2026-11 |
+| Spain | 2025-01 to 2026-11 |
+| Switzerland | 2010-11 to 2026-11 |
+| European Union | 2022-04 to 2026-11 |
 
 ## Files
 

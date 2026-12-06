@@ -4,11 +4,11 @@ One folder per setting tested by `breaks.py`; open a folder's README for recall 
 
 | Run | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| [auction yield, Intermediate bucket, penalty 0.5](auction_yield_intermediate_pen0.5/) | 84 | 38 | 262 | 69% | 24% | 0.36 | 0.24 | ≤ 0.001 |
-| [auction yield, Intermediate bucket, penalty 1](auction_yield_intermediate_pen1/) | 63 | 29 | 283 | 68% | 18% | 0.29 | 0.19 | ≤ 0.001 |
-| [auction yield, Intermediate bucket, penalty 2](auction_yield_intermediate_pen2/) | 39 | 20 | 307 | 66% | 11% | 0.19 | 0.13 | ≤ 0.001 |
-| [auction yield, Long bucket, penalty 2](auction_yield_long_pen2/) | 47 | 21 | 260 | 69% | 15% | 0.25 | 0.15 | ≤ 0.001 |
-| [bid to cover, Intermediate bucket, penalty 2](bid_to_cover_intermediate_pen2/) | 3 | 8 | 301 | 27% | 1% | 0.02 | 0.03 | 0.938 |
+| [auction yield, Intermediate bucket, penalty 0.5](auction_yield_intermediate_pen0.5/) | 83 | 40 | 264 | 67% | 24% | 0.35 | 0.24 | ≤ 0.001 |
+| [auction yield, Intermediate bucket, penalty 1](auction_yield_intermediate_pen1/) | 63 | 29 | 284 | 68% | 18% | 0.29 | 0.19 | ≤ 0.001 |
+| [auction yield, Intermediate bucket, penalty 2](auction_yield_intermediate_pen2/) | 40 | 19 | 307 | 68% | 12% | 0.20 | 0.13 | ≤ 0.001 |
+| [auction yield, Long bucket, penalty 2](auction_yield_long_pen2/) | 49 | 20 | 262 | 71% | 16% | 0.26 | 0.16 | ≤ 0.001 |
+| [bid to cover, Intermediate bucket, penalty 2](bid_to_cover_intermediate_pen2/) | 3 | 6 | 302 | 33% | 1% | 0.02 | 0.03 | 0.854 |
 
 ![Precision vs recall for each setting](settings_comparison.png)
 
