@@ -1,4 +1,11 @@
-# LLM analysis vs ruptures
+# LLM analysis vs ruptures (first list)
+
+> **Superseded as the main LLM check by the [blind LLM list](../llm_blind/)**,
+> made by a fresh agent with only the yield data and its own knowledge (no
+> internet, no results, no events lists). This first list is kept for
+> comparison: its high-confidence breaks score about the same (96% vs 94%
+> precision against events_v2.csv), so having seen earlier results didn't
+> help it much.
 
 An LLM (Claude Opus 5.5, in a Claude Code session) read every country's
 monthly 2-10 year auction yields and marked break dates and their causes
@@ -16,7 +23,7 @@ has no Slovak breaks before 2017.
 - [comparison.csv](comparison.csv): LLM and ruptures breaks side by side (main setting)
 - [comparison.json](comparison.json): the numbers below
 - [llm_vs_ruptures.png](llm_vs_ruptures.png): the chart below
-- Rebuild the numbers: `python model_testing/compare_llm.py`
+- Rebuild the numbers: `python model_testing/compare_llm.py llm_analysis`
 
 ## How it's scored
 
@@ -41,15 +48,17 @@ rest near the edges of a stretch (Ireland, which auctions rarely, has 3).
 
 ## Headline
 
-**Against known events, events_v2.csv** (±3 months, 355 country-event pairs):
+**Against known events, events_v2.csv** (±3 months, 346 country-event
+pairs; 9 more are too close to the start or end of the data for any break
+to reach and are left out):
 
 | | TP | FP | FN | Precision | Recall | F1 | Random precision | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Ruptures, penalty 2 (59 breaks) | 39 | 20 | 316 | 66% | 11% | 0.19 | 45% | 0.13 | 0.003 |
-| LLM, all (133) | 93 | 40 | 262 | 70% | 26% | 0.38 | 45% | 0.25 | ≤ 0.001 |
-| LLM, high confidence (56) | 54 | 2 | 301 | 96% | 15% | 0.26 | 46% | 0.13 | ≤ 0.001 |
-| LLM, medium confidence (58) | 29 | 29 | 326 | 50% | 8% | 0.14 | 45% | 0.13 | 0.26 |
-| LLM, low confidence (19) | 10 | 9 | 345 | 53% | 3% | 0.05 | 45% | 0.05 | 0.32 |
+| Ruptures, penalty 2 (59 breaks) | 39 | 20 | 307 | 66% | 11% | 0.19 | 45% | 0.13 | ≤ 0.001 |
+| LLM, all (133) | 93 | 40 | 253 | 70% | 27% | 0.39 | 45% | 0.25 | ≤ 0.001 |
+| LLM, high confidence (56) | 54 | 2 | 292 | 96% | 16% | 0.27 | 46% | 0.13 | ≤ 0.001 |
+| LLM, medium confidence (58) | 29 | 29 | 317 | 50% | 8% | 0.14 | 44% | 0.13 | 0.20 |
+| LLM, low confidence (19) | 10 | 9 | 336 | 53% | 3% | 0.05 | 44% | 0.05 | 0.30 |
 
 **Against the first list, events.csv** (±6 months, 136 country-event pairs):
 
@@ -57,8 +66,8 @@ rest near the edges of a stretch (Ireland, which auctions rarely, has 3).
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Ruptures, penalty 2 (59 breaks) | 37 | 22 | 99 | 63% | 27% | 0.38 | 0.19 | ≤ 0.001 |
 | LLM, all (133) | 60 | 73 | 76 | 45% | 44% | 0.45 | 0.29 | ≤ 0.001 |
-| LLM, high confidence (56) | 40 | 16 | 96 | 71% | 29% | 0.42 | 0.17 | ≤ 0.001 |
-| LLM, medium confidence (58) | 19 | 39 | 117 | 33% | 14% | 0.20 | 0.18 | 0.43 |
+| LLM, high confidence (56) | 40 | 16 | 96 | 71% | 29% | 0.42 | 0.16 | ≤ 0.001 |
+| LLM, medium confidence (58) | 19 | 39 | 117 | 33% | 14% | 0.20 | 0.18 | 0.41 |
 | LLM, low confidence (19) | 1 | 18 | 135 | 5% | 1% | 0.01 | 0.08 | 1.00 |
 
 (The events.csv numbers are a little lower than in the first version of

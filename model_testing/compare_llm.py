@@ -1,9 +1,15 @@
 """
-Compare the LLM's own break list (results/llm_analysis/breaks.csv,
-made by reading the data without ruptures) with the breaks ruptures found.
+Compare an LLM's own break list (results/<folder>/breaks.csv, made by
+reading the data without ruptures) with the breaks ruptures found. Two lists:
+
+    llm_blind      a fresh agent with only the yield data and its own
+                   knowledge: no internet, no results, no events lists (main)
+    llm_analysis   the first list, made in the session that built the
+                   analysis (it had seen earlier ruptures results)
 
 Run from the project root, after breaks.py:
-    python model_testing/compare_llm.py
+    python model_testing/compare_llm.py                  # both lists
+    python model_testing/compare_llm.py llm_blind        # one list
 
 Two comparisons, both with the one-to-one matching of scoring.py:
 
@@ -18,8 +24,9 @@ Only LLM breaks that ruptures could have found count: inside a stretch it
 analysed, and not within 6 months of the stretch's start or end. The others
 are listed with ruptures_could_see = False.
 
-Writes results/llm_analysis/comparison.json (the numbers), comparison.csv
-(every break side by side, main setting) and llm_vs_ruptures.png.
+Writes into each list's folder: comparison.json (the numbers),
+comparison.csv (every break side by side, main setting) and
+llm_vs_ruptures.png.
 """
 
 import json
@@ -37,7 +44,7 @@ import breaks  # noqa: E402  (load_stretches, COUNTRIES, in_scope)
 import scoring  # noqa: E402
 
 RESULTS = HERE / "results"
-LLM = RESULTS / "llm_analysis"
+LISTS = {"llm_blind": "blind LLM", "llm_analysis": "first LLM list"}  # folder: name on charts
 MAIN = "auction_yield_intermediate_pen2"
 SETTINGS = ["auction_yield_intermediate_pen0.5", "auction_yield_intermediate_pen1", MAIN]
 CAUSE_MONTHS = 3  # LLM cause within this many months of the matched event = same cause
@@ -89,12 +96,18 @@ def agreement(llm: pd.DataFrame, rup: pd.DataFrame) -> dict:
 
 
 def main():
+    for folder in sys.argv[1:] or LISTS:
+        if (RESULTS / folder / "breaks.csv").exists():
+            compare(RESULTS / folder, LISTS.get(folder, folder))
+
+
+def compare(LLM: Path, name: str):
     all_llm = load_breaks(LLM / "breaks.csv")
-    codes = {name: code for code, name in breaks.COUNTRIES.items()}
     # Every country with 2-10 year yields, including any where the LLM found
-    # no break; the same stretches breaks.py analyses.
-    stretches = {c: parts for c in sorted(codes)
-                 if (parts := breaks.load_stretches(codes[c], "auction_yield", "Intermediate", 18))}
+    # no break; the same stretches breaks.py analyses, in the same order (so
+    # the random baseline draws, and the p-values, come out the same).
+    stretches = {c: parts for code, c in breaks.COUNTRIES.items()
+                 if (parts := breaks.load_stretches(code, "auction_yield", "Intermediate", 18))}
     seen = all_llm.apply(lambda r: visible(r["country"], r["break_month"], stretches), axis=1)
     llm, unseen = all_llm[seen], all_llm[~seen]
 
@@ -107,13 +120,13 @@ def main():
         events = pd.read_csv(HERE / events_file, parse_dates=["date"])
         relevant = {c: breaks.relevant_events(events, c) for c in stretches}
         scores[events_file], outcomes = {}, {}
-        for name, found in [("ruptures", rup), ("llm", llm), ("llm_high_confidence", llm[llm["confidence"] == "high"]),
-                            ("llm_medium_confidence", llm[llm["confidence"] == "medium"]),
-                            ("llm_low_confidence", llm[llm["confidence"] == "low"])]:
+        for key, found in [("ruptures", rup), ("llm", llm), ("llm_high_confidence", llm[llm["confidence"] == "high"]),
+                           ("llm_medium_confidence", llm[llm["confidence"] == "medium"]),
+                           ("llm_low_confidence", llm[llm["confidence"] == "low"])]:
             stats, rows, _ = scoring.evaluate(by_country(found), stretches, relevant,
                                               tolerance=pd.Timedelta(days=31 * months))
-            scores[events_file][name] = stats
-            outcomes[name] = {(r["country"], pd.Timestamp(r["break_month"])): r for r in rows}
+            scores[events_file][key] = stats
+            outcomes[key] = {(r["country"], pd.Timestamp(r["break_month"])): r for r in rows}
 
     # 2. Agreement at each penalty, the LLM's list as reference.
     overlap = []
@@ -171,19 +184,20 @@ def main():
         "agreement_by_setting": overlap,
     }
     (LLM / "comparison.json").write_text(json.dumps(summary, indent=2, default=str), encoding="utf-8")
-    chart(scores, overlap, LLM / "llm_vs_ruptures.png")
-    print(json.dumps(summary, indent=2, default=str))
+    chart(scores, overlap, LLM / "llm_vs_ruptures.png", name)
+    print(name, json.dumps(summary, indent=2, default=str))
 
 
-def chart(scores: dict, overlap: list, path: Path):
+def chart(scores: dict, overlap: list, path: Path, name: str):
     fig, (*lefts, right) = plt.subplots(1, len(EVENT_LISTS) + 1, figsize=(20, 6.6),
                                         gridspec_kw={"width_ratios": [1.15] * len(EVENT_LISTS) + [1]})
     metrics = [("precision", "Precision"), ("recall", "Recall"), ("f1", "F1")]
     width = 0.26
 
     # Left panels: each method against each events list, with its random baseline.
-    names = [("ruptures", "Ruptures (penalty 2)"), ("llm", "LLM, all"),
-             ("llm_high_confidence", "LLM, high confidence")]
+    label = name[0].upper() + name[1:]
+    names = [("ruptures", "Ruptures (penalty 2)"), ("llm", f"{label}, all"),
+             ("llm_high_confidence", f"{label}, high confidence")]
     for left, (events_file, months) in zip(lefts, EVENT_LISTS):
         scoring.style(left)
         for k, (key, label) in enumerate(names):
@@ -220,14 +234,15 @@ def chart(scores: dict, overlap: list, path: Path):
                      fontsize=8.5)
     right.set_ylim(0, 1)
     right.set_ylabel("Score (0 to 1)", color=scoring.INK_2)
-    right.set_title("Ruptures vs the LLM's list (reference), within ±6 months", loc="left",
+    right.set_title(f"Ruptures vs the {name} (reference), within ±6 months", loc="left",
                     color=scoring.INK, fontsize=11)
     right.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=3, frameon=False, fontsize=8.5,
                  labelcolor=scoring.INK_2)
     right.text(0, -0.36, "TP = break in both lists · FP = ruptures only · FN = LLM only\n"
                "Precision = share of ruptures' breaks the LLM also marked; recall = share of the LLM's breaks ruptures found",
                transform=right.transAxes, fontsize=8, color=scoring.INK_2, va="top")
-    fig.suptitle("Break detection: ruptures and the LLM, scored one break per event",
+    fig.suptitle(f"Break detection: ruptures and the {name} ({path.parent.name}/breaks.csv), "
+                 "scored one break per event",
                  x=0.01, ha="left", color=scoring.INK, fontsize=12)
     fig.tight_layout()
     fig.savefig(path, dpi=120, facecolor="white")

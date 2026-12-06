@@ -198,7 +198,7 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 
 ## Data analysed
 
-Gaps of up to 6 months without an auction are filled with a straight line; a longer gap splits the series, and each stretch of at least 18 months is analysed on its own. A break can't be placed within 6 months of a stretch's start or end. Events are checked when they fall inside a stretch.
+Gaps of up to 6 months without an auction are filled with a straight line; a longer gap splits the series, and each stretch of at least 18 months is analysed on its own. A break can't be placed within 6 months of a stretch's start or end. Events are checked when they fall inside a stretch and a break could be placed within ±6 months of them; the others can't be detected by any model, so they are left out instead of counted as misses (none here).
 
 | Country | Months analysed |
 |---|---|

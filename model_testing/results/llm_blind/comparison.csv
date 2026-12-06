@@ -1,0 +1,240 @@
+country,agreement,ruptures_break,ruptures_vs_events,ruptures_event,llm_break,llm_vs_events,llm_event,llm_cause,llm_cause_month,llm_confidence,same_cause,ruptures_could_see
+Austria,both,2009-10-01,FP,,2009-07-01,FP,,ECB cuts to 1% and 12-month LTROs after the 2008 crisis,2009-05,medium,,True
+Austria,LLM only (FN),,,,2011-07-01,TP,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),Euro crisis spreads to Italy and Spain; flight to safe core bonds,2011-07,medium,,True
+Austria,LLM only (FN),,,,2012-04-01,FP,,Euro crisis flare-up (Spain) and ECB rate cuts,2012-04,low,,True
+Austria,both,2014-05-01,TP,ECB introduces negative interest rates,2014-05-01,TP,ECB introduces negative interest rates,ECB negative deposit rate and QE expectations,2014-06,medium,True,True
+Austria,LLM only (FN),,,,2016-03-01,FP,,ECB deposit cut and expanded QE; BoJ negative rates,2016-03,medium,,True
+Austria,LLM only (FN),,,,2016-12-01,TP,Trump elected US president; global bond sell-off,Global reflation after US election; ECB slows QE pace,2016-11,low,,True
+Austria,LLM only (FN),,,,2019-04-01,FP,,ECB dovish turn and global easing,2019-03,medium,,True
+Austria,LLM only (FN),,,,2022-04-01,TP,Russia invades Ukraine,Inflation surge after Russia's invasion of Ukraine; ECB moves to end QE and hike,2022-02,high,,True
+Austria,both,2022-08-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-10-01,FP,,ECB 75bp hikes,2022-09,medium,True,True
+Austria,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price ECB cuts,2023-11,low,,True
+Belgium,LLM only (FN),,,,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,medium,,True
+Belgium,LLM only (FN),,,,2009-11-01,FP,,Low ECB rates and abundant liquidity after the crisis,2009-06,low,,True
+Belgium,LLM only (FN),,,,2011-07-01,TP,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),Euro crisis contagion and Belgian political/Dexia stress,2011-07,low,,True
+Belgium,both,2012-04-01,FP,,2012-07-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),Draghi 'whatever it takes' and OMT,2012-07,high,,True
+Belgium,LLM only (FN),,,,2013-06-01,TP,ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013),Fed taper tantrum,2013-05,low,,True
+Belgium,both,2014-11-01,TP,ECB announces QE (public sector purchases),2014-11-01,TP,ECB announces QE (public sector purchases),ECB negative rates and QE (announced Jan 2015),2014-09,medium,False,True
+Belgium,LLM only (FN),,,,2019-03-01,FP,,ECB dovish turn (TLTRO-III) and global easing,2019-03,medium,,True
+Belgium,both,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Canada,LLM only (FN),,,,2007-11-01,TP,BoC starts cutting rates,Global credit crunch; BoC begins cutting,2007-08,medium,,True
+Canada,both,2008-11-01,TP,Lehman Brothers collapses (global financial crisis),2008-11-01,TP,Lehman Brothers collapses (global financial crisis),Lehman Brothers collapse and central bank rate cuts,2008-09,high,True,True
+Canada,both,2011-08-01,FP,,2011-08-01,FP,,US downgrade and euro crisis; flight to safety,2011-08,high,,True
+Canada,LLM only (FN),,,,2015-01-01,TP,OPEC declines to cut output; oil price collapse + BoC surprise rate cut (21 Jan 2015),Oil price collapse and surprise BoC rate cut,2015-01,high,,True
+Canada,LLM only (FN),,,,2017-07-01,TP,BoC starts raising rates,BoC first rate hike since 2010,2017-07,high,,True
+Canada,LLM only (FN),,,,2018-01-01,FP,,Further BoC hikes (Jan 2018) and global rise in yields,2018-01,medium,,True
+Canada,LLM only (FN),,,,2019-03-01,FP,,BoC and Fed turn dovish,2019-01,medium,,True
+Canada,LLM only (FN),,,,2020-03-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide + BoC starts QE (27 Mar 2020),COVID-19 shock; BoC cuts to 0.25%,2020-03,high,,True
+Canada,LLM only (FN),,,,2022-01-01,TP,BoC ends QE,Inflation surge; BoC signals and starts hikes,2022-01,high,,True
+Canada,both,2022-04-01,TP,Russia invades Ukraine + BoC starts raising rates (2 Mar 2022),2022-04-01,TP,Russia invades Ukraine + BoC starts raising rates (2 Mar 2022),BoC 50bp hikes,2022-04,medium,True,True
+Canada,LLM only (FN),,,,2024-06-01,TP,BoC starts cutting rates,BoC first rate cut,2024-06,high,,True
+Canada,LLM only (FN),,,,2025-02-01,TP,US 'Liberation Day' tariffs; global market turmoil,Continued BoC cuts and US tariff threats,2025-01,medium,,True
+Canada,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Czech Republic,LLM only (FN),,,,2007-05-01,FP,,CNB rate hikes and global rise in yields,2007-05,medium,,True
+Czech Republic,LLM only (FN),,,,2009-04-01,FP,,CEE risk aversion in early 2009,2009-02,low,,True
+Czech Republic,both,2010-04-01,FP,,2009-11-01,FP,,Easing of CEE crisis stress and CNB cuts,2009-12,medium,,True
+Czech Republic,both,2012-11-01,FP,,2012-07-01,TP,CNB resumes cutting rates (first cut since May 2010),Euro-area relief (Draghi) and CNB cuts towards zero,2012-07,medium,,True
+Czech Republic,LLM only (FN),,,,2014-03-01,FP,,Euro-area disinflation and ECB easing; CNB at zero with koruna cap,2014-06,low,,True
+Czech Republic,LLM only (FN),,,,2017-08-01,TP,CNB starts raising rates,CNB exits koruna floor and starts hiking,2017-08,high,,True
+Czech Republic,LLM only (FN),,,,2018-07-01,FP,,Further CNB hikes,2018-06,low,,True
+Czech Republic,LLM only (FN),,,,2019-06-01,FP,,"Global easing (ECB, Fed)",2019-06,medium,,True
+Czech Republic,LLM only (FN),,,,2020-05-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,COVID-19; CNB cuts to 0.25%,2020-03,medium,,True
+Czech Republic,LLM only (FN),,,,2021-03-01,FP,,Global reflation trade,2021-02,low,,True
+Czech Republic,both,2021-11-01,FP,,2021-10-01,FP,,Large CNB hikes as inflation surges,2021-09,medium,,True
+Czech Republic,LLM only (FN),,,,2022-03-01,TP,Russia invades Ukraine,Russia's invasion of Ukraine and further CNB hikes,2022-02,high,,True
+Czech Republic,LLM only (FN),,,,2024-01-01,TP,CNB starts cutting rates,CNB starts cutting rates,2023-12,medium,,True
+Czech Republic,LLM only (FN),,,,2025-10-01,FP,,Czech election won by ANO; looser fiscal outlook,2025-10,low,,True
+Denmark,both,2011-08-01,FP,,2011-08-01,FP,,Euro crisis safe-haven flows into Danish bonds,2011-08,medium,,True
+Denmark,LLM only (FN),,,,2012-07-01,TP,Danmarks Nationalbank introduces negative rates,Danmarks Nationalbank sets negative CD rate,2012-07,high,,True
+Denmark,LLM only (FN),,,,2016-06-01,FP,,Brexit vote and ECB QE,2016-06,medium,,True
+Denmark,LLM only (FN),,,,2018-01-01,FP,,ECB halves QE purchases; global rise in yields,2018-01,low,,True
+Denmark,LLM only (FN),,,,2019-02-01,FP,,ECB dovish turn and global easing,2019-01,medium,,True
+Denmark,LLM only (FN),,,,2022-01-01,FP,,Global inflation; Fed hawkish pivot,2021-12,medium,,True
+Denmark,LLM only (FN),,,,2022-04-01,TP,Russia invades Ukraine,Inflation after Russia's invasion; ECB moves to hike,2022-02,medium,,True
+Denmark,both,2022-09-01,TP,Nationalbank starts raising rates (exits negative rates 8 Sep),2022-09-01,TP,Nationalbank starts raising rates (exits negative rates 8 Sep),ECB 75bp hikes,2022-09,medium,True,True
+Denmark,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price cuts,2023-11,medium,,True
+Denmark,LLM only (FN),,,,2024-08-01,TP,Nationalbank starts cutting rates,ECB/Danmarks Nationalbank cuts and global rally,2024-06,medium,,True
+Denmark,LLM only (FN),,,,2025-11-01,FP,,No clear cause known (possibly longer maturities auctioned),,low,,True
+Denmark,LLM only (FN),,,,2026-04-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+European Union,LLM only (FN),,,,2022-03-01,TP,Russia invades Ukraine,Inflation after Russia's invasion; ECB moves to hike,2022-02,medium,,True
+European Union,both,2022-09-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-09-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),ECB 75bp hikes,2022-09,medium,True,True
+European Union,LLM only (FN),,,,2024-08-01,TP,ECB starts cutting rates,ECB rate cuts and global rally,2024-06,medium,,True
+European Union,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Finland,ruptures only (FP),2017-11-01,FP,,,,,,,,,True
+Finland,ruptures only (FP),2018-11-01,FP,,,,,,,,,True
+Finland,both,2011-11-01,TP,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),2011-11-01,TP,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),Euro crisis safe-haven flows and ECB cuts,2011-11,low,True,True
+Finland,both,2022-05-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-03-01,TP,Russia invades Ukraine,Inflation after Russia's invasion; ECB moves to hike,2022-02,high,False,True
+Finland,LLM only (FN),,,,2022-09-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),ECB 75bp hikes,2022-09,medium,,True
+Finland,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price ECB cuts,2023-11,low,,True
+France,both,2008-12-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,high,True,True
+France,LLM only (FN),,,,2010-02-01,TP,Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010),Greek debt crisis; flight to core bonds,2009-12,medium,,True
+France,LLM only (FN),,,,2011-01-01,FP,,Global bond sell-off and ECB move to hike (Apr 2011),2010-11,medium,,True
+France,LLM only (FN),,,,2011-06-01,TP,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),Euro crisis deepens; growth slowdown,2011-07,low,,True
+France,both,2012-07-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),2012-06-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),Draghi 'whatever it takes' and ECB cut to 0.75%,2012-07,medium,True,True
+France,LLM only (FN),,,,2014-05-01,TP,ECB introduces negative interest rates,ECB negative deposit rate and QE expectations,2014-06,medium,,True
+France,LLM only (FN),,,,2016-02-01,FP,,ECB deposit cuts and BoJ negative rates,2015-12,low,,True
+France,LLM only (FN),,,,2019-03-01,FP,,ECB dovish turn and global easing,2019-03,medium,,True
+France,LLM only (FN),,,,2022-02-01,TP,Russia invades Ukraine,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high,,True
+France,both,2022-06-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-06-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),ECB announces end of QE and hikes,2022-06,medium,True,True
+France,LLM only (FN),,,,2022-09-01,FP,,ECB 75bp hikes,2022-09,low,,True
+France,LLM only (FN),,,,2023-11-01,FP,,Falling inflation; markets price ECB cuts,2023-11,low,,True
+France,LLM only (FN),,,,2026-04-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Germany,ruptures only (FP),2009-10-01,FP,,,,,,,,,True
+Germany,LLM only (FN),,,,2008-10-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,high,,True
+Germany,LLM only (FN),,,,2010-05-01,TP,Greece requests EU/IMF bailout; euro debt crisis begins (S&P cuts Greece to junk 27 Apr) + ECB starts buying government bonds (SMP); EFSF agreed (10 May 2010),Greek bailout and euro crisis; flight to Bunds,2010-05,medium,,True
+Germany,LLM only (FN),,,,2011-01-01,FP,,Global bond sell-off and ECB move to hike (Apr 2011),2010-11,medium,,True
+Germany,LLM only (FN),,,,2011-08-01,TP,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),Euro crisis spreads and US downgrade; flight to Bunds,2011-08,high,,True
+Germany,LLM only (FN),,,,2013-06-01,TP,ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013),Fed taper tantrum,2013-05,low,,True
+Germany,both,2014-11-01,TP,ECB announces QE (public sector purchases),2014-08-01,TP,ECB introduces negative interest rates,ECB negative rates and QE expectations,2014-06,medium,False,True
+Germany,LLM only (FN),,,,2015-12-01,FP,,ECB deposit rate cut,2015-12,low,,True
+Germany,LLM only (FN),,,,2017-03-01,FP,,Global reflation; euro-area recovery,2016-11,low,,True
+Germany,LLM only (FN),,,,2018-12-01,FP,,Global sell-off and central banks turn dovish,2018-12,medium,,True
+Germany,LLM only (FN),,,,2019-05-01,FP,,Trade war escalation and ECB easing signals,2019-05,medium,,True
+Germany,LLM only (FN),,,,2022-02-01,TP,Russia invades Ukraine,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high,,True
+Germany,LLM only (FN),,,,2022-04-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),ECB moves to end QE and hike,2022-04,medium,,True
+Germany,both,2022-09-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-09-01,FP,,ECB 75bp hikes,2022-09,medium,True,True
+Germany,LLM only (FN),,,,2024-08-01,TP,ECB starts cutting rates,ECB rate cuts and global rally,2024-06,low,,True
+Germany,LLM only (FN),,,,2026-02-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Hungary,LLM only (FN),,,,2008-02-01,TP,Hungary abolishes forint band (free float) + MNB starts raising rates (31 Mar 2008),"Global credit stress; MNB drops forint band, inflation",2008-02,medium,,True
+Hungary,LLM only (FN),,,,2009-02-01,FP,,Hungarian bond market freeze and IMF/EU rescue,2008-10,medium,,True
+Hungary,LLM only (FN),,,,2009-07-01,FP,,Crisis eases; MNB starts cutting,2009-07,high,,True
+Hungary,LLM only (FN),,,,2011-11-01,TP,Hungary seeks IMF/EU aid; Moody's cuts to junk (24 Nov); MNB hikes (29 Nov),Downgrade to junk and clash with EU/IMF,2011-11,high,,True
+Hungary,both,2012-10-01,TP,MNB starts cutting rates,2012-07-01,TP,MNB starts cutting rates,Global relief (Draghi) and MNB cutting cycle,2012-08,medium,True,True
+Hungary,both,2014-06-01,FP,,2014-05-01,FP,,Continued MNB cuts and ECB easing,2014-06,medium,,True
+Hungary,LLM only (FN),,,,2014-11-01,FP,,ECB QE expectations,2014-11,low,,True
+Hungary,LLM only (FN),,,,2016-02-01,FP,,New MNB easing cycle,2016-03,medium,,True
+Hungary,LLM only (FN),,,,2017-09-01,FP,,"MNB unconventional easing (IRS, mortgage bond purchases)",2017-09,low,,True
+Hungary,LLM only (FN),,,,2018-07-01,FP,,Emerging market sell-off,2018-05,medium,,True
+Hungary,LLM only (FN),,,,2019-02-01,FP,,Global easing (Fed pivot),2019-01,medium,,True
+Hungary,LLM only (FN),,,,2019-06-01,FP,,ECB/Fed easing; MNB dovish,2019-06,low,,True
+Hungary,LLM only (FN),,,,2021-03-01,FP,,Global reflation trade,2021-02,low,,True
+Hungary,LLM only (FN),,,,2021-10-01,FP,,MNB hikes as inflation rises,2021-06,medium,,True
+Hungary,both,2022-01-01,TP,Russia invades Ukraine,2022-03-01,TP,Russia invades Ukraine,"Russia's invasion of Ukraine; inflation, forint slide",2022-02,high,True,True
+Hungary,LLM only (FN),,,,2022-07-01,FP,,Forint crisis; MNB hikes base rate to 10.75%,2022-07,medium,,True
+Hungary,LLM only (FN),,,,2023-05-01,TP,Silicon Valley Bank fails; banking stress + MNB starts easing (cuts top of rate corridor) (25 Apr 2023),MNB starts easing,2023-05,medium,,True
+Hungary,LLM only (FN),,,,2023-12-01,FP,,MNB cuts and global rally,2023-11,medium,,True
+Hungary,LLM only (FN),,,,2026-04-01,TP,"MNB starts cutting rates + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026) + Orban loses election; forint and bonds rally (12 Apr 2026)",April 2026 parliamentary election; market rally on the outcome,2026-04,low,,True
+Italy,LLM only (FN),,,,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,high,,True
+Italy,LLM only (FN),,,,2009-06-01,FP,,ECB cuts to 1% and 12-month LTROs,2009-05,medium,,True
+Italy,LLM only (FN),,,,2010-11-01,FP,,Irish crisis contagion,2010-11,medium,,True
+Italy,LLM only (FN),,,,2011-07-01,TP,Euro crisis spreads to Italy and Spain + Second Greek bailout with private-sector losses (21 Jul 2011) + ECB extends bond buying to Italy and Spain (7 Aug 2011),Euro crisis spreads to Italy,2011-07,high,,True
+Italy,LLM only (FN),,,,2012-09-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),Draghi 'whatever it takes' and OMT,2012-07,high,,True
+Italy,both,2013-11-01,FP,,2013-11-01,FP,,ECB rate cut to 0.25%; spreads tighten,2013-11,medium,,True
+Italy,LLM only (FN),,,,2014-08-01,TP,ECB introduces negative interest rates,ECB negative rates and QE expectations,2014-06,medium,,True
+Italy,LLM only (FN),,,,2016-11-01,TP,Trump elected US president; global bond sell-off,US election and Italian referendum risk,2016-11,medium,,True
+Italy,LLM only (FN),,,,2018-05-01,TP,Italian government crisis (Savona veto); worst bond day since 1992 + ECB announces end of net asset purchases (14 Jun 2018),Populist coalition government,2018-05,high,,True
+Italy,LLM only (FN),,,,2019-07-01,TP,Salvini pulls support for Italian government + ECB cuts deposit rate to -0.5% and restarts QE (12 Sep 2019),ECB easing signals; then new PD-M5S government,2019-06,high,,True
+Italy,LLM only (FN),,,,2020-09-01,FP,,EU Recovery Fund and PEPP,2020-07,medium,,True
+Italy,LLM only (FN),,,,2022-01-01,TP,Russia invades Ukraine,Global inflation; ECB hawkish turn,2021-12,high,,True
+Italy,both,2022-05-01,TP,ECB announces end of QE and first hike + Draghi government collapses (resigns 21 Jul) (14 Jul 2022) + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-06-01,TP,ECB announces end of QE and first hike + Draghi government collapses (resigns 21 Jul) (14 Jul 2022) + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),ECB announces hikes; Italian spread widening,2022-06,medium,True,True
+Italy,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price ECB cuts,2023-11,medium,,True
+Italy,LLM only (FN),,,,2024-08-01,TP,ECB starts cutting rates,ECB rate cuts and global rally,2024-06,medium,,True
+Italy,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Japan,ruptures only (FP),2009-09-01,FP,,,,,,,,,True
+Japan,LLM only (FN),,,,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + BoJ cuts rates (31 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,high,,True
+Japan,both,2014-12-01,FP,,2014-12-01,FP,,BoJ expands QQE,2014-10,low,,True
+Japan,LLM only (FN),,,,2016-02-01,TP,BoJ introduces negative interest rates,BoJ negative interest rate,2016-01,high,,True
+Japan,LLM only (FN),,,,2016-08-01,TP,BoJ introduces yield-curve control + Trump elected US president; global bond sell-off (8 Nov 2016),JGB sell-off before BoJ yield curve control,2016-07,low,,True
+Japan,LLM only (FN),,,,2023-01-01,TP,BoJ widens YCC band (surprise) + Silicon Valley Bank fails; banking stress (10 Mar 2023),BoJ widens YCC band,2022-12,medium,,True
+Japan,both,2024-04-01,TP,BoJ ends negative rates and yield-curve control,2024-05-01,TP,BoJ ends negative rates and yield-curve control,BoJ ends negative rates and YCC,2024-03,medium,True,True
+Japan,LLM only (FN),,,,2025-01-01,TP,US 'Liberation Day' tariffs; global market turmoil,BoJ hikes to 0.5%,2025-01,medium,,True
+Japan,LLM only (FN),,,,2025-10-01,TP,Ishiba resigns + Takaichi wins LDP leadership; JGB and yen sell-off (4 Oct 2025),Takaichi becomes LDP leader; fiscal expansion fears,2025-10,medium,,True
+Japan,both,2025-12-01,TP,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",2026-01-01,TP,"Takaichi snap-election plan; super-long JGB rout (election 8 Feb) + US and Israel attack Iran; Strait of Hormuz closed, oil surges (28 Feb 2026)",BoJ hike (Dec 2025) and fiscal worries,2025-12,low,True,True
+Lithuania,both,2012-09-01,FP,,2012-09-01,FP,,Draghi 'whatever it takes' and OMT,2012-07,medium,,True
+Lithuania,both,2014-09-01,TP,EU backs Lithuania joining the euro in 2015 (Council decision 23 Jul),2014-09-01,TP,EU backs Lithuania joining the euro in 2015 (Council decision 23 Jul),Euro adoption approved and ECB negative rates/QE,2014-07,medium,True,True
+Lithuania,LLM only (FN),,,,2019-07-01,TP,ECB cuts deposit rate to -0.5% and restarts QE,ECB easing signals,2019-06,medium,,True
+Lithuania,both,2022-06-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-02-01,TP,Russia invades Ukraine,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high,False,True
+Lithuania,LLM only (FN),,,,2022-10-01,FP,,ECB 75bp hikes,2022-09,medium,,True
+Lithuania,LLM only (FN),,,,2024-01-01,FP,,Falling inflation; markets price ECB cuts,2023-11,medium,,True
+Lithuania,LLM only (FN),,,,2024-09-01,TP,ECB starts cutting rates,ECB rate cuts,2024-06,low,,True
+Netherlands,both,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + ECB starts cutting rates (coordinated cut) (8 Oct 2008),Lehman Brothers collapse and central bank rate cuts,2008-09,high,True,True
+Netherlands,LLM only (FN),,,,2010-01-01,FP,,Greek debt crisis; flight to core bonds,2009-12,medium,,True
+Netherlands,both,2011-12-01,TP,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),2012-01-01,TP,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),Euro crisis safe-haven flows; ECB cuts,2011-11,medium,True,True
+Netherlands,LLM only (FN),,,,2013-07-01,TP,ECB resumes cutting rates (first cut since Jul 2012) + US taper tantrum (22 May 2013),Fed taper tantrum,2013-05,low,,True
+Netherlands,LLM only (FN),,,,2015-01-01,TP,ECB announces QE (public sector purchases),ECB QE announced,2015-01,medium,,True
+Netherlands,LLM only (FN),,,,2017-09-01,FP,,ECB signals QE taper,2017-06,low,,True
+Netherlands,LLM only (FN),,,,2022-03-01,TP,Russia invades Ukraine,Inflation after Russia's invasion; ECB moves to hike,2022-02,high,,True
+Netherlands,both,2022-07-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-10-01,FP,,ECB 75bp hikes,2022-09,medium,True,True
+Netherlands,LLM only (FN),,,,2024-01-01,FP,,Falling inflation; markets price ECB cuts,2023-11,medium,,True
+Netherlands,LLM only (FN),,,,2026-04-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Norway,LLM only (FN),,,,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + Norges Bank starts cutting rates (15 Oct 2008),Lehman Brothers collapse and Norges Bank cuts,2008-09,high,,True
+Norway,both,2010-03-01,FP,,2010-03-01,FP,,Euro crisis and low global yields,2010-05,low,,True
+Norway,LLM only (FN),,,,2012-01-01,TP,Norges Bank starts cutting rates,Euro crisis safe-haven flows; Norges Bank cuts,2011-12,medium,,True
+Norway,LLM only (FN),,,,2013-06-01,TP,US taper tantrum (Fed signals slower bond buying),Fed taper tantrum,2013-05,medium,,True
+Norway,both,2014-11-01,TP,OPEC declines to cut output; oil price collapse + Norges Bank resumes cutting rates (11 Dec 2014),2014-11-01,TP,OPEC declines to cut output; oil price collapse + Norges Bank resumes cutting rates (11 Dec 2014),Oil price collapse; Norges Bank cut,2014-11,high,True,True
+Norway,LLM only (FN),,,,2020-03-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,COVID-19 shock; Norges Bank cuts to zero,2020-03,high,,True
+Norway,LLM only (FN),,,,2021-03-01,FP,,Global reflation; Norges Bank signals hikes,2021-02,medium,,True
+Norway,both,2022-05-01,TP,Russia invades Ukraine,2022-05-01,TP,Russia invades Ukraine,Inflation surge; Norges Bank hikes,2022-03,medium,True,True
+Norway,LLM only (FN),,,,2022-08-01,FP,,Larger Norges Bank hikes,2022-06,low,,True
+Norway,LLM only (FN),,,,2026-04-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges + Norges Bank starts raising rates (7 May 2026)",No clear cause known (broad rise in yields in 2026),,low,,True
+Poland,LLM only (FN),,,,2007-06-01,TP,NBP starts raising rates,NBP rate hikes,2007-04,medium,,True
+Poland,LLM only (FN),,,,2008-12-01,TP,Lehman Brothers collapses (global financial crisis) + NBP starts cutting rates (26 Nov 2008),Lehman Brothers collapse and NBP cuts,2008-11,medium,,True
+Poland,LLM only (FN),,,,2010-03-01,FP,,No clear cause known (improving sentiment after the crisis),,low,,True
+Poland,both,2012-12-01,TP,NBP starts cutting rates,2012-07-01,FP,,Draghi 'whatever it takes'; NBP cuts,2012-07,high,False,True
+Poland,LLM only (FN),,,,2014-10-01,TP,NBP resumes cutting rates,NBP cut and ECB QE expectations,2014-10,medium,,True
+Poland,LLM only (FN),,,,2016-11-01,TP,Trump elected US president; global bond sell-off,US election and global reflation,2016-11,medium,,True
+Poland,LLM only (FN),,,,2019-02-01,FP,,Global easing (Fed pivot),2019-01,medium,,True
+Poland,LLM only (FN),,,,2020-03-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,COVID-19; NBP cuts to near zero,2020-03,high,,True
+Poland,LLM only (FN),,,,2021-05-01,FP,,Global reflation; inflation picks up,2021-02,low,,True
+Poland,LLM only (FN),,,,2022-01-01,TP,NBP starts raising rates,NBP hiking cycle,2021-10,high,,True
+Poland,both,2022-02-01,TP,Russia invades Ukraine,2022-03-01,TP,Russia invades Ukraine,Russia's invasion of Ukraine; large NBP hikes,2022-02,medium,True,True
+Poland,LLM only (FN),,,,2023-07-01,TP,NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023),Disinflation; NBP starts cutting (Sep 2023),2023-09,medium,,True
+Poland,LLM only (FN),,,,2025-04-01,TP,US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025),NBP starts new cutting cycle,2025-05,medium,,True
+Poland,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Slovakia,both,2012-02-01,TP,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),2012-02-01,TP,Greek PM calls bailout referendum; euro crisis peaks + ECB starts cutting rates (Draghi) (3 Nov 2011) + ECB announces 3-year LTROs (8 Dec 2011),ECB three-year LTROs,2011-12,low,True,True
+Slovakia,LLM only (FN),,,,2012-09-01,TP,ECB 'whatever it takes' (Draghi) + ECB announces OMT (6 Sep 2012),Draghi 'whatever it takes' and OMT,2012-07,medium,,True
+Slovakia,both,2014-03-01,FP,,2014-03-01,FP,,ECB easing and negative rates,2014-06,medium,,True
+Slovakia,LLM only (FN),,,,2015-01-01,TP,ECB announces QE (public sector purchases),ECB QE announced,2015-01,low,,True
+Slovakia,LLM only (FN),,,,2016-11-01,TP,Trump elected US president; global bond sell-off,US election and global reflation,2016-11,medium,,True
+Slovakia,LLM only (FN),,,,2019-06-01,FP,,ECB easing signals,2019-06,medium,,True
+Slovakia,LLM only (FN),,,,2022-02-01,TP,Russia invades Ukraine,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high,,True
+Slovakia,both,2022-06-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),2022-06-01,TP,ECB announces end of QE and first hike + ECB first hike since 2011; TPI anti-fragmentation tool (21 Jul 2022),ECB announces hikes,2022-06,medium,True,True
+South Korea,LLM only (FN),,,,2018-07-01,FP,,US-China trade war and domestic slowdown,2018-07,low,,True
+South Korea,LLM only (FN),,,,2019-06-01,TP,BoK starts cutting rates,BoK cuts and trade war,2019-07,medium,,True
+South Korea,LLM only (FN),,,,2020-03-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,COVID-19; BoK emergency cut,2020-03,medium,,True
+South Korea,LLM only (FN),,,,2021-07-01,TP,BoK starts raising rates,BoK starts hiking,2021-08,medium,,True
+South Korea,both,2022-03-01,TP,Russia invades Ukraine,2022-01-01,TP,Russia invades Ukraine,Global inflation; further BoK hikes,2022-01,medium,True,True
+South Korea,LLM only (FN),,,,2022-09-01,FP,,BoK 50bp hike and credit-market stress,2022-10,low,,True
+South Korea,LLM only (FN),,,,2024-07-01,FP,,Markets price BoK cuts (first cut Oct 2024),2024-10,medium,,True
+South Korea,LLM only (FN),,,,2025-11-01,FP,,BoK signals end of easing; global rise in yields,2025-11,low,,True
+Spain,both,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True
+Switzerland,ruptures only (FP),2013-03-01,TP,US taper tantrum (Fed signals slower bond buying),,,,,,,,True
+Switzerland,both,2016-10-01,TP,Trump elected US president; global bond sell-off,2017-03-01,FP,,Global reflation after US election,2016-11,low,True,True
+Switzerland,both,2022-04-01,TP,Russia invades Ukraine,2022-02-01,TP,Russia invades Ukraine,Global inflation; SNB tightening (first hike Jun 2022),2022-01,high,True,True
+Switzerland,LLM only (FN),,,,2024-02-01,TP,SNB starts cutting rates,SNB starts cutting,2024-03,medium,,True
+Switzerland,both,2024-08-01,FP,,2024-09-01,FP,,Further SNB cuts,2024-09,low,,True
+Switzerland,LLM only (FN),,,,2025-07-01,TP,US 'Liberation Day' tariffs; global market turmoil,SNB cuts to 0%,2025-06,low,,True
+United Kingdom,LLM only (FN),,,,2007-12-01,TP,BoE starts cutting rates,Credit crunch; BoE starts cutting,2007-12,low,,True
+United Kingdom,both,2008-11-01,TP,Lehman Brothers collapses (global financial crisis),2008-11-01,TP,Lehman Brothers collapses (global financial crisis),Lehman Brothers collapse and BoE cuts,2008-09,high,True,True
+United Kingdom,LLM only (FN),,,,2009-07-01,FP,,Recovery hopes and heavy gilt supply,2009-03,low,,True
+United Kingdom,LLM only (FN),,,,2011-08-01,TP,BoE restarts QE,Euro crisis and US downgrade; BoE QE2,2011-08,medium,,True
+United Kingdom,LLM only (FN),,,,2013-07-01,TP,US taper tantrum (Fed signals slower bond buying),Fed taper tantrum and recovery,2013-05,high,,True
+United Kingdom,LLM only (FN),,,,2014-12-01,FP,,Oil price collapse and global yield fall,2014-11,medium,,True
+United Kingdom,both,2015-12-01,FP,,2016-03-01,FP,,Brexit referendum risk and global risk-off,2016-02,medium,,True
+United Kingdom,LLM only (FN),,,,2019-06-01,FP,,Global easing and no-deal Brexit fears,2019-05,medium,,True
+United Kingdom,LLM only (FN),,,,2020-04-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,COVID-19; BoE cuts to 0.1% and QE,2020-03,high,,True
+United Kingdom,LLM only (FN),,,,2021-03-01,FP,,Global reflation trade,2021-02,medium,,True
+United Kingdom,LLM only (FN),,,,2021-10-01,TP,BoE starts raising rates + Russia invades Ukraine (24 Feb 2022),BoE signals hikes (first hike Dec 2021),2021-09,medium,,True
+United Kingdom,LLM only (FN),,,,2022-04-01,FP,,BoE hiking cycle,2022-02,medium,,True
+United Kingdom,both,2022-09-01,TP,UK mini-budget gilt crisis (BoE gilt buying 28 Sep),2022-09-01,TP,UK mini-budget gilt crisis (BoE gilt buying 28 Sep),Mini-budget gilt crisis,2022-09,high,True,True
+United Kingdom,LLM only (FN),,,,2023-06-01,TP,Silicon Valley Bank fails; banking stress,UK inflation surprise; BoE 50bp hike,2023-05,medium,,True
+United Kingdom,LLM only (FN),,,,2023-12-01,FP,,Falling inflation; markets price cuts,2023-11,low,,True
+United Kingdom,LLM only (FN),,,,2024-11-01,TP,BoE starts cutting rates,Autumn Budget raises borrowing,2024-10,low,,True
+United Kingdom,LLM only (FN),,,,2026-04-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges + Starmer leadership crisis; gilt yields highest since 2008 (resigns 22 Jun) (12 May 2026)",No clear cause known (broad rise in yields in 2026),,low,,True
+United States,LLM only (FN),,,,2007-08-01,TP,BNP Paribas freezes funds; global credit crunch begins + Fed starts cutting rates (18 Sep 2007),Subprime credit crunch; Fed starts cutting,2007-08,high,,True
+United States,LLM only (FN),,,,2008-01-01,TP,Bear Stearns rescue; Fed lends to dealers,Fed emergency and large rate cuts,2008-01,medium,,True
+United States,both,2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + Fed announces QE1 (agency debt and MBS) (25 Nov 2008),2008-11-01,TP,Lehman Brothers collapses (global financial crisis) + Fed announces QE1 (agency debt and MBS) (25 Nov 2008),Lehman Brothers collapse; Fed cuts to zero,2008-09,high,True,True
+United States,LLM only (FN),,,,2009-06-01,TP,Fed to buy Treasuries (QE1 expanded),Recovery hopes and heavy Treasury supply,2009-03,medium,,True
+United States,LLM only (FN),,,,2010-05-01,FP,,Euro crisis flight to safety,2010-05,medium,,True
+United States,LLM only (FN),,,,2010-12-01,TP,Fed announces QE2,Post-QE2 sell-off and tax-cut extension,2010-11,medium,,True
+United States,LLM only (FN),,,,2011-08-01,TP,S&P downgrades US after debt-ceiling crisis + Fed Operation Twist (21 Sep 2011),"US downgrade, euro crisis; Fed date-based guidance",2011-08,high,,True
+United States,LLM only (FN),,,,2013-06-01,TP,US taper tantrum (Fed signals slower bond buying),Fed taper tantrum,2013-05,high,,True
+United States,LLM only (FN),,,,2016-12-01,TP,Trump elected US president; global bond sell-off,US election and Fed hike,2016-11,medium,,True
+United States,LLM only (FN),,,,2018-01-01,FP,,Fed hikes and tax cuts,2017-12,medium,,True
+United States,LLM only (FN),,,,2019-06-01,TP,Fed starts cutting rates; ends QT,Fed pivots to cuts amid trade war,2019-05,medium,,True
+United States,LLM only (FN),,,,2020-03-01,TP,COVID-19 market crash (pandemic declared 11 Mar); emergency rate cuts and QE worldwide,COVID-19; Fed cuts to zero and QE,2020-03,high,,True
+United States,LLM only (FN),,,,2021-03-01,FP,,"Reflation trade, vaccines and fiscal stimulus",2021-02,medium,,True
+United States,LLM only (FN),,,,2022-01-01,TP,Russia invades Ukraine + Fed starts raising rates (16 Mar 2022) + Fed announces QT from June (4 May 2022),Fed hawkish pivot; hikes from Mar 2022,2021-12,high,,True
+United States,both,2022-06-01,FP,,2022-09-01,FP,,Fed 75bp hikes; Jackson Hole,2022-08,medium,,True
+United States,LLM only (FN),,,,2025-08-01,TP,Fed resumes cutting after 9-month pause + Fed announces end of QT (1 Dec) (29 Oct 2025),Weak jobs data; Fed resumes cuts,2025-08,low,,True
+United States,LLM only (FN),,,,2026-03-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges",No clear cause known (broad rise in yields in 2026),,low,,True

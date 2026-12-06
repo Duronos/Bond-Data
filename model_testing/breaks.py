@@ -256,7 +256,9 @@ def run_report(stats, per_event, per_country, breaks_df, events_df, analysed) ->
         f"Breaks are scored against [{stats['events_file']}]({stats['events_link']}), one break per event, "
         f"within ±{stats['tolerance']} months; shortest segment {stats['min_months']} months. "
         f"{stats['breaks']} breaks in {stats['countries']} countries; "
-        f"{stats['events_checked']} country-event pairs checked.",
+        f"{stats['events_checked']} country-event pairs checked"
+        + (f" ({stats['events_out_of_reach']} more out of reach of any break, listed under "
+           "Data analysed)." if stats["events_out_of_reach"] else "."),
         "",
         *metrics_table(stats),
         "",
@@ -299,8 +301,13 @@ def run_report(stats, per_event, per_country, breaks_df, events_df, analysed) ->
         "line; a longer gap splits the series, and each stretch of at least "
         f"{3 * stats['min_months']} months is analysed on its own. A break can't be placed "
         f"within {stats['min_months']} months of a stretch's start or end. Events are "
-        "checked when they fall inside a stretch.",
+        "checked when they fall inside a stretch and a break could be placed within "
+        f"±{stats['tolerance']} months of them; the others can't be detected by any model, "
+        "so they are left out instead of counted as misses"
+        + (":" if stats["events_out_of_reach"] else " (none here)."),
         "",
+        *[f"- {e}" for e in stats["out_of_reach"]],
+        *([""] if stats["out_of_reach"] else []),
         "| Country | Months analysed |",
         "|---|---|",
         *[f"| {country} | {spans(parts)} |" for country, parts in analysed],

@@ -715,26 +715,27 @@ break would score 92% accuracy here (97% on the old list).
 #### Results
 
 Data of 22 November 2026; auction yields, 2–10 year bucket, penalty 2;
-59 breaks in 22 countries, scored against events_v2.csv (355 country-event
-pairs checked):
+59 breaks in 22 countries, scored against events_v2.csv (346 country-event
+pairs checked; 9 more are too close to the start or end of the data for any
+break to reach, and are left out):
 
 | | Ruptures | Random baseline |
 |---|:-:|:-:|
 | Precision | **66%** (39 TP of 59 breaks) | 45% |
-| Recall | **11%** (39 TP of 355 events) | 8% |
+| Recall | **11%** (39 TP of 346 events) | 8% |
 | F1 | **0.19** | 0.13 |
 
-39 TP, 20 FP, 316 FN; p-value ≤ 0.001 (no random draw did as well).
+39 TP, 20 FP, 307 FN; p-value ≤ 0.001 (no random draw did as well).
 
 ![Precision vs recall for each setting, events_v2.csv](model_testing/results/events_v2/settings_comparison.png)
 
 | Setting | events_v2.csv (±3 months): TP / FP / FN | Precision | Recall | F1 | Random F1 | events.csv (±6): TP / FP / FN | F1 | Random F1 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Yields 2–10Y, penalty 0.5 | 84 / 38 / 271 | 69% | 24% | 0.35 | 0.23 | 65 / 57 / 71 | 0.50 | 0.27 |
-| Yields 2–10Y, penalty 1 | 63 / 29 / 292 | 68% | 18% | 0.28 | 0.19 | 50 / 42 / 86 | 0.44 | 0.24 |
-| Yields 2–10Y, penalty 2 | 39 / 20 / 316 | 66% | 11% | 0.19 | 0.13 | 37 / 22 / 99 | 0.38 | 0.19 |
-| Yields 10Y+, penalty 2 | 47 / 21 / 274 | 69% | 15% | 0.24 | 0.15 | 34 / 34 / 84 | 0.37 | 0.20 |
-| Bid-to-cover 2–10Y, penalty 2 | 3 / 8 / 309 | 27% | 1% | 0.02 | 0.03 | 3 / 8 / 113 | 0.05 | 0.05 |
+| Yields 2–10Y, penalty 0.5 | 84 / 38 / 262 | 69% | 24% | 0.36 | 0.24 | 65 / 57 / 71 | 0.50 | 0.27 |
+| Yields 2–10Y, penalty 1 | 63 / 29 / 283 | 68% | 18% | 0.29 | 0.19 | 50 / 42 / 86 | 0.44 | 0.24 |
+| Yields 2–10Y, penalty 2 | 39 / 20 / 307 | 66% | 11% | 0.19 | 0.13 | 37 / 22 / 99 | 0.38 | 0.19 |
+| Yields 10Y+, penalty 2 | 47 / 21 / 260 | 69% | 15% | 0.25 | 0.15 | 34 / 34 / 84 | 0.37 | 0.20 |
+| Bid-to-cover 2–10Y, penalty 2 | 3 / 8 / 301 | 27% | 1% | 0.02 | 0.03 | 3 / 8 / 113 | 0.05 | 0.05 |
 
 - **Ruptures finds real turning points, but only the big ones.** About two
   thirds of its breaks are within 3 months of an event (random: 45%), and
@@ -746,10 +747,10 @@ pairs checked):
   breaks at about the same precision.
 - **Recall by type of event** (penalty 2): geopolitical 17%, political
   13%, monetary 12%, financial 8%, fiscal 6%. At penalty 0.5 geopolitical
-  rises to 38%.
+  rises to 39%.
 - **Big misses:** COVID (0 of 19 countries), SVB and Credit Suisse 2023
   (0 of 19), the 2007 credit crunch (0 of 13), the 2010 Greek bailout
-  (0 of 9) and Trump's 2016 election (1 of 19). Best: Lehman (5 of 13) and
+  (0 of 8) and Trump's 2016 election (1 of 19). Best: Lehman (5 of 13) and
   Ukraine with the 2022 hikes (6 of 19).
 - **The merge rule costs some matches:** events less than 3 months apart
   are one event, dated at the first. The Fed's first hike (Mar 2022) is
@@ -766,32 +767,40 @@ pairs checked):
 
 ### LLM analysis vs ruptures
 
-As an independent check, an LLM (Claude Opus 5.5) read the same monthly
-yields and marked its own break dates and causes before ruptures was rerun.
-Details: [`model_testing/results/llm_analysis/`](model_testing/results/llm_analysis/).
+As an independent check, a fresh LLM agent (Claude Opus 5.5, no
+conversation history) read the same monthly yields and marked its own break
+dates and causes from the numbers and its own knowledge only: no internet,
+no ruptures results, no events lists. Its activity log was checked
+afterwards. Details:
+[`model_testing/results/llm_blind/`](model_testing/results/llm_blind/).
+An earlier LLM list, made in the session that built the analysis, is kept
+for comparison in
+[`model_testing/results/llm_analysis/`](model_testing/results/llm_analysis/).
 
-![Ruptures and the LLM scored against events and against each other](model_testing/results/llm_analysis/llm_vs_ruptures.png)
+![Ruptures and the blind LLM scored against events and against each other](model_testing/results/llm_blind/llm_vs_ruptures.png)
 
 | Against events_v2.csv (±3 months) | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Ruptures (penalty 2) | 39 | 20 | 316 | 66% | 11% | 0.19 | 0.13 | 0.003 |
-| LLM, all breaks ruptures could see (133) | 93 | 40 | 262 | 70% | 26% | 0.38 | 0.25 | ≤ 0.001 |
-| LLM, high confidence (56) | 54 | 2 | 301 | 96% | 15% | 0.26 | 0.13 | ≤ 0.001 |
-| LLM, medium confidence (58) | 29 | 29 | 326 | 50% | 8% | 0.14 | 0.13 | 0.26 |
-| LLM, low confidence (19) | 10 | 9 | 345 | 53% | 3% | 0.05 | 0.05 | 0.32 |
+| Ruptures (penalty 2) | 39 | 20 | 307 | 66% | 11% | 0.19 | 0.13 | ≤ 0.001 |
+| Blind LLM, all (234) | 143 | 91 | 203 | 61% | 41% | 0.49 | 0.37 | ≤ 0.001 |
+| Blind LLM, high confidence (50) | 47 | 3 | 299 | 94% | 14% | 0.24 | 0.11 | ≤ 0.001 |
+| Blind LLM, medium confidence (120) | 66 | 54 | 280 | 55% | 19% | 0.28 | 0.24 | 0.029 |
+| Blind LLM, low confidence (64) | 32 | 32 | 314 | 50% | 9% | 0.16 | 0.15 | 0.33 |
+| First LLM list, high confidence (56) | 54 | 2 | 292 | 96% | 16% | 0.27 | 0.13 | ≤ 0.001 |
 
-- **The LLM's high-confidence breaks are almost all real events:** 54 of
-  56 are within 3 months of one (random: 46%). On the old list it was 71%,
-  because most of its causes are a country's own central bank or politics,
-  which that list didn't have. Its medium and low-confidence breaks are no
-  better than random. Caveat: the LLM picked its breaks knowing the same
-  history the events come from, so this isn't a fully independent test.
-- **Agreement, the LLM's list as reference** (±6 months): ruptures at
-  penalty 2 has 49 TP, 10 FP and 84 FN: precision 83% (its breaks are
-  mostly in the LLM's list), recall 37% (it finds about a third of the
-  LLM's breaks), F1 0.51. At penalty 0.5 the F1 is 0.71. For the 35 pairs
-  where ruptures' break matches an event, the LLM's cause is dated within 3
-  months of that event in 20.
+- **The blind LLM's high-confidence breaks are almost all real events:**
+  47 of 50 are within 3 months of one (random: 45%). Medium ones are a
+  little better than random; low ones are not. The first list, made after
+  seeing earlier results, scored about the same (96%), so that didn't help
+  it much. Caveat: the events list was made by agents of the same model,
+  so both draw on the same memory of history.
+- **It finds far more than ruptures:** recall 41% against 11%, at a little
+  lower precision, so F1 0.49 against 0.19.
+- **Agreement, the blind list as reference** (±6 months): ruptures at
+  penalty 2 has 54 TP, 5 FP and 180 FN: 92% of its breaks are in the
+  blind list, and it finds 23% of the blind breaks (F1 0.37; 0.59 at
+  penalty 0.5). For 31 of the 38 pairs where ruptures' break matches an
+  event, the blind LLM's cause is dated within 3 months of that event.
 - **Fewer mislabelled events:** with country events in the list, the
   Czech break in November 2021 is no longer credited to the Ukraine
   invasion (it came before it); it is now an FP, just over 4 months after

@@ -17,9 +17,14 @@ Then
     recall    = TP / (TP + FN)   share of events that were detected
     F1        = 2PR / (P + R)    one number balancing the two
 
+An event is checked only if a break could reach it: ruptures can't put a
+break within min_months of a stretch's start or end, so an event further
+than the window from every possible break month is left out (and listed)
+rather than counted as a guaranteed FN.
+
 Accuracy isn't used: it needs true negatives (months with neither a break
 nor an event), and almost every month is one: a model that never finds a
-break would score about 97% on the 2-10 year yields.
+break would score 92-97% on the 2-10 year yields, depending on the list.
 
 Random baseline: the same number of breaks per stretch, placed at random
 months a break could fall on (respecting the shortest-segment rule),
@@ -94,10 +99,11 @@ def evaluate(found: dict, stretches: dict, relevant: dict, min_months: int = 6, 
     relevant:  {country: events DataFrame with date, event} (events in scope)
     tolerance: how far a break may be from its event
 
-    Returns (stats, break_rows, event_rows): the totals, one row per break
-    (TP/FP and its event) and one row per event checked (TP/FN).
+    Returns (stats, break_rows, event_rows): the totals (with the events
+    left out as out of reach), one row per break (TP/FP and its event) and
+    one row per event checked (TP/FN).
     """
-    units, break_rows, event_rows = [], [], []
+    units, break_rows, event_rows, out_of_reach = [], [], [], []
     for country, parts in stretches.items():
         dates = sorted(found.get(country, []))
         events = relevant[country]
@@ -105,6 +111,13 @@ def evaluate(found: dict, stretches: dict, relevant: dict, min_months: int = 6, 
             start, end = s.index[0], s.index[-1]
             own = [d for d in dates if start <= d <= end]
             pool = events[(events["date"] >= start) & (events["date"] <= end)].reset_index(drop=True)
+            # Months a break could fall on (as in random_breaks); an event
+            # no such month is within the window of can't be detected.
+            possible = s.index[min_months:len(s) - min_months + 1]
+            reach = [bool(len(possible)) and bool((abs(possible - d) <= tolerance).any()) for d in pool["date"]]
+            out_of_reach += [f"{country}: {e} ({d.date()})"
+                             for d, e, ok in zip(pool["date"], pool["event"], reach) if not ok]
+            pool = pool[np.array(reach, dtype=bool)].reset_index(drop=True)
             pairs = dict(match(own, list(pool["date"]), tolerance))
             hit = set(pairs.values())
             units.append((s.index, len(own), list(pool["date"])))
@@ -151,6 +164,8 @@ def evaluate(found: dict, stretches: dict, relevant: dict, min_months: int = 6, 
         "baseline_recall": float(draws[:, 1].mean()),
         "baseline_f1": float(draws[:, 2].mean()),
         "p_value": float((1 + (draws[:, 2] >= f1).sum()) / (1 + SIMULATIONS)),
+        "events_out_of_reach": len(out_of_reach),
+        "out_of_reach": out_of_reach,
     }
     return stats, break_rows, event_rows
 

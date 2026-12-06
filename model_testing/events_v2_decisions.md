@@ -26,6 +26,14 @@
    about 45%. Events are at least 3 months apart, so a ±3 window rarely
    reaches two of them. This was decided after seeing the ±6 scores.
 
+6. Names (6 Dec 2026): a merged row used to list every event merged into
+   it, including other countries' (the US Lehman row named the SNB's and
+   the MNB's moves). Each row now names only the events that apply to its
+   countries, using each raw event's own countries from the research notes;
+   rows whose countries get different names were split (133 rows to 162).
+   Dates, countries, types and sources are unchanged, and every score is
+   identical before and after (checked for all five settings).
+
 Built by a script from the draft and the review; every country name
 matches the data, every row has a source, and no country has two events
 less than 3 months apart.

@@ -1,0 +1,235 @@
+country,break_month,direction,cause,cause_month,confidence
+Austria,2009-07,down,ECB cuts to 1% and 12-month LTROs after the 2008 crisis,2009-05,medium
+Austria,2011-07,down,Euro crisis spreads to Italy and Spain; flight to safe core bonds,2011-07,medium
+Austria,2012-04,down,Euro crisis flare-up (Spain) and ECB rate cuts,2012-04,low
+Austria,2014-05,down,ECB negative deposit rate and QE expectations,2014-06,medium
+Austria,2016-03,down,ECB deposit cut and expanded QE; BoJ negative rates,2016-03,medium
+Austria,2016-12,up,Global reflation after US election; ECB slows QE pace,2016-11,low
+Austria,2019-04,down,ECB dovish turn and global easing,2019-03,medium
+Austria,2022-04,up,Inflation surge after Russia's invasion of Ukraine; ECB moves to end QE and hike,2022-02,high
+Austria,2022-10,up,ECB 75bp hikes,2022-09,medium
+Austria,2023-12,down,Falling inflation; markets price ECB cuts,2023-11,low
+Belgium,2008-11,down,Lehman Brothers collapse and central bank rate cuts,2008-09,medium
+Belgium,2009-11,down,Low ECB rates and abundant liquidity after the crisis,2009-06,low
+Belgium,2011-07,up,Euro crisis contagion and Belgian political/Dexia stress,2011-07,low
+Belgium,2012-07,down,Draghi 'whatever it takes' and OMT,2012-07,high
+Belgium,2013-06,up,Fed taper tantrum,2013-05,low
+Belgium,2014-11,down,ECB negative rates and QE (announced Jan 2015),2014-09,medium
+Belgium,2019-03,down,ECB dovish turn (TLTRO-III) and global easing,2019-03,medium
+Belgium,2026-03,up,No clear cause known (broad rise in yields in 2026),,low
+Canada,2007-11,down,Global credit crunch; BoC begins cutting,2007-08,medium
+Canada,2008-11,down,Lehman Brothers collapse and central bank rate cuts,2008-09,high
+Canada,2011-08,down,US downgrade and euro crisis; flight to safety,2011-08,high
+Canada,2015-01,down,Oil price collapse and surprise BoC rate cut,2015-01,high
+Canada,2017-07,up,BoC first rate hike since 2010,2017-07,high
+Canada,2018-01,up,Further BoC hikes (Jan 2018) and global rise in yields,2018-01,medium
+Canada,2019-03,down,BoC and Fed turn dovish,2019-01,medium
+Canada,2020-03,down,COVID-19 shock; BoC cuts to 0.25%,2020-03,high
+Canada,2022-01,up,Inflation surge; BoC signals and starts hikes,2022-01,high
+Canada,2022-04,up,BoC 50bp hikes,2022-04,medium
+Canada,2024-06,down,BoC first rate cut,2024-06,high
+Canada,2025-02,down,Continued BoC cuts and US tariff threats,2025-01,medium
+Canada,2026-03,up,No clear cause known (broad rise in yields in 2026),,low
+Czech Republic,2007-05,up,CNB rate hikes and global rise in yields,2007-05,medium
+Czech Republic,2009-04,up,CEE risk aversion in early 2009,2009-02,low
+Czech Republic,2009-11,down,Easing of CEE crisis stress and CNB cuts,2009-12,medium
+Czech Republic,2012-07,down,Euro-area relief (Draghi) and CNB cuts towards zero,2012-07,medium
+Czech Republic,2014-03,down,Euro-area disinflation and ECB easing; CNB at zero with koruna cap,2014-06,low
+Czech Republic,2017-08,up,CNB exits koruna floor and starts hiking,2017-08,high
+Czech Republic,2018-07,up,Further CNB hikes,2018-06,low
+Czech Republic,2019-06,down,"Global easing (ECB, Fed)",2019-06,medium
+Czech Republic,2020-05,down,COVID-19; CNB cuts to 0.25%,2020-03,medium
+Czech Republic,2021-03,up,Global reflation trade,2021-02,low
+Czech Republic,2021-10,up,Large CNB hikes as inflation surges,2021-09,medium
+Czech Republic,2022-03,up,Russia's invasion of Ukraine and further CNB hikes,2022-02,high
+Czech Republic,2024-01,down,CNB starts cutting rates,2023-12,medium
+Czech Republic,2025-10,up,Czech election won by ANO; looser fiscal outlook,2025-10,low
+Denmark,2011-08,down,Euro crisis safe-haven flows into Danish bonds,2011-08,medium
+Denmark,2012-07,down,Danmarks Nationalbank sets negative CD rate,2012-07,high
+Denmark,2016-06,down,Brexit vote and ECB QE,2016-06,medium
+Denmark,2018-01,up,ECB halves QE purchases; global rise in yields,2018-01,low
+Denmark,2019-02,down,ECB dovish turn and global easing,2019-01,medium
+Denmark,2022-01,up,Global inflation; Fed hawkish pivot,2021-12,medium
+Denmark,2022-04,up,Inflation after Russia's invasion; ECB moves to hike,2022-02,medium
+Denmark,2022-09,up,ECB 75bp hikes,2022-09,medium
+Denmark,2023-12,down,Falling inflation; markets price cuts,2023-11,medium
+Denmark,2024-08,down,ECB/Danmarks Nationalbank cuts and global rally,2024-06,medium
+Denmark,2025-11,up,No clear cause known (possibly longer maturities auctioned),,low
+Denmark,2026-04,up,No clear cause known (broad rise in yields in 2026),,low
+European Union,2022-03,up,Inflation after Russia's invasion; ECB moves to hike,2022-02,medium
+European Union,2022-09,up,ECB 75bp hikes,2022-09,medium
+European Union,2024-08,down,ECB rate cuts and global rally,2024-06,medium
+European Union,2026-03,up,No clear cause known (broad rise in yields in 2026),,low
+Finland,2011-11,down,Euro crisis safe-haven flows and ECB cuts,2011-11,low
+Finland,2022-03,up,Inflation after Russia's invasion; ECB moves to hike,2022-02,high
+Finland,2022-09,up,ECB 75bp hikes,2022-09,medium
+Finland,2023-12,down,Falling inflation; markets price ECB cuts,2023-11,low
+France,2008-11,down,Lehman Brothers collapse and central bank rate cuts,2008-09,high
+France,2010-02,down,Greek debt crisis; flight to core bonds,2009-12,medium
+France,2011-01,up,Global bond sell-off and ECB move to hike (Apr 2011),2010-11,medium
+France,2011-06,down,Euro crisis deepens; growth slowdown,2011-07,low
+France,2012-06,down,Draghi 'whatever it takes' and ECB cut to 0.75%,2012-07,medium
+France,2014-05,down,ECB negative deposit rate and QE expectations,2014-06,medium
+France,2016-02,down,ECB deposit cuts and BoJ negative rates,2015-12,low
+France,2019-03,down,ECB dovish turn and global easing,2019-03,medium
+France,2022-02,up,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high
+France,2022-06,up,ECB announces end of QE and hikes,2022-06,medium
+France,2022-09,up,ECB 75bp hikes,2022-09,low
+France,2023-11,down,Falling inflation; markets price ECB cuts,2023-11,low
+France,2026-04,up,No clear cause known (broad rise in yields in 2026),,low
+Germany,2008-10,down,Lehman Brothers collapse and central bank rate cuts,2008-09,high
+Germany,2010-05,down,Greek bailout and euro crisis; flight to Bunds,2010-05,medium
+Germany,2011-01,up,Global bond sell-off and ECB move to hike (Apr 2011),2010-11,medium
+Germany,2011-08,down,Euro crisis spreads and US downgrade; flight to Bunds,2011-08,high
+Germany,2013-06,up,Fed taper tantrum,2013-05,low
+Germany,2014-08,down,ECB negative rates and QE expectations,2014-06,medium
+Germany,2015-12,down,ECB deposit rate cut,2015-12,low
+Germany,2017-03,up,Global reflation; euro-area recovery,2016-11,low
+Germany,2018-12,down,Global sell-off and central banks turn dovish,2018-12,medium
+Germany,2019-05,down,Trade war escalation and ECB easing signals,2019-05,medium
+Germany,2022-02,up,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high
+Germany,2022-04,up,ECB moves to end QE and hike,2022-04,medium
+Germany,2022-09,up,ECB 75bp hikes,2022-09,medium
+Germany,2024-08,down,ECB rate cuts and global rally,2024-06,low
+Germany,2026-02,up,No clear cause known (broad rise in yields in 2026),,low
+Hungary,2008-02,up,"Global credit stress; MNB drops forint band, inflation",2008-02,medium
+Hungary,2009-02,up,Hungarian bond market freeze and IMF/EU rescue,2008-10,medium
+Hungary,2009-07,down,Crisis eases; MNB starts cutting,2009-07,high
+Hungary,2011-11,up,Downgrade to junk and clash with EU/IMF,2011-11,high
+Hungary,2012-07,down,Global relief (Draghi) and MNB cutting cycle,2012-08,medium
+Hungary,2014-05,down,Continued MNB cuts and ECB easing,2014-06,medium
+Hungary,2014-11,down,ECB QE expectations,2014-11,low
+Hungary,2016-02,down,New MNB easing cycle,2016-03,medium
+Hungary,2017-09,down,"MNB unconventional easing (IRS, mortgage bond purchases)",2017-09,low
+Hungary,2018-07,up,Emerging market sell-off,2018-05,medium
+Hungary,2019-02,down,Global easing (Fed pivot),2019-01,medium
+Hungary,2019-06,down,ECB/Fed easing; MNB dovish,2019-06,low
+Hungary,2021-03,up,Global reflation trade,2021-02,low
+Hungary,2021-10,up,MNB hikes as inflation rises,2021-06,medium
+Hungary,2022-03,up,"Russia's invasion of Ukraine; inflation, forint slide",2022-02,high
+Hungary,2022-07,up,Forint crisis; MNB hikes base rate to 10.75%,2022-07,medium
+Hungary,2023-05,down,MNB starts easing,2023-05,medium
+Hungary,2023-12,down,MNB cuts and global rally,2023-11,medium
+Hungary,2026-04,down,April 2026 parliamentary election; market rally on the outcome,2026-04,low
+Italy,2008-11,down,Lehman Brothers collapse and central bank rate cuts,2008-09,high
+Italy,2009-06,down,ECB cuts to 1% and 12-month LTROs,2009-05,medium
+Italy,2010-11,up,Irish crisis contagion,2010-11,medium
+Italy,2011-07,up,Euro crisis spreads to Italy,2011-07,high
+Italy,2012-09,down,Draghi 'whatever it takes' and OMT,2012-07,high
+Italy,2013-11,down,ECB rate cut to 0.25%; spreads tighten,2013-11,medium
+Italy,2014-08,down,ECB negative rates and QE expectations,2014-06,medium
+Italy,2016-11,up,US election and Italian referendum risk,2016-11,medium
+Italy,2018-05,up,Populist coalition government,2018-05,high
+Italy,2019-07,down,ECB easing signals; then new PD-M5S government,2019-06,high
+Italy,2020-09,down,EU Recovery Fund and PEPP,2020-07,medium
+Italy,2022-01,up,Global inflation; ECB hawkish turn,2021-12,high
+Italy,2022-06,up,ECB announces hikes; Italian spread widening,2022-06,medium
+Italy,2023-12,down,Falling inflation; markets price ECB cuts,2023-11,medium
+Italy,2024-08,down,ECB rate cuts and global rally,2024-06,medium
+Italy,2026-03,up,No clear cause known (broad rise in yields in 2026),,low
+Japan,2008-11,down,Lehman Brothers collapse and central bank rate cuts,2008-09,high
+Japan,2014-12,down,BoJ expands QQE,2014-10,low
+Japan,2016-02,down,BoJ negative interest rate,2016-01,high
+Japan,2016-08,up,JGB sell-off before BoJ yield curve control,2016-07,low
+Japan,2023-01,up,BoJ widens YCC band,2022-12,medium
+Japan,2024-05,up,BoJ ends negative rates and YCC,2024-03,medium
+Japan,2025-01,up,BoJ hikes to 0.5%,2025-01,medium
+Japan,2025-10,up,Takaichi becomes LDP leader; fiscal expansion fears,2025-10,medium
+Japan,2026-01,up,BoJ hike (Dec 2025) and fiscal worries,2025-12,low
+Lithuania,2012-09,down,Draghi 'whatever it takes' and OMT,2012-07,medium
+Lithuania,2014-09,down,Euro adoption approved and ECB negative rates/QE,2014-07,medium
+Lithuania,2019-07,down,ECB easing signals,2019-06,medium
+Lithuania,2022-02,up,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high
+Lithuania,2022-10,up,ECB 75bp hikes,2022-09,medium
+Lithuania,2024-01,down,Falling inflation; markets price ECB cuts,2023-11,medium
+Lithuania,2024-09,down,ECB rate cuts,2024-06,low
+Netherlands,2008-11,down,Lehman Brothers collapse and central bank rate cuts,2008-09,high
+Netherlands,2010-01,down,Greek debt crisis; flight to core bonds,2009-12,medium
+Netherlands,2012-01,down,Euro crisis safe-haven flows; ECB cuts,2011-11,medium
+Netherlands,2013-07,up,Fed taper tantrum,2013-05,low
+Netherlands,2015-01,down,ECB QE announced,2015-01,medium
+Netherlands,2017-09,up,ECB signals QE taper,2017-06,low
+Netherlands,2022-03,up,Inflation after Russia's invasion; ECB moves to hike,2022-02,high
+Netherlands,2022-10,up,ECB 75bp hikes,2022-09,medium
+Netherlands,2024-01,down,Falling inflation; markets price ECB cuts,2023-11,medium
+Netherlands,2026-04,up,No clear cause known (broad rise in yields in 2026),,low
+Norway,2008-11,down,Lehman Brothers collapse and Norges Bank cuts,2008-09,high
+Norway,2010-03,down,Euro crisis and low global yields,2010-05,low
+Norway,2012-01,down,Euro crisis safe-haven flows; Norges Bank cuts,2011-12,medium
+Norway,2013-06,up,Fed taper tantrum,2013-05,medium
+Norway,2014-11,down,Oil price collapse; Norges Bank cut,2014-11,high
+Norway,2020-03,down,COVID-19 shock; Norges Bank cuts to zero,2020-03,high
+Norway,2021-03,up,Global reflation; Norges Bank signals hikes,2021-02,medium
+Norway,2022-05,up,Inflation surge; Norges Bank hikes,2022-03,medium
+Norway,2022-08,up,Larger Norges Bank hikes,2022-06,low
+Norway,2026-04,up,No clear cause known (broad rise in yields in 2026),,low
+Poland,2007-06,up,NBP rate hikes,2007-04,medium
+Poland,2008-12,down,Lehman Brothers collapse and NBP cuts,2008-11,medium
+Poland,2010-03,down,No clear cause known (improving sentiment after the crisis),,low
+Poland,2012-07,down,Draghi 'whatever it takes'; NBP cuts,2012-07,high
+Poland,2014-10,down,NBP cut and ECB QE expectations,2014-10,medium
+Poland,2016-11,up,US election and global reflation,2016-11,medium
+Poland,2019-02,down,Global easing (Fed pivot),2019-01,medium
+Poland,2020-03,down,COVID-19; NBP cuts to near zero,2020-03,high
+Poland,2021-05,up,Global reflation; inflation picks up,2021-02,low
+Poland,2022-01,up,NBP hiking cycle,2021-10,high
+Poland,2022-03,up,Russia's invasion of Ukraine; large NBP hikes,2022-02,medium
+Poland,2023-07,down,Disinflation; NBP starts cutting (Sep 2023),2023-09,medium
+Poland,2025-04,down,NBP starts new cutting cycle,2025-05,medium
+Poland,2026-03,up,No clear cause known (broad rise in yields in 2026),,low
+Slovakia,2012-02,down,ECB three-year LTROs,2011-12,low
+Slovakia,2012-09,down,Draghi 'whatever it takes' and OMT,2012-07,medium
+Slovakia,2014-03,down,ECB easing and negative rates,2014-06,medium
+Slovakia,2015-01,down,ECB QE announced,2015-01,low
+Slovakia,2016-11,up,US election and global reflation,2016-11,medium
+Slovakia,2019-06,down,ECB easing signals,2019-06,medium
+Slovakia,2022-02,up,"Inflation surge, Russia's invasion; ECB hawkish turn",2022-02,high
+Slovakia,2022-06,up,ECB announces hikes,2022-06,medium
+South Korea,2018-07,down,US-China trade war and domestic slowdown,2018-07,low
+South Korea,2019-06,down,BoK cuts and trade war,2019-07,medium
+South Korea,2020-03,down,COVID-19; BoK emergency cut,2020-03,medium
+South Korea,2021-07,up,BoK starts hiking,2021-08,medium
+South Korea,2022-01,up,Global inflation; further BoK hikes,2022-01,medium
+South Korea,2022-09,up,BoK 50bp hike and credit-market stress,2022-10,low
+South Korea,2024-07,down,Markets price BoK cuts (first cut Oct 2024),2024-10,medium
+South Korea,2025-11,up,BoK signals end of easing; global rise in yields,2025-11,low
+Spain,2026-03,up,No clear cause known (broad rise in yields in 2026),,low
+Switzerland,2017-03,up,Global reflation after US election,2016-11,low
+Switzerland,2022-02,up,Global inflation; SNB tightening (first hike Jun 2022),2022-01,high
+Switzerland,2024-02,down,SNB starts cutting,2024-03,medium
+Switzerland,2024-09,down,Further SNB cuts,2024-09,low
+Switzerland,2025-07,down,SNB cuts to 0%,2025-06,low
+United Kingdom,2007-12,down,Credit crunch; BoE starts cutting,2007-12,low
+United Kingdom,2008-11,down,Lehman Brothers collapse and BoE cuts,2008-09,high
+United Kingdom,2009-07,up,Recovery hopes and heavy gilt supply,2009-03,low
+United Kingdom,2011-08,down,Euro crisis and US downgrade; BoE QE2,2011-08,medium
+United Kingdom,2013-07,up,Fed taper tantrum and recovery,2013-05,high
+United Kingdom,2014-12,down,Oil price collapse and global yield fall,2014-11,medium
+United Kingdom,2016-03,down,Brexit referendum risk and global risk-off,2016-02,medium
+United Kingdom,2019-06,down,Global easing and no-deal Brexit fears,2019-05,medium
+United Kingdom,2020-04,down,COVID-19; BoE cuts to 0.1% and QE,2020-03,high
+United Kingdom,2021-03,up,Global reflation trade,2021-02,medium
+United Kingdom,2021-10,up,BoE signals hikes (first hike Dec 2021),2021-09,medium
+United Kingdom,2022-04,up,BoE hiking cycle,2022-02,medium
+United Kingdom,2022-09,up,Mini-budget gilt crisis,2022-09,high
+United Kingdom,2023-06,up,UK inflation surprise; BoE 50bp hike,2023-05,medium
+United Kingdom,2023-12,down,Falling inflation; markets price cuts,2023-11,low
+United Kingdom,2024-11,up,Autumn Budget raises borrowing,2024-10,low
+United Kingdom,2026-04,up,No clear cause known (broad rise in yields in 2026),,low
+United States,2007-08,down,Subprime credit crunch; Fed starts cutting,2007-08,high
+United States,2008-01,down,Fed emergency and large rate cuts,2008-01,medium
+United States,2008-11,down,Lehman Brothers collapse; Fed cuts to zero,2008-09,high
+United States,2009-06,up,Recovery hopes and heavy Treasury supply,2009-03,medium
+United States,2010-05,down,Euro crisis flight to safety,2010-05,medium
+United States,2010-12,up,Post-QE2 sell-off and tax-cut extension,2010-11,medium
+United States,2011-08,down,"US downgrade, euro crisis; Fed date-based guidance",2011-08,high
+United States,2013-06,up,Fed taper tantrum,2013-05,high
+United States,2016-12,up,US election and Fed hike,2016-11,medium
+United States,2018-01,up,Fed hikes and tax cuts,2017-12,medium
+United States,2019-06,down,Fed pivots to cuts amid trade war,2019-05,medium
+United States,2020-03,down,COVID-19; Fed cuts to zero and QE,2020-03,high
+United States,2021-03,up,"Reflation trade, vaccines and fiscal stimulus",2021-02,medium
+United States,2022-01,up,Fed hawkish pivot; hikes from Mar 2022,2021-12,high
+United States,2022-09,up,Fed 75bp hikes; Jackson Hole,2022-08,medium
+United States,2025-08,down,Weak jobs data; Fed resumes cuts,2025-08,low
+United States,2026-03,up,No clear cause known (broad rise in yields in 2026),,low

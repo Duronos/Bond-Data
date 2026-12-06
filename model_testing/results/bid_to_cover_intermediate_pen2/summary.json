@@ -21,5 +21,7 @@
   "baseline_precision": 0.28490909090909083,
   "baseline_recall": 0.027017241379310344,
   "baseline_f1": 0.04935433070866142,
-  "p_value": 0.6723276723276723
+  "p_value": 0.6723276723276723,
+  "events_out_of_reach": 0,
+  "out_of_reach": []
 }
