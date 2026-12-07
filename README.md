@@ -1016,6 +1016,8 @@ cache/               downloaded auction pages and lookups for the EU, South Kore
                      Slovakia and Lithuania (gitignored); rebuilt automatically
 results/             copy of the latest run (auctions/ and market_yields/)
 docs/images/         example charts shown in this README
+project_notes/       how the project works, decisions, data quirks, status and
+                     next steps (start with project_notes/README.md)
 model_testing/       analysis of results/: break detection (breaks.py), the
                      LLM comparison (compare_llm.py), scoring (scoring.py)
   events/            events_v2.csv (main), events.csv (first list);
