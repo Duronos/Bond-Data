@@ -174,4 +174,5 @@ Still true:
   later event in the cluster can miss (the US break of June 2022 is more
   than 3 months after the Ukraine invasion, which absorbs the Fed's first
   hike). Letting the biggest event in a cluster set the date would fix it.
-- Redo the LLM's list on the current data (Slovakia 2009-2016 in particular).
+- Done: the LLM's list redone on the current data by a fresh agent with no
+  internet and no results ([../blind/](../blind/)).
