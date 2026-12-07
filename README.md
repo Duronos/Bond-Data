@@ -12,16 +12,16 @@ For the **last 12 months** nothing is averaged: every single auction is shown
 as a dot, next to the **daily market yield** for the same maturity wherever the
 country publishes one, so moves between auctions show up too.
 
-**Data as of 6 December 2026.** US auction results stop at 15 October
+**Data as of 7 December 2026.** US auction results stop at 15 October
 2026: the Treasury's Fiscal Data API has published no results for later
-auctions yet (checked 6 December).
+auctions yet (checked 7 December).
 
 ![10-year government bond yields: daily market vs every auction, last 12 months](results/auctions/global/global_10year_recent_yield_12m.png)
 
 ## Market yields, all countries
 
-The daily yield on existing government bonds as they trade, for the 10
-countries that publish it free (see [Daily market yields](#daily-market-yields-10-countries)).
+The daily yield on existing government bonds as they trade, for the 11
+countries that publish it free (see [Daily market yields](#daily-market-yields-11-countries)).
 
 ![10-year government bond market yields, last 12 months](results/market_yields/global/global_10year_market_yields_12m.png)
 
@@ -172,6 +172,33 @@ More: [every auction, last 12 months (with the market yield that day)](results/a
 ![Japan: Bid-to-cover, 20 years (3-month average)](results/auctions/japan/japan_bid_to_cover_20y.png)
 
 More: [every auction, last 12 months (with the market yield that day)](results/auctions/japan/japan_recent_auctions_12m.csv) · [daily market yields, last 12 months](results/market_yields/japan/japan_market_yields_12m.csv) · [monthly data, 20 years](results/auctions/japan/japan_auction_20y_monthly.csv) · [volume chart](results/auctions/japan/japan_accepted_20y.png)
+
+</details>
+
+<details>
+<summary><b>Australia</b> (daily market yields)</summary>
+
+**Every auction vs the daily market yield, last 12 months**
+
+![Australia: Every auction vs the daily market yield, last 12 months](results/auctions/australia/australia_recent_yield_12m.png)
+
+**Daily market yields by maturity, last 12 months**
+
+![Australia: Daily market yields by maturity, last 12 months](results/market_yields/australia/australia_market_yields_12m.png)
+
+**Bid-to-cover at every auction, last 12 months**
+
+![Australia: Bid-to-cover at every auction, last 12 months](results/auctions/australia/australia_recent_bid_to_cover_12m.png)
+
+**Auction yields, 20 years (3-month average)**
+
+![Australia: Auction yields, 20 years (3-month average)](results/auctions/australia/australia_auction_yield_20y.png)
+
+**Bid-to-cover, 20 years (3-month average)**
+
+![Australia: Bid-to-cover, 20 years (3-month average)](results/auctions/australia/australia_bid_to_cover_20y.png)
+
+More: [every auction, last 12 months (with the market yield that day)](results/auctions/australia/australia_recent_auctions_12m.csv) · [daily market yields, last 12 months](results/market_yields/australia/australia_market_yields_12m.csv) · [monthly data, 20 years](results/auctions/australia/australia_auction_20y_monthly.csv) · [volume chart](results/auctions/australia/australia_accepted_20y.png)
 
 </details>
 
@@ -642,6 +669,10 @@ the months where a country's auction yields moved to a new level, and checks
 them against known events. It only reads the CSVs in `results/`, so rerun it
 after each refresh of the data.
 
+Australia (added in December 2026) isn't in the break analysis yet: the
+events list has no Australian events and the blind LLM list has no
+Australian breaks, so its breaks couldn't be scored fairly.
+
 ### Break detection (ruptures)
 
 [`model_testing/breaks.py`](model_testing/breaks.py) uses
@@ -716,7 +747,7 @@ break would score 92% accuracy here (97% on the old list).
 
 #### Results
 
-Data of 6 December 2026; auction yields, 2–10 year bucket, penalty 2;
+Data of 7 December 2026; auction yields, 2–10 year bucket, penalty 2;
 59 breaks in 22 countries, scored against events_v2.csv (347 country-event
 pairs checked; 9 more are too close to the start or end of the data for any
 break to reach, and are left out):
@@ -736,7 +767,7 @@ break to reach, and are left out):
 | Yields 2–10Y, penalty 0.5 | 83 / 40 / 264 | 67% | 24% | 0.35 | 0.24 | 66 / 57 / 70 | 0.51 | 0.28 |
 | Yields 2–10Y, penalty 1 | 63 / 29 / 284 | 68% | 18% | 0.29 | 0.19 | 50 / 42 / 86 | 0.44 | 0.24 |
 | Yields 2–10Y, penalty 2 | 40 / 19 / 307 | 68% | 12% | 0.20 | 0.13 | 37 / 22 / 99 | 0.38 | 0.19 |
-| Yields 10Y+, penalty 2 | 49 / 20 / 262 | 71% | 16% | 0.26 | 0.16 | 34 / 35 / 84 | 0.36 | 0.20 |
+| Yields 10Y+, penalty 2 | 48 / 20 / 262 | 71% | 15% | 0.25 | 0.15 | 34 / 34 / 84 | 0.37 | 0.20 |
 | Bid-to-cover 2–10Y, penalty 2 | 3 / 6 / 302 | 33% | 1% | 0.02 | 0.03 | 2 / 7 / 114 | 0.03 | 0.04 |
 
 - **Ruptures finds real turning points, but only the big ones.** About two
@@ -786,9 +817,9 @@ for comparison in
 | Against events_v2.csv (±3 months) | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Ruptures (penalty 2) | 40 | 19 | 307 | 68% | 12% | 0.20 | 0.13 | ≤ 0.001 |
-| Blind LLM, all scored (233) | 143 | 90 | 204 | 61% | 41% | 0.49 | 0.38 | ≤ 0.001 |
+| Blind LLM, all scored (232) | 142 | 90 | 205 | 61% | 41% | 0.49 | 0.37 | ≤ 0.001 |
 | Blind LLM, high confidence (50) | 47 | 3 | 300 | 94% | 14% | 0.24 | 0.11 | ≤ 0.001 |
-| Blind LLM, medium confidence (119) | 66 | 53 | 281 | 55% | 19% | 0.28 | 0.24 | 0.026 |
+| Blind LLM, medium confidence (118) | 65 | 53 | 282 | 55% | 19% | 0.28 | 0.24 | 0.025 |
 | Blind LLM, low confidence (64) | 32 | 32 | 315 | 50% | 9% | 0.16 | 0.15 | 0.39 |
 | First LLM list, high confidence (56) | 54 | 2 | 293 | 96% | 16% | 0.27 | 0.13 | ≤ 0.001 |
 
@@ -801,7 +832,7 @@ for comparison in
 - **It finds far more than ruptures:** recall 41% against 12%, at a little
   lower precision, so F1 0.49 against 0.20.
 - **Agreement, the blind list as reference** (±6 months): ruptures at
-  penalty 2 has 54 TP, 5 FP and 179 FN: 92% of its breaks are in the
+  penalty 2 has 54 TP, 5 FP and 178 FN: 92% of its breaks are in the
   blind list, and it finds 23% of the blind breaks (F1 0.37; 0.60 at
   penalty 0.5). For 32 of the 39 pairs where ruptures' break matches an
   event, the blind LLM's cause is dated within 3 months of that event.
@@ -823,13 +854,13 @@ Each run creates a dated folder, with auction results and market yields kept
 apart (they come from different sources):
 
 ```
-runs/2026-12-06_041851_20y/
+runs/2026-12-07_020953_20y/
   auctions/
     auction_totals.csv          auctions per country and maturity bucket
     us/  canada/  france/ ...   one folder per country: charts + CSVs
     global/                     every country together
   market_yields/
-    us/  canada/  uk/ ...       daily market yields: chart + CSV (10 countries)
+    us/  canada/  uk/ ...       daily market yields: chart + CSV (11 countries)
     global/                     all of them together
 ```
 
@@ -876,7 +907,7 @@ The `_grid` versions give each country its own small panel instead.
 
 ## Example charts
 
-These come from the run of 6 December 2026. Each run writes its own copies to
+These come from the run of 7 December 2026. Each run writes its own copies to
 `runs/`; the images here are just a snapshot for this page.
 
 **Demand at auction, all countries.** Bid-to-cover by maturity, one line per
@@ -905,7 +936,7 @@ the ECB raised rates in 2022-23.
 
 ## Coverage
 
-### Included (24 countries + the EU)
+### Included (25 countries + the EU)
 
 | Country | Source | From | Bid-to-cover | Yield used | Central bank share | Notes |
 |---|---|---|:-:|---|:-:|---|
@@ -914,6 +945,7 @@ the ECB raised rates in 2022-23.
 | United Kingdom | UK Debt Management Office | 2006 | ✓ | Average (yield at average accepted price) | | Gilts only; T-bills are sold separately |
 | Germany | Finanzagentur | 2006 | ✓ | Average (weighted average yield) | | |
 | Japan | Ministry of Finance | 2006 | ✓ | Clearing (yield at lowest accepted price) | | Published with a ~1 month lag. No 3-month bills before Feb 2009 (the MOF file only has them from when financing bills and T-bills were merged), so short-term counts and volume jump then |
+| Australia | Australian Office of Financial Management (AOFM) | 2006 | ✓ | Average (weighted average issue yield) | | Treasury Bonds and Treasury Notes (bills); syndications and inflation-linked bonds excluded. AOFM's site refuses automated downloads, so its files come from the Internet Archive's latest copy (saved about weekly; AOFM overwrites the same file, so the copy has every tender up to that day). Bid-to-cover = bids ÷ amount offered. No Treasury Notes were issued 2004–08 |
 | Austria | OeKB (auction agent) | 2007 | | Issue yield (as published) | | Bonds only; total bids not published |
 | Belgium | Belgian Debt Agency | 2006 | ✓ | Average (weighted average yield) | | Parsed from PDFs |
 | Czech Republic | Czech National Bank | 2006 | ✓ | Clearing (maximum accepted yield); bills: average | | T-bill data ends in 2021 (no later file published). The Ministry of Finance's purchases of its own bills (large in 2020–21) are left out of bid-to-cover and volume, as for bonds, and kept in an `issuer_retained` column; bill cover = investor bids ÷ the larger of the amount offered and the amount sold. The few euro-denominated bonds (2022, 2024) are excluded |
@@ -959,7 +991,7 @@ fetches a few hundred pages slowly (the site rate-limits) and caches them in
 Inflation-linked and floating-rate securities are excluded everywhere (as US
 TIPS and FRNs are), because they don't quote comparable nominal yields.
 
-### Daily market yields (10 countries)
+### Daily market yields (11 countries)
 
 Official, free daily sources, used for the lines on the 12-month charts:
 
@@ -970,6 +1002,7 @@ Official, free daily sources, used for the lines on the 12-month charts:
 | United Kingdom | Bank of England nominal par yields | 5, 10, 20 years | Only three maturities are published daily |
 | Germany | Bundesbank yield curve for Federal securities | 1 – 30 years | Fitted curve (Svensson method) |
 | Japan | Ministry of Finance JGB interest rates | 1 – 40 years | |
+| Australia | Reserve Bank of Australia, table F2 | 2, 3, 5, 10 years | Interpolated yields on government bonds |
 | Belgium | National Bank of Belgium OLO reference rates | 1 – 30 years | |
 | Hungary | ÁKK benchmark yields | 3 months – 20 years | Average of primary dealer quotes |
 | Norway | Norges Bank generic government yields | 3 – 10 years | |
@@ -982,11 +1015,10 @@ averages per country, and daily figures only for the euro area as a whole).
 France's Banque de France and South Korea's Bank of Korea need a free API key;
 the rest have no free daily download.
 
-### Not included yet (14 countries)
+### Not included yet (13 countries)
 
 | Country | Why |
 |---|---|
-| Australia | AOFM's site doesn't respond to automated downloads |
 | New Zealand | Debt Management site sits behind a browser-only bot check (Cloudflare) |
 | Sweden | Riksgälden's auction statistics are only in an interactive QlikView dashboard |
 | Portugal | IGCP's site blocks automated requests (HTTP 403) |

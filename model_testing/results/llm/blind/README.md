@@ -25,10 +25,10 @@ one break per event, within ±3 months of an event in
 [events_v2.csv](../../../events/events_v2.csv) or ±6 months in
 [events.csv](../../../events/events.csv), each against random breaks (same number per
 stretch, 1,000 draws). Events no break could reach (too close to the start
-or end of the data) are left out, and so is one break (Czech Republic,
-May 2007) that is too close to the start of the data to score. The list
+or end of the data) are left out, and so are two breaks (Czech Republic
+May 2007, Poland June 2007) that are too close to the start of the data to score. The list
 was made from the run of 22 November 2026 and is scored on the run of
-6 December 2026.
+7 December 2026.
 
 ![Ruptures and the blind LLM, against events and against each other](llm_vs_ruptures.png)
 
@@ -37,13 +37,13 @@ was made from the run of 22 November 2026 and is scored on the run of
 | | TP | FP | FN | Precision | Recall | F1 | Random precision | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Ruptures, penalty 2 (59 breaks) | 40 | 19 | 307 | 68% | 12% | 0.20 | 46% | 0.13 | ≤ 0.001 |
-| Blind LLM, all scored (233) | 143 | 90 | 204 | 61% | 41% | 0.49 | 47% | 0.38 | ≤ 0.001 |
+| Blind LLM, all scored (232) | 142 | 90 | 205 | 61% | 41% | 0.49 | 47% | 0.37 | ≤ 0.001 |
 | Blind LLM, high confidence (50) | 47 | 3 | 300 | 94% | 14% | 0.24 | 45% | 0.11 | ≤ 0.001 |
-| Blind LLM, medium confidence (119) | 66 | 53 | 281 | 55% | 19% | 0.28 | 46% | 0.24 | 0.026 |
-| Blind LLM, low confidence (64) | 32 | 32 | 315 | 50% | 9% | 0.16 | 47% | 0.15 | 0.39 |
+| Blind LLM, medium confidence (118) | 65 | 53 | 282 | 55% | 19% | 0.28 | 46% | 0.24 | 0.025 |
+| Blind LLM, low confidence (64) | 32 | 32 | 315 | 50% | 9% | 0.16 | 48% | 0.15 | 0.39 |
 
 Against the first list, events.csv (±6 months): ruptures 37 TP / 22 FP /
-99 FN (F1 0.38, random 0.19); blind LLM 91 / 142 / 45 (F1 0.49, random
+99 FN (F1 0.38, random 0.19); blind LLM 91 / 141 / 45 (F1 0.49, random
 0.36); high confidence 36 / 14 / 100 (precision 72%).
 
 ## Agreement with ruptures (±6 months, the blind list as reference)
@@ -52,9 +52,9 @@ TP = break in both, FP = ruptures only, FN = blind LLM only.
 
 | Ruptures setting | TP | FP | FN | Precision | Recall | F1 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Penalty 0.5 | 106 | 17 | 127 | 86% | 45% | 0.60 |
-| Penalty 1 | 80 | 12 | 153 | 87% | 34% | 0.49 |
-| Penalty 2 | 54 | 5 | 179 | 92% | 23% | 0.37 |
+| Penalty 0.5 | 106 | 17 | 126 | 86% | 46% | 0.60 |
+| Penalty 1 | 80 | 12 | 152 | 87% | 34% | 0.49 |
+| Penalty 2 | 54 | 5 | 178 | 92% | 23% | 0.37 |
 
 ## What it shows
 

@@ -1,7 +1,7 @@
 date,event,countries_checked,tp,fn,recall
 2007-04-25,NBP starts raising rates,1,0,1,0.0
 2007-06-25,MNB starts cutting rates + BNP Paribas freezes funds; global credit crunch begins (9 Aug 2007),1,0,1,0.0
-2007-08-09,BNP Paribas freezes funds; global credit crunch begins,8,1,7,0.12
+2007-08-09,BNP Paribas freezes funds; global credit crunch begins,7,0,7,0.0
 2007-08-09,BNP Paribas freezes funds; global credit crunch begins + Fed starts cutting rates (18 Sep 2007),1,0,1,0.0
 2007-08-09,BNP Paribas freezes funds; global credit crunch begins + Northern Rock bank run; BoE emergency support (14 Sep 2007),1,0,1,0.0
 2007-12-04,BoC starts cutting rates,1,0,1,0.0

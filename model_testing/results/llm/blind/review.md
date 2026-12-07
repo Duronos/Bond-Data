@@ -28,7 +28,7 @@ One row per break the blind LLM marked ([breaks.csv](breaks.csv)), with every ev
 | [Lithuania](#lithuania) | 7 | 4 | 3 | 0 | 10 |
 | [Netherlands](#netherlands) | 10 | 6 | 4 | 0 | 15 |
 | [Norway](#norway) | 10 | 7 | 3 | 0 | 8 |
-| [Poland](#poland) | 14 | 10 | 4 | 0 | 6 |
+| [Poland](#poland) | 14 | 9 | 4 | 1 | 7 |
 | [Slovakia](#slovakia) | 8 | 6 | 2 | 0 | 12 |
 | [South Korea](#south-korea) | 8 | 4 | 4 | 0 | 6 |
 | [Spain](#spain) | 1 | 1 | 0 | 0 | 1 |
@@ -488,7 +488,7 @@ Missed events (8):
 
 | Break | LLM's cause (its date, confidence) | Result | Events within ±3 months | Ruptures |
 |---|---|---|---|---|
-| 2007-06 ↑ | NBP rate hikes (2007-04, medium) | ✅ match | **2007-04-25 NBP starts raising rates (-1.2 mo)**<br>2007-08-09 BNP Paribas freezes funds; global credit crunch begins (+2.3 mo) |  |
+| 2007-06 ↑ | NBP rate hikes (2007-04, medium) | – not scored | 2007-04-25 NBP starts raising rates (-1.2 mo)<br>2007-08-09 BNP Paribas freezes funds; global credit crunch begins (+2.3 mo) |  |
 | 2008-12 ↓ | Lehman Brothers collapse and NBP cuts (2008-11, medium) | ✅ match | **2008-09-15 Lehman Brothers collapses (global financial crisis) + NBP starts cutting rates (26 Nov 2008) (-2.5 mo)** |  |
 | 2010-03 ↓ | No clear cause known (improving sentiment after the crisis) (low) | ❌ no event | – |  |
 | 2012-07 ↓ | Draghi 'whatever it takes'; NBP cuts (2012-07, high) | ❌ no event | – | 2012-12 |
@@ -503,8 +503,9 @@ Missed events (8):
 | 2025-04 ↓ | NBP starts new cutting cycle (2025-05, medium) | ✅ match | **2025-04-02 US 'Liberation Day' tariffs; global market turmoil + NBP resumes cutting rates (7 May 2025) (+0.0 mo)** |  |
 | 2026-03 ↑ | No clear cause known (broad rise in yields in 2026) (low) | ✅ match | **2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges (-0.0 mo)** |  |
 
-Missed events (6):
+Missed events (7):
 
+- 2007-04-25 NBP starts raising rates
 - 2007-08-09 BNP Paribas freezes funds; global credit crunch begins
 - 2011-01-19 NBP starts raising rates
 - 2012-11-07 NBP starts cutting rates

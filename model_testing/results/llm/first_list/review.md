@@ -28,7 +28,7 @@ One row per break the first LLM list marked ([breaks.csv](breaks.csv)), with eve
 | [Lithuania](#lithuania) | 8 | 3 | 3 | 2 | 11 |
 | [Netherlands](#netherlands) | 6 | 5 | 0 | 1 | 16 |
 | [Norway](#norway) | 8 | 7 | 1 | 0 | 8 |
-| [Poland](#poland) | 8 | 8 | 0 | 0 | 8 |
+| [Poland](#poland) | 8 | 7 | 0 | 1 | 9 |
 | [Slovakia](#slovakia) | 4 | 2 | 1 | 1 | 16 |
 | [South Korea](#south-korea) | 6 | 4 | 2 | 0 | 6 |
 | [Spain](#spain) | 0 | 0 | 0 | 0 | 2 |
@@ -462,7 +462,7 @@ Missed events (8):
 
 | Break | LLM's cause (its date, confidence) | Result | Events within ±3 months | Ruptures |
 |---|---|---|---|---|
-| 2007-06 ↑ | NBP hiking cycle (2007) (2007-04, medium) | ✅ match | **2007-04-25 NBP starts raising rates (-1.2 mo)**<br>2007-08-09 BNP Paribas freezes funds; global credit crunch begins (+2.3 mo) |  |
+| 2007-06 ↑ | NBP hiking cycle (2007) (2007-04, medium) | – not scored | 2007-04-25 NBP starts raising rates (-1.2 mo)<br>2007-08-09 BNP Paribas freezes funds; global credit crunch begins (+2.3 mo) |  |
 | 2013-01 ↓ | NBP cuts (from Nov 2012) (2012-11, high) | ✅ match | **2012-11-07 NBP starts cutting rates (-1.8 mo)** | 2012-12 |
 | 2014-10 ↓ | NBP cut (Oct 2014); ECB QE (2014-10, high) | ✅ match | **2014-10-08 NBP resumes cutting rates (+0.2 mo)** |  |
 | 2016-11 ↑ | Global reflation after the US election; Polish rating downgrade earlier in 2016 (2016-11, medium) | ✅ match | **2016-11-08 Trump elected US president; global bond sell-off (+0.2 mo)** |  |
@@ -471,8 +471,9 @@ Missed events (8):
 | 2023-07 ↓ | NBP surprise 75bp cut (Sep 2023) (2023-09, medium) | ✅ match | **2023-09-06 NBP starts cutting rates (surprise 75bp) + Polish election: pro-EU opposition wins (15 Oct 2023) (+2.2 mo)** |  |
 | 2026-03 ↑ | No clear cause known (after the LLM's knowledge cutoff) (low) | ✅ match | **2026-02-28 US and Israel attack Iran; Strait of Hormuz closed, oil surges (-0.0 mo)** |  |
 
-Missed events (8):
+Missed events (9):
 
+- 2007-04-25 NBP starts raising rates
 - 2007-08-09 BNP Paribas freezes funds; global credit crunch begins
 - 2008-09-15 Lehman Brothers collapses (global financial crisis) + NBP starts cutting rates (26 Nov 2008)
 - 2011-01-19 NBP starts raising rates

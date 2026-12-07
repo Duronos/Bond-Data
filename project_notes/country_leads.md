@@ -4,7 +4,8 @@ Where to get data for countries (or gaps) not loaded yet, from searches on
 26 Oct 2026. Sites change: re-check a lead before building on it, and
 remove it here once its loader exists.
 
-Owner's plan: build Sweden, Australia, New Zealand, Portugal first, then the
+Owner's plan: build Sweden, New Zealand, Portugal next (Australia was added
+7 Dec 2026), then the
 gaps in existing countries (Spain pre-2025, Korea pre-2018, Czech bills
 post-2021, Irish bills post-2022, UK T-bills: not re-searched yet).
 
@@ -24,14 +25,7 @@ post-2021, Irish bills post-2022, UK T-bills: not re-searched yet).
   selecting an empty month drops the year (check dates). STB = T-bills,
   SGB = nominal, SGB IL = linkers (exclude). Volumes in SEK m.
   Daily market yields: Riksbank API (api.riksbank.se/swea/v1) works.
-- **Australia (full, 1982-now; loader in progress as of 7 Dec 2026,
-  `countries/australia.py`).** aofm.gov.au refuses us (HTTP/2 INTERNAL_ERROR,
-  HTTP/1.1 times out). Wayback Machine keeps fresh copies: data hub page
-  links `sites/default/files/2025-06-20/treasury%20bonds%20-%20issuance.xlsx`
-  (+ `2025-06-05/Treasury%20Notes%20-%20Issuance.xlsx`); fetch latest snapshot
-  via `archive.org/wayback/available` then `web/<ts>id_/<url>`. Has coverage
-  ratio, weighted avg + highest accepted yield, secondary market mid rate.
-  Note: allotted < offered = RBA take-up. Market yields: RBA F2 CSV works.
+
 - **New Zealand.** NZDM site behind Cloudflare. Wayback has
   `debtmanagement.treasury.govt.nz/sites/default/files/2025-03/govtbonds-tender-history-2025-03-27_1.xlsx`
   (bonds 1983-Mar 2025, sheet Nominals; coverage ratio, yields) and

@@ -5,6 +5,7 @@ OECD members without a loader yet, and why, are listed in the README.
 """
 
 from countries import (
+    australia,
     austria,
     belgium,
     canada,
@@ -41,6 +42,7 @@ ALL = [
     uk.COUNTRY,
     germany.COUNTRY,
     japan.COUNTRY,
+    australia.COUNTRY,
     austria.COUNTRY,
     belgium.COUNTRY,
     czechia.COUNTRY,

@@ -1,14 +1,14 @@
 # Breaks: auction yield, Long bucket, penalty 2
 
-Breaks are scored against [events.csv](../../../events/events.csv), one break per event, within ±6 months; shortest segment 6 months. 69 breaks in 22 countries; 118 country-event pairs checked.
+Breaks are scored against [events.csv](../../../events/events.csv), one break per event, within ±6 months; shortest segment 6 months. 68 breaks in 22 countries; 118 country-event pairs checked.
 
 | | Model | Random baseline |
 |---|:-:|:-:|
-| Precision | **49%** (34 of 69 breaks) | 27% |
+| Precision | **50%** (34 of 68 breaks) | 28% |
 | Recall | **29%** (34 of 118 events) | 16% |
-| F1 | **0.36** | 0.20 |
+| F1 | **0.37** | 0.20 |
 
-Confusion counts: **34 TP**, **35 FP**, **84 FN** (no true negatives: see below). p-value vs random: ≤ 0.001.
+Confusion counts: **34 TP**, **34 FP**, **84 FN** (no true negatives: see below). p-value vs random: 0.002.
 
 | Term | Meaning here |
 |---|---|
@@ -21,7 +21,7 @@ Confusion counts: **34 TP**, **35 FP**, **84 FN** (no true negatives: see below)
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 4,000 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 3,981 months.
 
 ## Recall by event
 
@@ -53,7 +53,7 @@ Accuracy isn't reported: it needs true negatives (months with neither a break no
 | Japan | 2 | 1 | 5 | 67% | 29% | 0.40 |
 | Austria | 3 | 0 | 7 | 100% | 30% | 0.46 |
 | Belgium | 2 | 1 | 4 | 67% | 33% | 0.44 |
-| Czech Republic | 1 | 3 | 3 | 25% | 25% | 0.25 |
+| Czech Republic | 1 | 2 | 3 | 33% | 25% | 0.29 |
 | Denmark | 1 | 4 | 3 | 20% | 25% | 0.22 |
 | Finland | 2 | 1 | 2 | 67% | 50% | 0.57 |
 | France | 3 | 0 | 7 | 100% | 30% | 0.46 |
@@ -82,7 +82,6 @@ Leads worth looking into: something changed, but it isn't in events.csv (or its 
 - United Kingdom: 2011-10-01
 - Japan: 2025-05-01
 - Belgium: 2026-03-01
-- Czech Republic: 2007-06-01
 - Czech Republic: 2010-04-01
 - Czech Republic: 2014-05-01
 - Denmark: 2011-08-01
@@ -210,7 +209,7 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 | Japan | 2006-12 to 2026-10 |
 | Austria | 2008-04 to 2026-10 |
 | Belgium | 2009-01 to 2019-11, 2023-03 to 2026-10 |
-| Czech Republic | 2006-12 to 2008-06, 2009-03 to 2012-03, 2013-02 to 2026-11 |
+| Czech Republic | 2009-03 to 2012-03, 2013-02 to 2026-11 |
 | Denmark | 2010-06 to 2015-01, 2015-10 to 2018-05, 2019-01 to 2026-10 |
 | Finland | 2012-10 to 2014-10, 2018-06 to 2019-11, 2020-09 to 2026-10 |
 | France | 2007-01 to 2026-11 |

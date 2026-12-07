@@ -111,7 +111,7 @@ Norway,LLM only (FN),,,,2020-03-01,TP,COVID-19 market crash (pandemic declared 1
 Norway,LLM only (FN),,,,2021-03-01,FP,,Recovery; Norges Bank signals hikes (first hike Sep 2021),2021-03,medium,,True
 Norway,both,2022-05-01,TP,Russia invades Ukraine,2022-05-01,TP,Russia invades Ukraine,Norges Bank hiking cycle; inflation,2022-03,high,True,True
 Norway,LLM only (FN),,,,2026-04-01,TP,"US and Israel attack Iran; Strait of Hormuz closed, oil surges + Norges Bank starts raising rates (7 May 2026)",No clear cause known (after the LLM's knowledge cutoff),,low,,True
-Poland,LLM only (FN),,,,2007-06-01,TP,NBP starts raising rates,NBP hiking cycle (2007),2007-04,medium,,True
+Poland,not comparable,,,,2007-06-01,,,NBP hiking cycle (2007),2007-04,medium,,False
 Poland,both,2012-12-01,TP,NBP starts cutting rates,2013-01-01,TP,NBP starts cutting rates,NBP cuts (from Nov 2012),2012-11,high,True,True
 Poland,LLM only (FN),,,,2014-10-01,TP,NBP resumes cutting rates,NBP cut (Oct 2014); ECB QE,2014-10,high,,True
 Poland,LLM only (FN),,,,2016-11-01,TP,Trump elected US president; global bond sell-off,Global reflation after the US election; Polish rating downgrade earlier in 2016,2016-11,medium,,True

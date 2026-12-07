@@ -13,7 +13,7 @@ monthly 2-10 year auction yields and marked break dates and their causes
 for the rules and the file hash that shows the list wasn't edited afterwards.
 
 The LLM's list was made on the run of 19 November 2026. The comparison below
-uses the run of 6 December 2026, after a code review fixed several data
+uses the run of 7 December 2026, after a code review fixed several data
 problems (Italian dates, Slovak yields for 2009-2016 that were missing
 before, a Finnish typo and others; see the main README) and made ruptures
 consider every month as a break date. The LLM's list wasn't redone, so it
@@ -42,8 +42,8 @@ Accuracy isn't used: almost every month is a true negative, so it would be
 
 Only the LLM's breaks that ruptures could have found count: inside a
 stretch of data ruptures analyses, and not within 6 months of the
-stretch's start or end (ruptures can't put a break there). That leaves 135
-of the 148; of the other 13, 5 are in the last few months of data and the
+stretch's start or end (ruptures can't put a break there). That leaves 134
+of the 148; of the other 14, 5 are in the last few months of data and the
 rest near the edges of a stretch (Ireland, which auctions rarely, has 3).
 
 ![Ruptures and the LLM scored against events and against each other](llm_vs_ruptures.png)
@@ -57,9 +57,9 @@ to reach and are left out):
 | | TP | FP | FN | Precision | Recall | F1 | Random precision | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Ruptures, penalty 2 (59 breaks) | 40 | 19 | 307 | 68% | 12% | 0.20 | 46% | 0.13 | ≤ 0.001 |
-| LLM, all (135) | 95 | 40 | 252 | 70% | 27% | 0.39 | 46% | 0.25 | ≤ 0.001 |
+| LLM, all (134) | 94 | 40 | 253 | 70% | 27% | 0.39 | 45% | 0.25 | ≤ 0.001 |
 | LLM, high confidence (56) | 54 | 2 | 293 | 96% | 16% | 0.27 | 46% | 0.13 | ≤ 0.001 |
-| LLM, medium confidence (58) | 29 | 29 | 318 | 50% | 8% | 0.14 | 44% | 0.13 | 0.24 |
+| LLM, medium confidence (57) | 28 | 29 | 319 | 49% | 8% | 0.14 | 45% | 0.13 | 0.29 |
 | LLM, low confidence (21) | 12 | 9 | 335 | 57% | 3% | 0.07 | 45% | 0.05 | 0.18 |
 
 **Against the first list, events.csv** (±6 months, 136 country-event pairs):
@@ -67,9 +67,9 @@ to reach and are left out):
 | | TP | FP | FN | Precision | Recall | F1 | Random F1 | p-value |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Ruptures, penalty 2 (59 breaks) | 37 | 22 | 99 | 63% | 27% | 0.38 | 0.19 | ≤ 0.001 |
-| LLM, all (135) | 60 | 75 | 76 | 44% | 44% | 0.44 | 0.29 | ≤ 0.001 |
-| LLM, high confidence (56) | 40 | 16 | 96 | 71% | 29% | 0.42 | 0.16 | ≤ 0.001 |
-| LLM, medium confidence (58) | 19 | 39 | 117 | 33% | 14% | 0.20 | 0.19 | 0.42 |
+| LLM, all (134) | 60 | 74 | 76 | 45% | 44% | 0.44 | 0.29 | ≤ 0.001 |
+| LLM, high confidence (56) | 40 | 16 | 96 | 71% | 29% | 0.42 | 0.17 | ≤ 0.001 |
+| LLM, medium confidence (57) | 19 | 38 | 117 | 33% | 14% | 0.20 | 0.18 | 0.40 |
 | LLM, low confidence (21) | 1 | 20 | 135 | 5% | 1% | 0.01 | 0.09 | 1.00 |
 
 (The events.csv numbers are a little lower than in the first version of
@@ -81,9 +81,9 @@ only, FN = LLM only):
 
 | Ruptures setting | TP | FP | FN | Precision | Recall | F1 | Recall of LLM high / medium / low |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Penalty 0.5 | 90 | 33 | 45 | 73% | 67% | 0.70 | 89% / 57% / 33% |
-| Penalty 1 | 73 | 19 | 62 | 79% | 54% | 0.64 | 68% / 48% / 33% |
-| Penalty 2 | 50 | 9 | 85 | 85% | 37% | 0.52 | 48% / 33% / 19% |
+| Penalty 0.5 | 90 | 33 | 44 | 73% | 67% | 0.70 | 89% / 58% / 33% |
+| Penalty 1 | 73 | 19 | 61 | 79% | 54% | 0.65 | 68% / 49% / 33% |
+| Penalty 2 | 50 | 9 | 84 | 85% | 37% | 0.52 | 48% / 33% / 19% |
 
 - **They agree on the big breaks.** At penalty 2, 85% of ruptures' breaks
   are in the LLM's list (precision); ruptures finds 37% of the LLM's

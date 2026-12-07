@@ -24,6 +24,20 @@ change.
 - **United States:** the Fiscal Data API fills in results a few days after
   each auction. On 6 Dec 2026 it had no results after 15 Oct 2026; later
   rows were announcements with empty results.
+- **Australia** (added 7 Dec 2026): aofm.gov.au refuses automated requests
+  (HTTP/2 error, then a timeout). The loader tries it for 20 seconds, then
+  takes the Internet Archive's latest copy of the two files, which is
+  usually under a week old. AOFM overwrites the same file address, so a
+  copy holds every tender up to the day it was saved; the run log prints
+  the date each copy was saved. Syndications (tender numbers with "SYN")
+  have no bids and are dropped. Inflation-linked bonds are in a separate
+  file that isn't loaded. AOFM's own file lists offered and allotted
+  differences as RBA take-up; since 2006 there are only rounding
+  differences, so there's no central bank share. There were no Treasury
+  Notes in 2004-08. In 14 bond tenders from 2006-2012, AOFM's published
+  coverage ratio is 0.03-0.5 above bids / offered from the same row. The
+  loader uses the published ratio. Not in the break analysis yet (no
+  Australian events or blind LLM breaks).
 - **Czech Republic:** T-bills exclude the Ministry's own purchases
   (`issuer_retained` column). Bills after 2021 are a known gap.
 - **Slovakia:** the 2009-2016 PDFs call the clearing yield "Maximum interest

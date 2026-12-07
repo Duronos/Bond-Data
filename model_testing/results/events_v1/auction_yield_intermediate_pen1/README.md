@@ -21,7 +21,7 @@ Confusion counts: **50 TP**, **42 FP**, **86 FN** (no true negatives: see below)
 | Random baseline | the same number of breaks per stretch at random dates, scored the same way (1,000 draws, average) |
 | p-value | share of random draws with an F1 at least as high as the real one |
 
-Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 4,445 months.
+Accuracy isn't reported: it needs true negatives (months with neither a break nor an event), and almost every month is one. A model that never finds a break would score 97% accuracy on these 4,444 months.
 
 ## Recall by event
 
@@ -229,7 +229,7 @@ Gaps of up to 6 months without an auction are filled with a straight line; a lon
 | Lithuania | 2009-10 to 2026-11 |
 | Netherlands | 2007-03 to 2019-01, 2019-09 to 2026-11 |
 | Norway | 2007-01 to 2026-11 |
-| Poland | 2006-12 to 2026-11 |
+| Poland | 2007-01 to 2026-11 |
 | Slovakia | 2009-11 to 2017-11, 2018-10 to 2026-11 |
 | South Korea | 2018-01 to 2026-11 |
 | Spain | 2025-01 to 2026-11 |

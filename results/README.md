@@ -1,6 +1,6 @@
-# Results: run of 6 December 2026
+# Results: run of 7 December 2026
 
-A copy of the latest run (`runs/2026-12-06_041851_20y/`), in two parts:
+A copy of the latest run (`runs/2026-12-07_020953_20y/`), in two parts:
 
 - [`auctions/`](auctions/): auction results, one folder per country, plus
   [`global/`](auctions/global/) (every country together) and
@@ -24,6 +24,7 @@ that no free daily source was found).
 | United Kingdom | [chart](auctions/uk/uk_recent_yield_12m.png) | [CSV](auctions/uk/uk_recent_auctions_12m.csv) | [CSV](market_yields/uk/uk_market_yields_12m.csv) | [chart](auctions/uk/uk_bid_to_cover_20y.png) | [chart](auctions/uk/uk_auction_yield_20y.png) | [chart](auctions/uk/uk_accepted_20y.png) | – | [CSV](auctions/uk/uk_auction_20y_monthly.csv) |
 | Germany | [chart](auctions/germany/germany_recent_yield_12m.png) | [CSV](auctions/germany/germany_recent_auctions_12m.csv) | [CSV](market_yields/germany/germany_market_yields_12m.csv) | [chart](auctions/germany/germany_bid_to_cover_20y.png) | [chart](auctions/germany/germany_auction_yield_20y.png) | [chart](auctions/germany/germany_accepted_20y.png) | – | [CSV](auctions/germany/germany_auction_20y_monthly.csv) |
 | Japan | [chart](auctions/japan/japan_recent_yield_12m.png) | [CSV](auctions/japan/japan_recent_auctions_12m.csv) | [CSV](market_yields/japan/japan_market_yields_12m.csv) | [chart](auctions/japan/japan_bid_to_cover_20y.png) | [chart](auctions/japan/japan_auction_yield_20y.png) | [chart](auctions/japan/japan_accepted_20y.png) | – | [CSV](auctions/japan/japan_auction_20y_monthly.csv) |
+| Australia | [chart](auctions/australia/australia_recent_yield_12m.png) | [CSV](auctions/australia/australia_recent_auctions_12m.csv) | [CSV](market_yields/australia/australia_market_yields_12m.csv) | [chart](auctions/australia/australia_bid_to_cover_20y.png) | [chart](auctions/australia/australia_auction_yield_20y.png) | [chart](auctions/australia/australia_accepted_20y.png) | – | [CSV](auctions/australia/australia_auction_20y_monthly.csv) |
 | Austria | [chart](auctions/austria/austria_recent_yield_12m.png) | [CSV](auctions/austria/austria_recent_auctions_12m.csv) | – | – | [chart](auctions/austria/austria_auction_yield_20y.png) | [chart](auctions/austria/austria_accepted_20y.png) | – | [CSV](auctions/austria/austria_auction_20y_monthly.csv) |
 | Belgium | [chart](auctions/belgium/belgium_recent_yield_12m.png) | [CSV](auctions/belgium/belgium_recent_auctions_12m.csv) | [CSV](market_yields/belgium/belgium_market_yields_12m.csv) | [chart](auctions/belgium/belgium_bid_to_cover_20y.png) | [chart](auctions/belgium/belgium_auction_yield_20y.png) | [chart](auctions/belgium/belgium_accepted_20y.png) | – | [CSV](auctions/belgium/belgium_auction_20y_monthly.csv) |
 | Czech Republic | [chart](auctions/czechia/czechia_recent_yield_12m.png) | [CSV](auctions/czechia/czechia_recent_auctions_12m.csv) | – | [chart](auctions/czechia/czechia_bid_to_cover_20y.png) | [chart](auctions/czechia/czechia_auction_yield_20y.png) | [chart](auctions/czechia/czechia_accepted_20y.png) | – | [CSV](auctions/czechia/czechia_auction_20y_monthly.csv) |

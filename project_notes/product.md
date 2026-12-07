@@ -9,11 +9,11 @@ and check whether a statistical method can find those shifts on its own.
 
 ## What it covers
 
-- **Auction results** for 24 OECD countries plus the EU, for the last 20
+- **Auction results** for 25 OECD countries plus the EU, for the last 20
   years: every auction, grouped into maturity buckets (up to 2 years,
   2-10 years, over 10 years) and charted per month.
 - **The last 12 months, auction by auction,** next to the **daily market
-  yield** for the 10 countries that publish one for free.
+  yield** for the 11 countries that publish one for free.
 - **Global charts** that put every country side by side.
 - **Break analysis** ([model_testing/](../model_testing/)):
   - ruptures finds the months where yields moved to a new level;
